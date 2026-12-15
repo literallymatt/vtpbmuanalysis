@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720" role="img">
+  <rect x="0.0" y="0.0" width="1240.0" height="720.0" fill="#FFFFFF"/>
+  <rect x="0.6" y="0.6" width="1238.8" height="718.8" fill="none" stroke="#E2E8F0" stroke-width="1.20"/>
+  <rect x="0.0" y="0.0" width="1240.0" height="4.0" fill="#0F172A"/>
+  <rect x="0.0" y="0.0" width="110.0" height="4.0" fill="#C81E1E"/>
+  <text x="36.0" y="36.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A" text-anchor="start">Counter-Economic Trading, All Four Confounders Refuted, and the 9.2% Self-Nominated Blind Spot</text>
+  <text x="36.0" y="56.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#475569" text-anchor="start">Wholesale price rationality (ex-ante MPJ &amp; ex-post SBP vs SSC £106.47/MWh), fleet growth &amp; confounder checks, and sparse SEV opacity (31 settled R1/SF days)</text>
+  <line x1="36.0" y1="68.0" x2="1204.0" y2="68.0" stroke="#E2E8F0" stroke-width="1.00"/>
+  <line x1="36.0" y1="684.0" x2="1204.0" y2="684.0" stroke="#E2E8F0" stroke-width="1.00"/>
+  <text x="36.0" y="703.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748B" text-anchor="start">Scope: 31 settled R1/SF days (£8.89M). Ex-ante MPJ = Market Index Price; Ex-post SBP = System Buy Price; SSC = £106.47/MWh. Fleet growth compares Wk 1 (Oct 1–7) vs last 7 settled non-DST days.</text>
+  <text x="1204.0" y="703.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569" text-anchor="end">Chart 5 of 5 | Elexon SAA-I014</text>
+  <text x="36.0" y="98.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A" text-anchor="start">A. P415 Compensation Paid Below SSC (£106.47): Ex-Ante MPJ vs Ex-Post SBP</text>
+  <line x1="224.0" y1="126.0" x2="224.0" y2="464.0" stroke="#E2E8F0" stroke-width="0.90"/>
+  <text x="224.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#475569" text-anchor="middle">0%</text>
+  <line x1="298.0" y1="126.0" x2="298.0" y2="464.0" stroke="#E2E8F0" stroke-width="0.90" stroke-dasharray="3,3"/>
+  <text x="298.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#475569" text-anchor="middle">4%</text>
+  <line x1="372.0" y1="126.0" x2="372.0" y2="464.0" stroke="#E2E8F0" stroke-width="0.90" stroke-dasharray="3,3"/>
+  <text x="372.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#475569" text-anchor="middle">8%</text>
+  <line x1="446.0" y1="126.0" x2="446.0" y2="464.0" stroke="#E2E8F0" stroke-width="0.90" stroke-dasharray="3,3"/>
+  <text x="446.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#475569" text-anchor="middle">12%</text>
+  <line x1="520.0" y1="126.0" x2="520.0" y2="464.0" stroke="#E2E8F0" stroke-width="0.90" stroke-dasharray="3,3"/>
+  <text x="520.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="400" fill="#475569" text-anchor="middle">16%</text>
+  <text x="214.0" y="151.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">Ex-Post SBP &lt; SSC</text>
+  <text x="214.0" y="164.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#64748B" text-anchor="end">£106.47/MWh</text>
+  <rect x="224.0" y="141.0" width="183.7" height="22.0" fill="#C81E1E" rx="2.0"/>
+  <rect x="407.7" y="141.0" width="72.0" height="22.0" fill="#2563EB" rx="2.0"/>
+  <text x="486.7" y="151.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="700" fill="#0F172A" text-anchor="start">13.82% (£1.23M)</text>
+  <text x="486.7" y="163.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#C81E1E" text-anchor="start">72% AXLE</text>
+  <text x="214.0" y="207.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">Ex-Ante MPJ &lt; SSC</text>
+  <text x="214.0" y="220.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#64748B" text-anchor="end">Traded before gate</text>
+  <rect x="224.0" y="197.0" width="147.2" height="22.0" fill="#C81E1E" rx="2.0"/>
+  <rect x="371.2" y="197.0" width="55.8" height="22.0" fill="#2563EB" rx="2.0"/>
+  <text x="433.9" y="207.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="700" fill="#0F172A" text-anchor="start">10.97% (£975.5k)</text>
+  <text x="433.9" y="219.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#C81E1E" text-anchor="start">73% AXLE</text>
+  <text x="214.0" y="263.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">BOTH SBP &amp; MPJ &lt; SSC</text>
+  <text x="214.0" y="276.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#64748B" text-anchor="end">Unambiguously &lt; SSC</text>
+  <rect x="224.0" y="253.0" width="120.5" height="22.0" fill="#C81E1E" rx="2.0"/>
+  <rect x="344.5" y="253.0" width="43.4" height="22.0" fill="#2563EB" rx="2.0"/>
+  <text x="394.9" y="263.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="700" fill="#0F172A" text-anchor="start">8.86% (£787.7k)</text>
+  <text x="394.9" y="275.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#C81E1E" text-anchor="start">74% AXLE</text>
+  <text x="214.0" y="319.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">Ex-Post SBP &lt; £50</text>
+  <text x="214.0" y="332.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#64748B" text-anchor="end">Deeply below SSC</text>
+  <rect x="224.0" y="309.0" width="71.9" height="22.0" fill="#C81E1E" rx="2.0"/>
+  <rect x="295.9" y="309.0" width="32.4" height="22.0" fill="#2563EB" rx="2.0"/>
+  <text x="335.3" y="319.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="700" fill="#0F172A" text-anchor="start">5.64% (£501.3k)</text>
+  <text x="335.3" y="331.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#C81E1E" text-anchor="start">69% AXLE</text>
+  <text x="214.0" y="375.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">Ex-Ante MPJ &lt; £50</text>
+  <text x="214.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#64748B" text-anchor="end">Ex-ante deep discount</text>
+  <rect x="224.0" y="365.0" width="44.5" height="22.0" fill="#C81E1E" rx="2.0"/>
+  <rect x="268.5" y="365.0" width="13.4" height="22.0" fill="#2563EB" rx="2.0"/>
+  <text x="288.9" y="375.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="700" fill="#0F172A" text-anchor="start">3.13% (£277.9k)</text>
+  <text x="288.9" y="387.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#C81E1E" text-anchor="start">77% AXLE</text>
+  <text x="214.0" y="431.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="end">Ex-Post SBP &lt; £0</text>
+  <text x="214.0" y="444.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#64748B" text-anchor="end">Negative imbalance</text>
+  <rect x="224.0" y="421.0" width="12.1" height="22.0" fill="#C81E1E" rx="2.0"/>
+  <rect x="236.1" y="421.0" width="1.8" height="22.0" fill="#2563EB" rx="2.0"/>
+  <text x="244.9" y="431.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.3" font-weight="700" fill="#0F172A" text-anchor="start">0.75% (£66.5k)</text>
+  <text x="244.9" y="443.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.0" font-weight="400" fill="#C81E1E" text-anchor="start">87% AXLE</text>
+  <rect x="224.0" y="496.0" width="12.0" height="10.0" fill="#C81E1E" rx="2.0"/>
+  <text x="242.0" y="505.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#475569" text-anchor="start">AXLEENER share</text>
+  <rect x="362.0" y="496.0" width="12.0" height="10.0" fill="#2563EB" rx="2.0"/>
+  <text x="380.0" y="505.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="600" fill="#475569" text-anchor="start">All other VTPs</text>
+  <rect x="36.0" y="524.0" width="552.0" height="146.0" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.00" rx="6.0"/>
+  <text x="48.0" y="545.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.0" font-weight="700" fill="#0F172A" text-anchor="start">Critical Ex-Ante vs Ex-Post Distinction (Verified):</text>
+  <text x="48.0" y="565.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#475569" text-anchor="start">• VTPs trade ex-ante (MPJ), not at ex-post SBP. AXLEENER accrued £0.00 when</text>
+  <text x="48.0" y="581.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#475569" text-anchor="start">  ex-ante MPJ &lt; £0 — confirming its £58.1k at SBP &lt; £0 reflects intraday wind drops.</text>
+  <text x="48.0" y="602.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" fill="#0F172A" text-anchor="start">• Yet even strictly EX-ANTE, 10.97% (£975k) settled at MPJ &lt; SSC (AXLEENER</text>
+  <text x="48.0" y="618.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" fill="#0F172A" text-anchor="start">  £707k = 72.5%) and 8.86% (£788k) had BOTH MPJ &amp; SBP &lt; SSC.</text>
+  <text x="48.0" y="639.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#C81E1E" text-anchor="start">• Rational only if phantom SEV inflation turns low wholesale prices into free option</text>
+  <text x="48.0" y="655.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#C81E1E" text-anchor="start">  value (mutualised SSC transfer + wholesale revenue with zero real load curtailment).</text>
+  <text x="616.0" y="98.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A" text-anchor="start">B. Fleet |QM| Growth (Wk 1 → Last 7 Settled) &amp; Four-Confounder Verdict</text>
+  <text x="722.0" y="131.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="end">PWRVERSE</text>
+  <rect x="730.0" y="120.0" width="337.9" height="16.0" fill="#0D9488" rx="2.5"/>
+  <polygon points="967.3,137.0 974.3,119.0 982.3,119.0 975.3,137.0" fill="#FFFFFF" fill-opacity="1.00"/>
+  <line x1="967.3" y1="137.0" x2="974.3" y2="119.0" stroke="#0F172A" stroke-width="1.20"/>
+  <line x1="975.3" y1="137.0" x2="982.3" y2="119.0" stroke="#0F172A" stroke-width="1.20"/>
+  <text x="1074.9" y="132.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#0D9488" text-anchor="start">+791.5% (broken scale)</text>
+  <text x="722.0" y="157.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="end">REFLEXI</text>
+  <rect x="730.0" y="146.0" width="278.1" height="16.0" fill="#0D9488" fill-opacity="0.85" rx="2.5"/>
+  <text x="1015.1" y="158.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0D9488" text-anchor="start">+47.4%</text>
+  <text x="722.0" y="183.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="end">POWONTEC</text>
+  <rect x="730.0" y="172.0" width="248.2" height="16.0" fill="#0D9488" fill-opacity="0.85" rx="2.5"/>
+  <text x="985.2" y="184.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0D9488" text-anchor="start">+42.3%</text>
+  <text x="722.0" y="209.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="end">AXLEENER</text>
+  <rect x="730.0" y="198.0" width="213.0" height="16.0" fill="#0D9488" fill-opacity="0.85" rx="2.5"/>
+  <text x="950.0" y="210.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0D9488" text-anchor="start">+36.3%</text>
+  <text x="722.0" y="235.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="end">LONDELEC P415</text>
+  <rect x="730.0" y="224.0" width="168.4" height="16.0" fill="#0D9488" fill-opacity="0.85" rx="2.5"/>
+  <text x="905.4" y="236.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0D9488" text-anchor="start">+28.7%</text>
+  <rect x="616.0" y="260.0" width="588.0" height="162.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="6.0"/>
+  <text x="628.0" y="278.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="700" fill="#0F172A" text-anchor="start">Four Confounder Stress Tests — All Empirically Refuted:</text>
+  <text x="628.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="start">1. Portfolio Shrinkage</text>
+  <rect x="766.0" y="291.0" width="66.0" height="18.0" fill="#CCFBF1" rx="4.0"/>
+  <text x="799.0" y="303.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0D9488" text-anchor="middle">REFUTED</text>
+  <text x="842.0" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">Fleet |QM| grew +29% to +792% (opposite sign of +62% bias).</text>
+  <line x1="626.0" y1="318.0" x2="1194.0" y2="318.0" stroke="#E2E8F0" stroke-width="0.70"/>
+  <text x="628.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="start">2. Autumn Cooling</text>
+  <rect x="766.0" y="323.0" width="66.0" height="18.0" fill="#CCFBF1" rx="4.0"/>
+  <text x="799.0" y="335.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0D9488" text-anchor="middle">REFUTED</text>
+  <text x="842.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">Higher Oct–Nov demand creates negative bias (as on ENOC -1.3%).</text>
+  <line x1="626.0" y1="350.0" x2="1194.0" y2="350.0" stroke="#E2E8F0" stroke-width="0.70"/>
+  <text x="628.0" y="368.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="start">3. Solar PV Export</text>
+  <rect x="766.0" y="355.0" width="66.0" height="18.0" fill="#CCFBF1" rx="4.0"/>
+  <text x="799.0" y="367.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0D9488" text-anchor="middle">REFUTED</text>
+  <text x="842.0" y="368.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">Zero-PV AXLE001 +62.1%; after-dark SP 38–46 +70.4% / +75.2%.</text>
+  <line x1="626.0" y1="382.0" x2="1194.0" y2="382.0" stroke="#E2E8F0" stroke-width="0.70"/>
+  <text x="628.0" y="400.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.0" font-weight="700" fill="#0F172A" text-anchor="start">4. II / DST / 10d Lag</text>
+  <rect x="766.0" y="387.0" width="66.0" height="18.0" fill="#CCFBF1" rx="4.0"/>
+  <text x="799.0" y="399.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#0D9488" text-anchor="middle">REFUTED</text>
+  <text x="842.0" y="400.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="400" fill="#475569" text-anchor="start">30d/31d/35d invariant; 10d lag = -8.06% vs REFLEXI -79.96%.</text>
+  <text x="616.0" y="446.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A" text-anchor="start">C. The 9.2% (£819k) Sparse Self-Nominated Blind Spot</text>
+  <text x="616.0" y="462.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#475569" text-anchor="start">% of Truly Inactive SPs with Missing SEV = 0 (Unauditable via SAA-I014 Alone)</text>
+  <line x1="768.0" y1="472.0" x2="768.0" y2="596.0" stroke="#E2E8F0" stroke-width="0.80"/>
+  <text x="768.0" y="609.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="400" fill="#475569" text-anchor="middle">0%</text>
+  <line x1="857.5" y1="472.0" x2="857.5" y2="596.0" stroke="#E2E8F0" stroke-width="0.80" stroke-dasharray="3,3"/>
+  <text x="857.5" y="609.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="400" fill="#475569" text-anchor="middle">25%</text>
+  <line x1="947.0" y1="472.0" x2="947.0" y2="596.0" stroke="#E2E8F0" stroke-width="0.80" stroke-dasharray="3,3"/>
+  <text x="947.0" y="609.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="400" fill="#475569" text-anchor="middle">50%</text>
+  <line x1="1036.5" y1="472.0" x2="1036.5" y2="596.0" stroke="#E2E8F0" stroke-width="0.80" stroke-dasharray="3,3"/>
+  <text x="1036.5" y="609.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="400" fill="#475569" text-anchor="middle">75%</text>
+  <line x1="1126.0" y1="472.0" x2="1126.0" y2="596.0" stroke="#E2E8F0" stroke-width="0.80" stroke-dasharray="3,3"/>
+  <text x="1126.0" y="609.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="400" fill="#475569" text-anchor="middle">100%</text>
+  <text x="758.0" y="488.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">ZENOBER1 (£221k)</text>
+  <text x="758.0" y="500.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="400" fill="#64748B" text-anchor="end">n=217 all; day WAPE 590% (n=171)</text>
+  <rect x="768.0" y="480.0" width="349.4" height="19.0" fill="#6D28D9" rx="3.0"/>
+  <text x="1124.4" y="494.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#6D28D9" text-anchor="start">97.6%</text>
+  <text x="758.0" y="530.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">POWONTEC (£567k)</text>
+  <text x="758.0" y="542.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="400" fill="#64748B" text-anchor="end">100% 2dp; blanked overnight</text>
+  <rect x="768.0" y="522.0" width="322.2" height="19.0" fill="#6D28D9" rx="3.0"/>
+  <text x="1097.2" y="536.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#6D28D9" text-anchor="start">90.0%</text>
+  <text x="758.0" y="572.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="end">CAPTURE (£31k)</text>
+  <text x="758.0" y="584.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.4" font-weight="400" fill="#64748B" text-anchor="end">Active SP 1–5; midday PV SEV</text>
+  <rect x="768.0" y="564.0" width="264.9" height="19.0" fill="#6D28D9" rx="3.0"/>
+  <text x="1039.9" y="578.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700" fill="#6D28D9" text-anchor="start">74.0%</text>
+  <rect x="616.0" y="622.0" width="588.0" height="48.0" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.00" rx="6.0"/>
+  <text x="628.0" y="641.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#6D28D9" text-anchor="start">Regulatory Action (Elexon BSC Issue 127, Raised 2026-10-30):</text>
+  <text x="628.0" y="658.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="start">Require 48-SP continuous SEV disclosure, BE vs PSE split, MSID churn logs &amp; RCT holdouts.</text>
+</svg>
