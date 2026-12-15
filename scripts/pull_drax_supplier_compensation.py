@@ -8,7 +8,10 @@ from __future__ import annotations
 import asyncio
 import csv
 import datetime as dt
+import shutil
 import sqlite3
+import sys
+import tempfile
 import zipfile
 from pathlib import Path
 
@@ -58,10 +61,34 @@ def preferred_runs(date_str: str) -> tuple[str, ...]:
     return ("II", "SF", "R1", "R2", "R3", "RF")
 
 
+def _configure_stdout() -> None:
+    """Safely configure stdout so non-UTF-8 consoles do not fail on symbols like '£'."""
+    reconfigure = getattr(sys.stdout, "reconfigure", None)
+    if callable(reconfigure):
+        try:
+            reconfigure(errors="replace")
+        except Exception:
+            pass
+
+
+def _safe_print(text: str) -> None:
+    """Print text cleanly, falling back if stdout cannot encode characters like '£'."""
+    try:
+        print(text)
+    except UnicodeEncodeError:
+        encoding = getattr(sys.stdout, "encoding", None) or "ascii"
+        safe_text = (
+            text.replace("£", "GBP ")
+            .encode(encoding, errors="replace")
+            .decode(encoding)
+        )
+        print(safe_text)
+
+
 def load_cached() -> dict[str, dict]:
     records: dict[str, dict] = {}
     if OUT_CSV.exists():
-        with OUT_CSV.open(newline="") as f:
+        with OUT_CSV.open(newline="", encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 records[row["date"]] = {
                     "date": row["date"],
@@ -70,31 +97,46 @@ def load_cached() -> dict[str, dict]:
                     "scvp": float(row["scvp"]),
                 }
     db_file = DB_PATH
-    tmp_db: Path | None = None
     if not db_file.exists() and DB_ZIP.exists():
-        tmp_db = Path("/tmp/vtp_analysis_drax_cache.db")
+        tmp_db = Path(tempfile.gettempdir()) / "vtp_analysis_drax_cache.db"
         if not tmp_db.exists():
-            with zipfile.ZipFile(DB_ZIP) as zf:
-                name = next(n for n in zf.namelist() if n.endswith(".db"))
-                tmp_db.write_bytes(zf.read(name))
+            extracting = tmp_db.with_name(f"{tmp_db.name}.extracting")
+            extracted = False
+            try:
+                with zipfile.ZipFile(DB_ZIP, "r") as zf:
+                    name = next(
+                        (n for n in zf.namelist() if n.endswith(".db")),
+                        None,
+                    )
+                    if name is not None:
+                        with zf.open(name) as src, open(extracting, "wb") as dst:
+                            shutil.copyfileobj(src, dst)
+                        extracted = True
+                if extracted:
+                    extracting.replace(tmp_db)
+            finally:
+                if extracting.exists():
+                    extracting.unlink(missing_ok=True)
         db_file = tmp_db
     if db_file.exists():
         conn = sqlite3.connect(db_file)
-        for d, run_type, sccp, scvp in conn.execute(
-            "SELECT settlement_date, run_type, sccp, scvp "
-            "FROM party_daily_settlement WHERE party_id = ?",
-            (PARTY_ID,),
-        ):
-            records.setdefault(
-                d,
-                {
-                    "date": d,
-                    "run_type": run_type,
-                    "sccp": float(sccp or 0.0),
-                    "scvp": float(scvp or 0.0),
-                },
-            )
-        conn.close()
+        try:
+            for d, run_type, sccp, scvp in conn.execute(
+                "SELECT settlement_date, run_type, sccp, scvp "
+                "FROM party_daily_settlement WHERE party_id = ?",
+                (PARTY_ID,),
+            ):
+                records.setdefault(
+                    d,
+                    {
+                        "date": d,
+                        "run_type": run_type,
+                        "sccp": float(sccp or 0.0),
+                        "scvp": float(scvp or 0.0),
+                    },
+                )
+        finally:
+            conn.close()
     return records
 
 
@@ -139,6 +181,7 @@ async def fetch_day(
 
 
 async def main() -> None:
+    _configure_stdout()
     records = load_cached()
     end_date = dt.date.today() - dt.timedelta(days=1)
     all_dates: list[str] = []
@@ -180,7 +223,7 @@ async def main() -> None:
             }
         )
 
-    with OUT_CSV.open("w", newline="") as f:
+    with OUT_CSV.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(
             f, fieldnames=["date", "run_type", "sccp", "scvp", "ssc", "implied_mwh"]
         )
@@ -191,8 +234,8 @@ async def main() -> None:
     neg_mwh = sum(float(r["implied_mwh"]) for r in rows if float(r["sccp"]) < -0.005)
     tot_sccp = sum(float(r["sccp"]) for r in rows)
     tot_scvp = sum(float(r["scvp"]) for r in rows)
-    print(f"Wrote {len(rows)} rows to {OUT_CSV}")
-    print(
+    _safe_print(f"Wrote {len(rows)} rows to {OUT_CSV}")
+    _safe_print(
         f"Turn-Down: +{pos_mwh:,.2f} MWh | Turn-Up: {neg_mwh:,.2f} MWh | "
         f"Net sccp: £{tot_sccp:,.2f} | scvp: £{tot_scvp:,.2f}"
     )

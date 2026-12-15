@@ -18,7 +18,7 @@ if str(ROOT) not in sys.path:
 
 from backend.analytics import get_compensation, get_overview, get_status  # noqa: E402
 from backend.baseline_audit import compute_baseline_audit  # noqa: E402
-from backend.db import get_conn  # noqa: E402
+from backend.db import ensure_db_ready, get_conn  # noqa: E402
 from backend.forensics import compute_forensics  # noqa: E402
 
 
@@ -815,6 +815,7 @@ def _svg_cherry_pick(
 
 
 def build_report(start_date: str = "2026-10-01", end_date: str = "2026-11-04") -> str:
+    ensure_db_ready()
     with get_conn() as conn:
         status = get_status(conn)
         audit_axle = compute_baseline_audit(conn, start_date, end_date, sec_party_id="AXLEENER")

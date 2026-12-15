@@ -29,13 +29,13 @@ from .baseline_audit import (
     compute_baseline_audit,
     render_policy_briefing_md,
 )
-from .db import get_conn, init_db
+from .db import ensure_db_ready, get_conn
 from .forensics import compute_forensics
 from .ingest import IngestProgress, ingest_date_range, sync_reference_data
 
 @asynccontextmanager
 async def _lifespan(_app: FastAPI) -> AsyncIterator[None]:
-    init_db()
+    ensure_db_ready()
     yield
 
 

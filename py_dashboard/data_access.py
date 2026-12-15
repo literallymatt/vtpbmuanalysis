@@ -5,9 +5,7 @@ from __future__ import annotations
 import asyncio
 import csv
 import io
-import shutil
 import threading
-import zipfile
 from dataclasses import asdict
 from pathlib import Path
 from typing import Any
@@ -25,52 +23,9 @@ from backend.baseline_audit import (
     compute_baseline_audit as _compute_baseline_audit,
     render_policy_briefing_md as _render_policy_briefing_md,
 )
-from backend.db import DEFAULT_DB_PATH, get_conn, get_db_path, init_db
+from backend.db import ensure_db_ready as ensure_db_ready, get_conn
 from backend.forensics import compute_forensics as _compute_forensics
 from backend.ingest import IngestProgress, ingest_date_range, sync_reference_data
-
-# ---------------------------------------------------------------------------
-# Database bootstrap (auto-extract bundled zip on first run)
-# ---------------------------------------------------------------------------
-
-_db_init_lock = threading.Lock()
-
-
-def ensure_db_ready(db_path: Path | None = None) -> Path:
-    """Ensure the SQLite database exists (extracting data/vtp_analysis_db.zip if needed) and is migrated."""
-    with _db_init_lock:
-        path = Path(db_path) if db_path is not None else get_db_path()
-        if not path.exists():
-            zip_candidates = [
-                path.parent / "vtp_analysis_db.zip",
-                DEFAULT_DB_PATH.parent / "vtp_analysis_db.zip",
-            ]
-            for zip_path in zip_candidates:
-                if zip_path.is_file():
-                    path.parent.mkdir(parents=True, exist_ok=True)
-                    tmp_path = path.with_suffix(".db.extracting")
-                    try:
-                        with zipfile.ZipFile(zip_path, "r") as zf:
-                            db_members = [
-                                m for m in zf.namelist() if m.endswith(".db")
-                            ]
-                            member = (
-                                "vtp_analysis.db"
-                                if "vtp_analysis.db" in db_members
-                                else (db_members[0] if db_members else None)
-                            )
-                            if member is not None:
-                                with zf.open(member) as src, open(
-                                    tmp_path, "wb"
-                                ) as dst:
-                                    shutil.copyfileobj(src, dst)
-                                tmp_path.replace(path)
-                    finally:
-                        if tmp_path.exists():
-                            tmp_path.unlink(missing_ok=True)
-                    break
-        init_db(path)
-        return path
 
 
 # ---------------------------------------------------------------------------

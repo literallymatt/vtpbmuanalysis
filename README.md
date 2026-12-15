@@ -75,17 +75,21 @@ python run_dashboard.py
 
 A ready-made SQLite database (`2026-10-01` – `2026-11-04` granular BMU×SP + SBMU baselines, plus 2-year macro history and reference data) is included directly in the repo at **`data/vtp_analysis_db.zip`** (~84 MB), so you can skip the ~13 GB Elexon download.
 
-1. Clone the repo and install dependencies:
+1. Clone the repo, install Python dependencies (including FastAPI, `dash`/`plotly`, and `pytest`), and build the React frontend (works identically in Windows CMD, PowerShell 5.1/7+, and macOS/Linux):
    ```bash
    git clone https://github.com/literallymatt/vtpbmuanalysis.git
    cd vtpbmuanalysis
    uv sync --extra dev
-   cd frontend && npm install && npm run build && cd ..
+   cd frontend
+   npm install
+   npm run build
+   cd ..
    ```
-2. Unzip **`data/vtp_analysis_db.zip`** into the `data/` folder so the file ends up at **`data/vtp_analysis.db`**:
-   - **Windows:** open `data\`, right-click `vtp_analysis_db.zip` → **Extract All** into `data\`.
-   - **Mac / Linux:** `unzip data/vtp_analysis_db.zip -d data/`
-3. Run the dashboard (step 3 below) and open http://127.0.0.1:8000.
+2. Start the server (step 3 below) and open **http://127.0.0.1:8000**.
+   - **Automatic database extraction:** On first run, the Python-only dashboard (`run_dashboard.py`), the FastAPI server (`uvicorn backend.main:app`), and the report generator (`scripts/generate_report.py`) all automatically extract `data/vtp_analysis_db.zip` → `data/vtp_analysis.db` if `data/vtp_analysis.db` is not already present.
+   - **Optional manual unzip fallback** (if you want to extract the database ahead of time so it lands directly at `data/vtp_analysis.db`):
+     - **Windows (PowerShell):** `Expand-Archive data\vtp_analysis_db.zip -DestinationPath data\` *(avoid Windows Explorer **Extract All** with its default folder name, which creates a nested `data\vtp_analysis_db\vtp_analysis.db` instead of `data\vtp_analysis.db`)*
+     - **macOS / Linux:** `unzip data/vtp_analysis_db.zip -d data/`
 
 You can still fetch newer dates at any time from the web UI via **Fetch Elexon dates**, or with the ingest commands below.
 
@@ -93,8 +97,13 @@ You can still fetch newer dates at any time from the web UI via **Fetch Elexon d
 
 ```bash
 uv sync --extra dev
-cd frontend && npm install && npm run build && cd ..
+cd frontend
+npm install
+npm run build
+cd ..
 ```
+
+*(If installing with `pip` instead of `uv`, run `pip install -e ".[dev]"` for the full FastAPI + dashboard + test environment, or `pip install -e ".[dashboard]"` for the dashboard extra.)*
 
 ### 2. Ingest live Elexon settlement data
 
@@ -120,16 +129,18 @@ For frontend hot-reload development:
 ```bash
 # Terminal 1
 uv run uvicorn backend.main:app --reload --port 8000
+
 # Terminal 2
-cd frontend && npm run dev
+cd frontend
+npm run dev
 ```
 
 ### 4. Run tests
 
 ```bash
-# Python-only dashboard tests (no FastAPI/Node required)
-pytest tests/test_py_dashboard.py -v
-
-# Full test suite (including FastAPI endpoints)
+# Full test suite (FastAPI, Python dashboard, baseline audit, and Windows compatibility; after `uv sync --extra dev`)
 uv run pytest -v
+
+# Python-only dashboard tests (no FastAPI/Node required; requires pytest + requirements-python-only.txt)
+pytest tests/test_py_dashboard.py -v
 ```
