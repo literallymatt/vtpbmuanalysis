@@ -111,6 +111,7 @@ def init_db(db_path: Path | None = None) -> None:
                     has_party_level INTEGER DEFAULT 0,
                     has_sp_level INTEGER DEFAULT 0,
                     has_sbmu_baselines INTEGER DEFAULT 0,
+                    has_boa INTEGER DEFAULT 0,
                     created_date_time TEXT,
                     ingested_at TEXT NOT NULL
                 );
@@ -185,6 +186,71 @@ def init_db(db_path: Path | None = None) -> None:
                     PRIMARY KEY (settlement_date, sp, pri_bmu_id, sec_bmu_id)
                 );
 
+                CREATE TABLE IF NOT EXISTS sp_balancing_summary (
+                    settlement_date TEXT NOT NULL,
+                    sp INTEGER NOT NULL,
+                    offer_mwh REAL DEFAULT 0,
+                    bid_mwh REAL DEFAULT 0,
+                    net_boa_mwh REAL DEFAULT 0,
+                    offer_so_mwh REAL DEFAULT 0,
+                    offer_energy_mwh REAL DEFAULT 0,
+                    bid_so_mwh REAL DEFAULT 0,
+                    bid_energy_mwh REAL DEFAULT 0,
+                    offer_vwap REAL DEFAULT 0,
+                    bid_vwap REAL DEFAULT 0,
+                    offer_so_vwap REAL DEFAULT 0,
+                    offer_energy_vwap REAL DEFAULT 0,
+                    bid_so_vwap REAL DEFAULT 0,
+                    bid_energy_vwap REAL DEFAULT 0,
+                    max_offer_price REAL DEFAULT 0,
+                    min_bid_price REAL DEFAULT 0,
+                    offer_cost_gbp REAL DEFAULT 0,
+                    bid_cost_gbp REAL DEFAULT 0,
+                    offer_count INTEGER DEFAULT 0,
+                    bid_count INTEGER DEFAULT 0,
+                    bsad_offer_mwh REAL DEFAULT 0,
+                    bsad_bid_mwh REAL DEFAULT 0,
+                    PRIMARY KEY (settlement_date, sp)
+                );
+
+                CREATE TABLE IF NOT EXISTS gsp_balancing_summary (
+                    settlement_date TEXT NOT NULL,
+                    sp INTEGER NOT NULL,
+                    gsp_group TEXT NOT NULL,
+                    offer_mwh REAL DEFAULT 0,
+                    bid_mwh REAL DEFAULT 0,
+                    offer_so_mwh REAL DEFAULT 0,
+                    bid_so_mwh REAL DEFAULT 0,
+                    offer_vwap REAL DEFAULT 0,
+                    bid_vwap REAL DEFAULT 0,
+                    offer_cost_gbp REAL DEFAULT 0,
+                    bid_cost_gbp REAL DEFAULT 0,
+                    action_count INTEGER DEFAULT 0,
+                    PRIMARY KEY (settlement_date, sp, gsp_group)
+                );
+
+                CREATE TABLE IF NOT EXISTS vtp_boa_sp (
+                    settlement_date TEXT NOT NULL,
+                    sp INTEGER NOT NULL,
+                    bid_offer TEXT NOT NULL,
+                    sequence_number INTEGER NOT NULL,
+                    bmu_id TEXT NOT NULL,
+                    sec_party_id TEXT DEFAULT '',
+                    gsp_group TEXT DEFAULT '',
+                    acceptance_id INTEGER,
+                    bid_offer_pair_id INTEGER,
+                    so_flag INTEGER DEFAULT 0,
+                    cadl_flag INTEGER DEFAULT 0,
+                    stor_flag INTEGER DEFAULT 0,
+                    repriced_flag INTEGER DEFAULT 0,
+                    original_price REAL DEFAULT 0,
+                    final_price REAL DEFAULT 0,
+                    volume REAL DEFAULT 0,
+                    tlm_adjusted_volume REAL,
+                    tlm_adjusted_cost REAL,
+                    PRIMARY KEY (settlement_date, sp, bid_offer, sequence_number, bmu_id)
+                );
+
                 CREATE INDEX IF NOT EXISTS idx_bmu_sp_date_sec
                     ON bmu_sp_compensation (settlement_date, sec_party_id);
                 CREATE INDEX IF NOT EXISTS idx_bmu_sp_date_pri
@@ -201,9 +267,19 @@ def init_db(db_path: Path | None = None) -> None:
                     ON sbmu_baseline_sp (sec_party_id, settlement_date);
                 CREATE INDEX IF NOT EXISTS idx_sbmu_base_bmu_date
                     ON sbmu_baseline_sp (sec_bmu_id, settlement_date);
+                CREATE INDEX IF NOT EXISTS idx_gsp_bal_gsp_date
+                    ON gsp_balancing_summary (gsp_group, settlement_date);
+                CREATE INDEX IF NOT EXISTS idx_gsp_bal_date_sp
+                    ON gsp_balancing_summary (settlement_date, sp);
+                CREATE INDEX IF NOT EXISTS idx_vtp_boa_party_date
+                    ON vtp_boa_sp (sec_party_id, settlement_date);
+                CREATE INDEX IF NOT EXISTS idx_vtp_boa_bmu_date
+                    ON vtp_boa_sp (bmu_id, settlement_date);
+                CREATE INDEX IF NOT EXISTS idx_vtp_boa_date_sp
+                    ON vtp_boa_sp (settlement_date, sp);
                 """
             )
-            # Safe migration for existing SQLite databases created before has_sbmu_baselines
+            # Safe migrations for existing SQLite databases
             cols = {
                 r[1]
                 for r in conn.execute("PRAGMA table_info(ingested_days)").fetchall()
@@ -211,6 +287,10 @@ def init_db(db_path: Path | None = None) -> None:
             if "has_sbmu_baselines" not in cols:
                 conn.execute(
                     "ALTER TABLE ingested_days ADD COLUMN has_sbmu_baselines INTEGER DEFAULT 0"
+                )
+            if "has_boa" not in cols:
+                conn.execute(
+                    "ALTER TABLE ingested_days ADD COLUMN has_boa INTEGER DEFAULT 0"
                 )
     finally:
         conn.close()

@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import asyncio
 import html as html_lib
 import re
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from typing import Any
 
@@ -11,6 +13,9 @@ import httpx
 
 SAA_BASE_URL = "https://data.elexon.co.uk/saa/api/v1/i014"
 BMRS_BMU_URL = "https://data.elexon.co.uk/bmrs/api/v1/reference/bmunits/all"
+BMRS_ISPSTACK_URL = (
+    "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/stack/all"
+)
 BSC_SIGNATORIES_URL = (
     "https://www.elexon.co.uk/bsc/about/elexon-key-contacts/"
     "bsc-signatories-qualified-persons/?signatory_id=all"
@@ -114,6 +119,14 @@ def extract_gsp_group(bmu_id: str) -> str:
         if code in GSP_GROUP_NAMES:
             return code
     return ""
+
+
+def normalize_gsp_group(gsp_group_id: str | None) -> str:
+    """Normalize a BMRS GSP Group ID (e.g. '_A' or 'A') to a single-letter code."""
+    if not gsp_group_id:
+        return ""
+    code = gsp_group_id.strip().lstrip("_").upper()
+    return code if code in GSP_GROUP_NAMES else ""
 
 
 async def fetch_bsc_signatories(client: httpx.AsyncClient) -> list[SignatoryRecord]:
@@ -413,3 +426,370 @@ async def stream_sbmu_baselines(
             raise
     assert last_exc is not None
     raise last_exc
+
+
+async def fetch_ispstack_sp(
+    client: httpx.AsyncClient,
+    bid_offer: str,
+    settlement_date: str,
+    sp: int,
+    max_retries: int = 3,
+    retry_backoff: float = 0.75,
+) -> list[dict[str, Any]]:
+    """Fetch BMRS Settlement Stack (ISPSTACK) rows for a single (bid_offer, date, SP).
+
+    Returns an empty list on 404/400 (e.g. non-existent SP 47-50 on clock-change days).
+    Retries with backoff on 5xx, 429, timeout, or transient network errors.
+    """
+    if bid_offer not in ("offer", "bid"):
+        raise ValueError(f"bid_offer must be 'offer' or 'bid', got {bid_offer!r}")
+
+    url = f"{BMRS_ISPSTACK_URL}/{bid_offer}/{settlement_date}/{sp}"
+    last_exc: Exception | None = None
+    attempts = max(1, max_retries)
+    for attempt in range(attempts):
+        try:
+            resp = await client.get(
+                url, headers={"Accept": "application/json"}, timeout=30.0
+            )
+        except (
+            httpx.TimeoutException,
+            httpx.NetworkError,
+            httpx.RemoteProtocolError,
+        ) as exc:
+            last_exc = exc
+            if attempt < attempts - 1:
+                await asyncio.sleep(retry_backoff * (attempt + 1))
+                continue
+            raise
+
+        if resp.status_code == 200:
+            payload = resp.json()
+            if isinstance(payload, dict):
+                data = payload.get("data")
+                return data if isinstance(data, list) else []
+            if isinstance(payload, list):
+                return payload
+            return []
+
+        if resp.status_code in (400, 404):
+            return []
+
+        if resp.status_code == 429 or resp.status_code >= 500:
+            last_exc = httpx.HTTPStatusError(
+                f"HTTP {resp.status_code} for {url}",
+                request=resp.request,
+                response=resp,
+            )
+            if attempt < attempts - 1:
+                await asyncio.sleep(retry_backoff * (attempt + 1))
+                continue
+            resp.raise_for_status()
+
+        resp.raise_for_status()
+
+    if last_exc is not None:
+        raise last_exc
+    return []
+
+
+async def fetch_ispstack_day(
+    client: httpx.AsyncClient,
+    settlement_date: str,
+    sps: Sequence[int] | None = None,
+    concurrency: int = 12,
+    max_retries: int = 3,
+    retry_backoff: float = 0.75,
+) -> dict[int, dict[str, list[dict[str, Any]]]]:
+    """Fetch both offer and bid ISPSTACK rows across all settlement periods for a day."""
+    target_sps = list(sps) if sps is not None else list(range(1, 49))
+    sem = asyncio.Semaphore(max(1, concurrency))
+    result: dict[int, dict[str, list[dict[str, Any]]]] = {
+        int(sp): {"offer": [], "bid": []} for sp in target_sps
+    }
+
+    async def _fetch_one(sp_num: int, side: str) -> None:
+        async with sem:
+            rows = await fetch_ispstack_sp(
+                client,
+                side,
+                settlement_date,
+                sp_num,
+                max_retries=max_retries,
+                retry_backoff=retry_backoff,
+            )
+            result[sp_num][side] = rows
+
+    tasks = [
+        _fetch_one(int(sp), side)
+        for sp in target_sps
+        for side in ("offer", "bid")
+    ]
+    await asyncio.gather(*tasks)
+    return result
+
+
+def _to_float(val: Any, default: float = 0.0) -> float:
+    if val is None or val == "":
+        return default
+    try:
+        return float(val)
+    except (TypeError, ValueError):
+        return default
+
+
+def _to_float_or_none(val: Any) -> float | None:
+    if val is None or val == "":
+        return None
+    try:
+        return float(val)
+    except (TypeError, ValueError):
+        return None
+
+
+def _to_int_or_none(val: Any) -> int | None:
+    if val is None or val == "":
+        return None
+    try:
+        return int(val)
+    except (TypeError, ValueError):
+        return None
+
+
+def _to_flag_int(val: Any) -> int:
+    if isinstance(val, bool):
+        return int(val)
+    if isinstance(val, (int, float)):
+        return 1 if val else 0
+    if isinstance(val, str):
+        return 1 if val.strip().upper() in ("1", "T", "TRUE", "Y", "YES") else 0
+    return int(bool(val))
+
+
+def _weighted_vwap(rows: Sequence[tuple[float, float]]) -> float:
+    """Volume-weighted average price using abs(volume) as weight so price sign is preserved."""
+    total_w = 0.0
+    weighted_sum = 0.0
+    for vol, price in rows:
+        w = abs(vol)
+        if w > 1e-9:
+            total_w += w
+            weighted_sum += w * price
+    return weighted_sum / total_w if total_w > 1e-9 else 0.0
+
+
+def aggregate_ispstack_day(
+    settlement_date: str,
+    stack_by_sp: Mapping[int, Mapping[str, Sequence[Mapping[str, Any]]]],
+    bmu_gsp_map: Mapping[str, str] | None = None,
+    bmu_party_map: Mapping[str, str] | None = None,
+) -> tuple[list[tuple[Any, ...]], list[tuple[Any, ...]], list[tuple[Any, ...]]]:
+    """Aggregate raw ISPSTACK rows for a day into DB row tuples.
+
+    Returns `(sp_summary_rows, gsp_summary_rows, vtp_boa_rows)` matching the
+    column order of `sp_balancing_summary`, `gsp_balancing_summary`, and `vtp_boa_sp`.
+    """
+    gsp_lookup = bmu_gsp_map or {}
+    party_lookup = bmu_party_map or {}
+
+    sp_summary_rows: list[tuple[Any, ...]] = []
+    gsp_summary_rows: list[tuple[Any, ...]] = []
+    vtp_boa_rows: list[tuple[Any, ...]] = []
+
+    for sp_num in sorted(stack_by_sp):
+        sides = stack_by_sp[sp_num]
+        offers = sides.get("offer") or []
+        bids = sides.get("bid") or []
+
+        offer_mwh = 0.0
+        offer_so_mwh = 0.0
+        offer_energy_mwh = 0.0
+        offer_cost_gbp = 0.0
+        bsad_offer_mwh = 0.0
+        offer_vp: list[tuple[float, float]] = []
+        offer_so_vp: list[tuple[float, float]] = []
+        offer_energy_vp: list[tuple[float, float]] = []
+        offer_prices: list[float] = []
+
+        bid_mwh = 0.0
+        bid_so_mwh = 0.0
+        bid_energy_mwh = 0.0
+        bid_cost_gbp = 0.0
+        bsad_bid_mwh = 0.0
+        bid_vp: list[tuple[float, float]] = []
+        bid_so_vp: list[tuple[float, float]] = []
+        bid_energy_vp: list[tuple[float, float]] = []
+        bid_prices: list[float] = []
+
+        # Per-GSP accumulators for this SP
+        gsp_acc: dict[str, dict[str, Any]] = {}
+
+        def _get_gsp_bucket(gsp: str) -> dict[str, Any]:
+            bucket = gsp_acc.get(gsp)
+            if bucket is None:
+                bucket = {
+                    "offer_mwh": 0.0,
+                    "bid_mwh": 0.0,
+                    "offer_so_mwh": 0.0,
+                    "bid_so_mwh": 0.0,
+                    "offer_vp": [],
+                    "bid_vp": [],
+                    "offer_cost_gbp": 0.0,
+                    "bid_cost_gbp": 0.0,
+                    "action_count": 0,
+                }
+                gsp_acc[gsp] = bucket
+            return bucket
+
+        def _resolve_gsp(bmu_id: str) -> str:
+            mapped = normalize_gsp_group(gsp_lookup.get(bmu_id))
+            if mapped:
+                return mapped
+            extracted = extract_gsp_group(bmu_id)
+            return extracted if extracted else "UNMAPPED"
+
+        for side, rows in (("offer", offers), ("bid", bids)):
+            for idx, row in enumerate(rows, start=1):
+                bmu_id = str(row.get("id") or "").strip()
+                vol = _to_float(row.get("volume"))
+                orig_price = _to_float(row.get("originalPrice"))
+                final_price = _to_float(row.get("finalPrice"), orig_price)
+                so_flag = _to_flag_int(row.get("soFlag"))
+                cadl_flag = _to_flag_int(row.get("cadlFlag"))
+                stor_flag = _to_flag_int(row.get("storProviderFlag"))
+                repriced_flag = _to_flag_int(row.get("repricedIndicator"))
+                acceptance_id = _to_int_or_none(row.get("acceptanceId"))
+                pair_id = _to_int_or_none(row.get("bidOfferPairId"))
+                seq_num = _to_int_or_none(row.get("sequenceNumber"))
+                if seq_num is None:
+                    seq_num = idx
+                cost = vol * final_price
+
+                gsp = _resolve_gsp(bmu_id)
+                gb = _get_gsp_bucket(gsp)
+                gb["action_count"] += 1
+
+                if side == "offer":
+                    offer_mwh += vol
+                    offer_cost_gbp += cost
+                    if abs(vol) > 1e-9:
+                        offer_vp.append((vol, final_price))
+                        offer_prices.append(final_price)
+                    if so_flag:
+                        offer_so_mwh += vol
+                        if abs(vol) > 1e-9:
+                            offer_so_vp.append((vol, final_price))
+                    else:
+                        offer_energy_mwh += vol
+                        if abs(vol) > 1e-9:
+                            offer_energy_vp.append((vol, final_price))
+                    if acceptance_id is None:
+                        bsad_offer_mwh += vol
+
+                    gb["offer_mwh"] += vol
+                    gb["offer_cost_gbp"] += cost
+                    if so_flag:
+                        gb["offer_so_mwh"] += vol
+                    if abs(vol) > 1e-9:
+                        gb["offer_vp"].append((vol, final_price))
+                else:
+                    bid_mwh += vol
+                    bid_cost_gbp += cost
+                    if abs(vol) > 1e-9:
+                        bid_vp.append((vol, final_price))
+                        bid_prices.append(final_price)
+                    if so_flag:
+                        bid_so_mwh += vol
+                        if abs(vol) > 1e-9:
+                            bid_so_vp.append((vol, final_price))
+                    else:
+                        bid_energy_mwh += vol
+                        if abs(vol) > 1e-9:
+                            bid_energy_vp.append((vol, final_price))
+                    if acceptance_id is None:
+                        bsad_bid_mwh += vol
+
+                    gb["bid_mwh"] += vol
+                    gb["bid_cost_gbp"] += cost
+                    if so_flag:
+                        gb["bid_so_mwh"] += vol
+                    if abs(vol) > 1e-9:
+                        gb["bid_vp"].append((vol, final_price))
+
+                if bmu_id.startswith("V__"):
+                    vtp_gsp = (
+                        normalize_gsp_group(gsp_lookup.get(bmu_id))
+                        or extract_gsp_group(bmu_id)
+                    )
+                    sec_party_id = str(party_lookup.get(bmu_id) or "")
+                    vtp_boa_rows.append(
+                        (
+                            settlement_date,
+                            int(sp_num),
+                            side,
+                            seq_num,
+                            bmu_id,
+                            sec_party_id,
+                            vtp_gsp,
+                            acceptance_id,
+                            pair_id,
+                            so_flag,
+                            cadl_flag,
+                            stor_flag,
+                            repriced_flag,
+                            orig_price,
+                            final_price,
+                            vol,
+                            _to_float_or_none(row.get("tlmAdjustedVolume")),
+                            _to_float_or_none(row.get("tlmAdjustedCost")),
+                        )
+                    )
+
+        sp_summary_rows.append(
+            (
+                settlement_date,
+                int(sp_num),
+                offer_mwh,
+                bid_mwh,
+                offer_mwh + bid_mwh,
+                offer_so_mwh,
+                offer_energy_mwh,
+                bid_so_mwh,
+                bid_energy_mwh,
+                _weighted_vwap(offer_vp),
+                _weighted_vwap(bid_vp),
+                _weighted_vwap(offer_so_vp),
+                _weighted_vwap(offer_energy_vp),
+                _weighted_vwap(bid_so_vp),
+                _weighted_vwap(bid_energy_vp),
+                max(offer_prices) if offer_prices else 0.0,
+                min(bid_prices) if bid_prices else 0.0,
+                offer_cost_gbp,
+                bid_cost_gbp,
+                len(offers),
+                len(bids),
+                bsad_offer_mwh,
+                bsad_bid_mwh,
+            )
+        )
+
+        for gsp_code in sorted(gsp_acc):
+            gb = gsp_acc[gsp_code]
+            gsp_summary_rows.append(
+                (
+                    settlement_date,
+                    int(sp_num),
+                    gsp_code,
+                    gb["offer_mwh"],
+                    gb["bid_mwh"],
+                    gb["offer_so_mwh"],
+                    gb["bid_so_mwh"],
+                    _weighted_vwap(gb["offer_vp"]),
+                    _weighted_vwap(gb["bid_vp"]),
+                    gb["offer_cost_gbp"],
+                    gb["bid_cost_gbp"],
+                    gb["action_count"],
+                )
+            )
+
+    return sp_summary_rows, gsp_summary_rows, vtp_boa_rows

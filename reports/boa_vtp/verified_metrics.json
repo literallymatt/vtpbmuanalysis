@@ -1,0 +1,2933 @@
+{
+  "summary": {
+    "days": 31,
+    "dates": [
+      "2026-10-06",
+      "2026-11-01",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30"
+    ],
+    "sp_count": 1488,
+    "vtp_qcv_mwh": 109506.9394,
+    "vtp_qdei_mwh": 124648.2781,
+    "vtp_qm_mwh": -745593.9633,
+    "vtp_comp_gbp": 11659203.83,
+    "market_qcvj_mwh": 109506.9394,
+    "market_scvj_gbp": 11659203.76,
+    "bmu_comp_rows": 859659,
+    "bmu_comp_qcv_mwh": 109506.9394,
+    "bmu_comp_gbp": 11659203.83,
+    "offer_mwh": 1844412.6,
+    "bid_mwh": -1789266.53,
+    "net_boa_mwh": 55146.07,
+    "offer_so_mwh": 487572.14,
+    "offer_energy_mwh": 1356840.46,
+    "bid_so_mwh": -1349863.3,
+    "bid_energy_mwh": -439403.23,
+    "bsad_offer_mwh": 426113.5,
+    "bsad_bid_mwh": -1394.71,
+    "offer_cost_gbp": 611614375.35,
+    "bid_cost_gbp": -131581346.69,
+    "offer_vwap_gbp_mwh": 331.6,
+    "bid_vwap_gbp_mwh": 73.54,
+    "avg_sbp_gbp_mwh": 206.56,
+    "avg_mpj_gbp_mwh": 200.08,
+    "avg_ssc_gbp_mwh": 106.47,
+    "offer_so_share_pct": 26.44,
+    "bid_so_share_pct": 75.44,
+    "vtp_qcv_pct_of_offers": 5.94
+  },
+  "part1_market_vs_vtp": {
+    "market_correlations": {
+      "qcv_mwh": {
+        "offer_mwh": {
+          "label": "NESO turn-up volume (Offers MWh)",
+          "n": 1488,
+          "raw_r": 0.0748,
+          "raw_rho": 0.1309,
+          "within_sp_r": 0.0331,
+          "mean_sp_r": 0.0599,
+          "valid_sps": 48
+        },
+        "offer_energy_mwh": {
+          "label": "Energy-shortage Offers (MWh)",
+          "n": 1488,
+          "raw_r": 0.0564,
+          "raw_rho": 0.1997,
+          "within_sp_r": 0.0236,
+          "mean_sp_r": 0.0382,
+          "valid_sps": 48
+        },
+        "offer_so_mwh": {
+          "label": "Grid-constraint Offers (SO-flagged MWh)",
+          "n": 1488,
+          "raw_r": 0.0511,
+          "raw_rho": -0.1478,
+          "within_sp_r": 0.0246,
+          "mean_sp_r": 0.0704,
+          "valid_sps": 48
+        },
+        "abs_bid_mwh": {
+          "label": "NESO turn-down volume (|Bids| MWh)",
+          "n": 1488,
+          "raw_r": 0.0498,
+          "raw_rho": 0.0936,
+          "within_sp_r": 0.0397,
+          "mean_sp_r": 0.0867,
+          "valid_sps": 48
+        },
+        "abs_bid_so_mwh": {
+          "label": "Grid-constraint Bids (|SO Bids| MWh)",
+          "n": 1488,
+          "raw_r": 0.0199,
+          "raw_rho": 0.0427,
+          "within_sp_r": 0.0257,
+          "mean_sp_r": 0.0555,
+          "valid_sps": 48
+        },
+        "net_boa_mwh": {
+          "label": "Net balancing volume (Offers + Bids MWh)",
+          "n": 1488,
+          "raw_r": 0.1027,
+          "raw_rho": 0.1276,
+          "within_sp_r": -0.0238,
+          "mean_sp_r": -0.09,
+          "valid_sps": 48
+        },
+        "offer_vwap": {
+          "label": "Average Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.1444,
+          "raw_rho": 0.3424,
+          "within_sp_r": -0.0147,
+          "mean_sp_r": 0.0433,
+          "valid_sps": 48
+        },
+        "bid_vwap": {
+          "label": "Average Bid price (\u00a3/MWh)",
+          "n": 1469,
+          "raw_r": 0.1221,
+          "raw_rho": 0.1673,
+          "within_sp_r": -0.0111,
+          "mean_sp_r": -0.0432,
+          "valid_sps": 48
+        },
+        "max_offer_price": {
+          "label": "Highest Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.1704,
+          "raw_rho": 0.276,
+          "within_sp_r": 0.0052,
+          "mean_sp_r": 0.014,
+          "valid_sps": 48
+        },
+        "sbp": {
+          "label": "System Buy Price (SBP \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.193,
+          "raw_rho": 0.3066,
+          "within_sp_r": -0.0304,
+          "mean_sp_r": -0.0601,
+          "valid_sps": 48
+        },
+        "mpj": {
+          "label": "Wholesale Market Price (MPJ \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.2542,
+          "raw_rho": 0.4319,
+          "within_sp_r": 0.0054,
+          "mean_sp_r": -0.0054,
+          "valid_sps": 48
+        }
+      },
+      "qdei_mwh": {
+        "offer_mwh": {
+          "label": "NESO turn-up volume (Offers MWh)",
+          "n": 1488,
+          "raw_r": 0.0202,
+          "raw_rho": 0.1111,
+          "within_sp_r": -0.1451,
+          "mean_sp_r": -0.1008,
+          "valid_sps": 48
+        },
+        "offer_energy_mwh": {
+          "label": "Energy-shortage Offers (MWh)",
+          "n": 1488,
+          "raw_r": 0.0027,
+          "raw_rho": 0.1789,
+          "within_sp_r": -0.1466,
+          "mean_sp_r": -0.0992,
+          "valid_sps": 48
+        },
+        "offer_so_mwh": {
+          "label": "Grid-constraint Offers (SO-flagged MWh)",
+          "n": 1488,
+          "raw_r": 0.0323,
+          "raw_rho": -0.1623,
+          "within_sp_r": -0.0447,
+          "mean_sp_r": -0.0348,
+          "valid_sps": 48
+        },
+        "abs_bid_mwh": {
+          "label": "NESO turn-down volume (|Bids| MWh)",
+          "n": 1488,
+          "raw_r": -0.0089,
+          "raw_rho": 0.0755,
+          "within_sp_r": -0.1576,
+          "mean_sp_r": -0.0857,
+          "valid_sps": 48
+        },
+        "abs_bid_so_mwh": {
+          "label": "Grid-constraint Bids (|SO Bids| MWh)",
+          "n": 1488,
+          "raw_r": -0.0397,
+          "raw_rho": 0.0193,
+          "within_sp_r": -0.1659,
+          "mean_sp_r": -0.1189,
+          "valid_sps": 48
+        },
+        "net_boa_mwh": {
+          "label": "Net balancing volume (Offers + Bids MWh)",
+          "n": 1488,
+          "raw_r": 0.1136,
+          "raw_rho": 0.1358,
+          "within_sp_r": 0.0398,
+          "mean_sp_r": -0.0409,
+          "valid_sps": 48
+        },
+        "offer_vwap": {
+          "label": "Average Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.1402,
+          "raw_rho": 0.358,
+          "within_sp_r": -0.0382,
+          "mean_sp_r": -0.0076,
+          "valid_sps": 48
+        },
+        "bid_vwap": {
+          "label": "Average Bid price (\u00a3/MWh)",
+          "n": 1469,
+          "raw_r": 0.1475,
+          "raw_rho": 0.178,
+          "within_sp_r": 0.0808,
+          "mean_sp_r": 0.0295,
+          "valid_sps": 48
+        },
+        "max_offer_price": {
+          "label": "Highest Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.1594,
+          "raw_rho": 0.2831,
+          "within_sp_r": -0.0374,
+          "mean_sp_r": -0.022,
+          "valid_sps": 48
+        },
+        "sbp": {
+          "label": "System Buy Price (SBP \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.1894,
+          "raw_rho": 0.3117,
+          "within_sp_r": -0.0209,
+          "mean_sp_r": -0.062,
+          "valid_sps": 48
+        },
+        "mpj": {
+          "label": "Wholesale Market Price (MPJ \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.2511,
+          "raw_rho": 0.4422,
+          "within_sp_r": -0.0127,
+          "mean_sp_r": -0.0297,
+          "valid_sps": 48
+        }
+      },
+      "qm_mwh": {
+        "offer_mwh": {
+          "label": "NESO turn-up volume (Offers MWh)",
+          "n": 1488,
+          "raw_r": -0.0286,
+          "raw_rho": 0.0125,
+          "within_sp_r": -0.2434,
+          "mean_sp_r": -0.2264,
+          "valid_sps": 48
+        },
+        "offer_energy_mwh": {
+          "label": "Energy-shortage Offers (MWh)",
+          "n": 1488,
+          "raw_r": 0.0041,
+          "raw_rho": 0.0765,
+          "within_sp_r": -0.228,
+          "mean_sp_r": -0.1907,
+          "valid_sps": 48
+        },
+        "offer_so_mwh": {
+          "label": "Grid-constraint Offers (SO-flagged MWh)",
+          "n": 1488,
+          "raw_r": -0.0575,
+          "raw_rho": -0.1127,
+          "within_sp_r": -0.1012,
+          "mean_sp_r": -0.0996,
+          "valid_sps": 48
+        },
+        "abs_bid_mwh": {
+          "label": "NESO turn-down volume (|Bids| MWh)",
+          "n": 1488,
+          "raw_r": -0.0715,
+          "raw_rho": -0.0234,
+          "within_sp_r": -0.2649,
+          "mean_sp_r": -0.2456,
+          "valid_sps": 48
+        },
+        "abs_bid_so_mwh": {
+          "label": "Grid-constraint Bids (|SO Bids| MWh)",
+          "n": 1488,
+          "raw_r": -0.1601,
+          "raw_rho": -0.1664,
+          "within_sp_r": -0.3475,
+          "mean_sp_r": -0.3493,
+          "valid_sps": 48
+        },
+        "net_boa_mwh": {
+          "label": "Net balancing volume (Offers + Bids MWh)",
+          "n": 1488,
+          "raw_r": 0.162,
+          "raw_rho": 0.144,
+          "within_sp_r": 0.0688,
+          "mean_sp_r": 0.0646,
+          "valid_sps": 48
+        },
+        "offer_vwap": {
+          "label": "Average Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.3139,
+          "raw_rho": 0.4636,
+          "within_sp_r": 0.1665,
+          "mean_sp_r": 0.2364,
+          "valid_sps": 48
+        },
+        "bid_vwap": {
+          "label": "Average Bid price (\u00a3/MWh)",
+          "n": 1469,
+          "raw_r": 0.35,
+          "raw_rho": 0.3891,
+          "within_sp_r": 0.4245,
+          "mean_sp_r": 0.4459,
+          "valid_sps": 48
+        },
+        "max_offer_price": {
+          "label": "Highest Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.2646,
+          "raw_rho": 0.3512,
+          "within_sp_r": 0.1397,
+          "mean_sp_r": 0.1501,
+          "valid_sps": 48
+        },
+        "sbp": {
+          "label": "System Buy Price (SBP \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.3556,
+          "raw_rho": 0.3634,
+          "within_sp_r": 0.1658,
+          "mean_sp_r": 0.1828,
+          "valid_sps": 48
+        },
+        "mpj": {
+          "label": "Wholesale Market Price (MPJ \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.4678,
+          "raw_rho": 0.5005,
+          "within_sp_r": 0.2563,
+          "mean_sp_r": 0.3058,
+          "valid_sps": 48
+        }
+      },
+      "comp_gbp": {
+        "offer_mwh": {
+          "label": "NESO turn-up volume (Offers MWh)",
+          "n": 1488,
+          "raw_r": 0.0748,
+          "raw_rho": 0.1309,
+          "within_sp_r": 0.0331,
+          "mean_sp_r": 0.0599,
+          "valid_sps": 48
+        },
+        "offer_energy_mwh": {
+          "label": "Energy-shortage Offers (MWh)",
+          "n": 1488,
+          "raw_r": 0.0564,
+          "raw_rho": 0.1997,
+          "within_sp_r": 0.0236,
+          "mean_sp_r": 0.0382,
+          "valid_sps": 48
+        },
+        "offer_so_mwh": {
+          "label": "Grid-constraint Offers (SO-flagged MWh)",
+          "n": 1488,
+          "raw_r": 0.0511,
+          "raw_rho": -0.1478,
+          "within_sp_r": 0.0246,
+          "mean_sp_r": 0.0704,
+          "valid_sps": 48
+        },
+        "abs_bid_mwh": {
+          "label": "NESO turn-down volume (|Bids| MWh)",
+          "n": 1488,
+          "raw_r": 0.0498,
+          "raw_rho": 0.0936,
+          "within_sp_r": 0.0397,
+          "mean_sp_r": 0.0867,
+          "valid_sps": 48
+        },
+        "abs_bid_so_mwh": {
+          "label": "Grid-constraint Bids (|SO Bids| MWh)",
+          "n": 1488,
+          "raw_r": 0.0199,
+          "raw_rho": 0.0427,
+          "within_sp_r": 0.0257,
+          "mean_sp_r": 0.0555,
+          "valid_sps": 48
+        },
+        "net_boa_mwh": {
+          "label": "Net balancing volume (Offers + Bids MWh)",
+          "n": 1488,
+          "raw_r": 0.1027,
+          "raw_rho": 0.1276,
+          "within_sp_r": -0.0238,
+          "mean_sp_r": -0.09,
+          "valid_sps": 48
+        },
+        "offer_vwap": {
+          "label": "Average Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.1444,
+          "raw_rho": 0.3424,
+          "within_sp_r": -0.0147,
+          "mean_sp_r": 0.0433,
+          "valid_sps": 48
+        },
+        "bid_vwap": {
+          "label": "Average Bid price (\u00a3/MWh)",
+          "n": 1469,
+          "raw_r": 0.1221,
+          "raw_rho": 0.1673,
+          "within_sp_r": -0.0111,
+          "mean_sp_r": -0.0432,
+          "valid_sps": 48
+        },
+        "max_offer_price": {
+          "label": "Highest Offer price (\u00a3/MWh)",
+          "n": 1472,
+          "raw_r": 0.1704,
+          "raw_rho": 0.276,
+          "within_sp_r": 0.0052,
+          "mean_sp_r": 0.014,
+          "valid_sps": 48
+        },
+        "sbp": {
+          "label": "System Buy Price (SBP \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.193,
+          "raw_rho": 0.3066,
+          "within_sp_r": -0.0304,
+          "mean_sp_r": -0.0601,
+          "valid_sps": 48
+        },
+        "mpj": {
+          "label": "Wholesale Market Price (MPJ \u00a3/MWh)",
+          "n": 1488,
+          "raw_r": 0.2542,
+          "raw_rho": 0.4319,
+          "within_sp_r": 0.0054,
+          "mean_sp_r": -0.0054,
+          "valid_sps": 48
+        }
+      }
+    },
+    "per_vtp": [
+      {
+        "party_id": "AXLEENER",
+        "qcv_mwh": 56387.5,
+        "qdei_mwh": 60820.15,
+        "comp_gbp": 6003577.28,
+        "qcv_share_pct": 51.49,
+        "active_sps": 1222,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.1381,
+            "within_sp_r": 0.1113
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.1451,
+            "within_sp_r": 0.055
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.0337,
+            "within_sp_r": 0.1185
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.1501,
+            "within_sp_r": -0.0792
+          },
+          "sbp": {
+            "raw_r": 0.3515,
+            "within_sp_r": -0.0997
+          },
+          "mpj": {
+            "raw_r": 0.4717,
+            "within_sp_r": -0.0959
+          },
+          "offer_vwap": {
+            "raw_r": 0.3342,
+            "within_sp_r": 0.0628
+          },
+          "max_offer_price": {
+            "raw_r": 0.3082,
+            "within_sp_r": 0.039
+          }
+        }
+      },
+      {
+        "party_id": "REFLEXI",
+        "qcv_mwh": 27930.99,
+        "qdei_mwh": 33940.45,
+        "comp_gbp": 2973812.44,
+        "qcv_share_pct": 25.51,
+        "active_sps": 455,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.0526,
+            "within_sp_r": 0.0834
+          },
+          "offer_energy_mwh": {
+            "raw_r": -0.0068,
+            "within_sp_r": -0.01
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.1044,
+            "within_sp_r": 0.1637
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.0748,
+            "within_sp_r": 0.0393
+          },
+          "sbp": {
+            "raw_r": 0.0461,
+            "within_sp_r": -0.1044
+          },
+          "mpj": {
+            "raw_r": 0.0316,
+            "within_sp_r": -0.1972
+          },
+          "offer_vwap": {
+            "raw_r": -0.0046,
+            "within_sp_r": -0.0906
+          },
+          "max_offer_price": {
+            "raw_r": 0.0392,
+            "within_sp_r": -0.0788
+          }
+        }
+      },
+      {
+        "party_id": "LONDELEC",
+        "qcv_mwh": 13469.16,
+        "qdei_mwh": 34547.27,
+        "comp_gbp": 1434061.17,
+        "qcv_share_pct": 12.3,
+        "active_sps": 171,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": -0.0149,
+            "within_sp_r": -0.0444
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.0086,
+            "within_sp_r": 0.0115
+          },
+          "offer_so_mwh": {
+            "raw_r": -0.0394,
+            "within_sp_r": -0.0961
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.0206,
+            "within_sp_r": -0.0192
+          },
+          "sbp": {
+            "raw_r": 0.0873,
+            "within_sp_r": 0.0561
+          },
+          "mpj": {
+            "raw_r": 0.1416,
+            "within_sp_r": 0.1316
+          },
+          "offer_vwap": {
+            "raw_r": 0.042,
+            "within_sp_r": 0.0239
+          },
+          "max_offer_price": {
+            "raw_r": 0.0808,
+            "within_sp_r": 0.0389
+          }
+        }
+      },
+      {
+        "party_id": "POWONTEC",
+        "qcv_mwh": 6016.41,
+        "qdei_mwh": 6017.19,
+        "comp_gbp": 640566.81,
+        "qcv_share_pct": 5.49,
+        "active_sps": 1151,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.0895,
+            "within_sp_r": -0.0098
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.0681,
+            "within_sp_r": -0.0706
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.0601,
+            "within_sp_r": 0.0859
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.1154,
+            "within_sp_r": -0.062
+          },
+          "sbp": {
+            "raw_r": 0.2683,
+            "within_sp_r": -0.0191
+          },
+          "mpj": {
+            "raw_r": 0.3642,
+            "within_sp_r": 0.0465
+          },
+          "offer_vwap": {
+            "raw_r": 0.2525,
+            "within_sp_r": 0.0628
+          },
+          "max_offer_price": {
+            "raw_r": 0.251,
+            "within_sp_r": 0.0372
+          }
+        }
+      },
+      {
+        "party_id": "PWRVERSE",
+        "qcv_mwh": 2968.02,
+        "qdei_mwh": 2968.0,
+        "comp_gbp": 316005.5,
+        "qcv_share_pct": 2.71,
+        "active_sps": 1246,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.177,
+            "within_sp_r": 0.2283
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.131,
+            "within_sp_r": 0.0925
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.1245,
+            "within_sp_r": 0.2727
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.1282,
+            "within_sp_r": -0.0445
+          },
+          "sbp": {
+            "raw_r": 0.251,
+            "within_sp_r": -0.1254
+          },
+          "mpj": {
+            "raw_r": 0.3388,
+            "within_sp_r": -0.157
+          },
+          "offer_vwap": {
+            "raw_r": 0.2379,
+            "within_sp_r": 0.0252
+          },
+          "max_offer_price": {
+            "raw_r": 0.2111,
+            "within_sp_r": -0.0175
+          }
+        }
+      },
+      {
+        "party_id": "ZENOBER1",
+        "qcv_mwh": 1058.88,
+        "qdei_mwh": 1178.05,
+        "comp_gbp": 112739.41,
+        "qcv_share_pct": 0.97,
+        "active_sps": 927,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.0384,
+            "within_sp_r": 0.0263
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.0063,
+            "within_sp_r": 0.009
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.0596,
+            "within_sp_r": 0.0338
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.0962,
+            "within_sp_r": 0.0503
+          },
+          "sbp": {
+            "raw_r": 0.0828,
+            "within_sp_r": -0.0038
+          },
+          "mpj": {
+            "raw_r": 0.0699,
+            "within_sp_r": -0.0109
+          },
+          "offer_vwap": {
+            "raw_r": 0.0105,
+            "within_sp_r": -0.0381
+          },
+          "max_offer_price": {
+            "raw_r": 0.0702,
+            "within_sp_r": 0.0014
+          }
+        }
+      },
+      {
+        "party_id": "FLXVL824",
+        "qcv_mwh": 868.02,
+        "qdei_mwh": 888.61,
+        "comp_gbp": 92418.36,
+        "qcv_share_pct": 0.79,
+        "active_sps": 1298,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.1468,
+            "within_sp_r": 0.1202
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.1858,
+            "within_sp_r": 0.127
+          },
+          "offer_so_mwh": {
+            "raw_r": -0.0107,
+            "within_sp_r": 0.0289
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.0256,
+            "within_sp_r": -0.0982
+          },
+          "sbp": {
+            "raw_r": 0.0525,
+            "within_sp_r": -0.3459
+          },
+          "mpj": {
+            "raw_r": 0.1054,
+            "within_sp_r": -0.4683
+          },
+          "offer_vwap": {
+            "raw_r": 0.0555,
+            "within_sp_r": -0.3025
+          },
+          "max_offer_price": {
+            "raw_r": 0.0367,
+            "within_sp_r": -0.2365
+          }
+        }
+      },
+      {
+        "party_id": "OPTIMO",
+        "qcv_mwh": 525.61,
+        "qdei_mwh": 529.07,
+        "comp_gbp": 55961.53,
+        "qcv_share_pct": 0.48,
+        "active_sps": 490,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.0017,
+            "within_sp_r": -0.0416
+          },
+          "offer_energy_mwh": {
+            "raw_r": -0.0309,
+            "within_sp_r": -0.0642
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.0485,
+            "within_sp_r": 0.0196
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.0163,
+            "within_sp_r": -0.0588
+          },
+          "sbp": {
+            "raw_r": 0.0442,
+            "within_sp_r": -0.0365
+          },
+          "mpj": {
+            "raw_r": 0.0565,
+            "within_sp_r": -0.0249
+          },
+          "offer_vwap": {
+            "raw_r": 0.0219,
+            "within_sp_r": -0.0203
+          },
+          "max_offer_price": {
+            "raw_r": 0.0387,
+            "within_sp_r": -0.0389
+          }
+        }
+      },
+      {
+        "party_id": "CAPTURE",
+        "qcv_mwh": 280.05,
+        "qdei_mwh": 280.01,
+        "comp_gbp": 29816.8,
+        "qcv_share_pct": 0.26,
+        "active_sps": 155,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": -0.0443,
+            "within_sp_r": 0.0736
+          },
+          "offer_energy_mwh": {
+            "raw_r": -0.0496,
+            "within_sp_r": 0.0779
+          },
+          "offer_so_mwh": {
+            "raw_r": -0.0063,
+            "within_sp_r": 0.0175
+          },
+          "net_boa_mwh": {
+            "raw_r": -0.0638,
+            "within_sp_r": -0.0065
+          },
+          "sbp": {
+            "raw_r": -0.1566,
+            "within_sp_r": 0.0313
+          },
+          "mpj": {
+            "raw_r": -0.2042,
+            "within_sp_r": 0.0229
+          },
+          "offer_vwap": {
+            "raw_r": -0.1519,
+            "within_sp_r": -0.008
+          },
+          "max_offer_price": {
+            "raw_r": -0.1392,
+            "within_sp_r": 0.0011
+          }
+        }
+      },
+      {
+        "party_id": "EONEMUK",
+        "qcv_mwh": 8.52,
+        "qdei_mwh": 55.52,
+        "comp_gbp": 907.27,
+        "qcv_share_pct": 0.01,
+        "active_sps": 198,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": 0.0255,
+            "within_sp_r": 0.0219
+          },
+          "offer_energy_mwh": {
+            "raw_r": 0.0323,
+            "within_sp_r": 0.0489
+          },
+          "offer_so_mwh": {
+            "raw_r": -0.0019,
+            "within_sp_r": -0.0325
+          },
+          "net_boa_mwh": {
+            "raw_r": 0.0598,
+            "within_sp_r": 0.0446
+          },
+          "sbp": {
+            "raw_r": 0.0798,
+            "within_sp_r": 0.0827
+          },
+          "mpj": {
+            "raw_r": 0.0908,
+            "within_sp_r": 0.1156
+          },
+          "offer_vwap": {
+            "raw_r": 0.0364,
+            "within_sp_r": 0.0601
+          },
+          "max_offer_price": {
+            "raw_r": 0.0667,
+            "within_sp_r": 0.0679
+          }
+        }
+      },
+      {
+        "party_id": "VOLTALIS",
+        "qcv_mwh": 0.03,
+        "qdei_mwh": 0.03,
+        "comp_gbp": 2.77,
+        "qcv_share_pct": 0.0,
+        "active_sps": 62,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": -0.1305,
+            "within_sp_r": -0.1173
+          },
+          "offer_energy_mwh": {
+            "raw_r": -0.0827,
+            "within_sp_r": -0.0631
+          },
+          "offer_so_mwh": {
+            "raw_r": -0.1123,
+            "within_sp_r": -0.1173
+          },
+          "net_boa_mwh": {
+            "raw_r": -0.0375,
+            "within_sp_r": -0.0064
+          },
+          "sbp": {
+            "raw_r": -0.0472,
+            "within_sp_r": 0.031
+          },
+          "mpj": {
+            "raw_r": -0.0593,
+            "within_sp_r": 0.0472
+          },
+          "offer_vwap": {
+            "raw_r": -0.0836,
+            "within_sp_r": -0.0235
+          },
+          "max_offer_price": {
+            "raw_r": -0.085,
+            "within_sp_r": -0.0342
+          }
+        }
+      },
+      {
+        "party_id": "ENDECO",
+        "qcv_mwh": -6.25,
+        "qdei_mwh": -208.46,
+        "comp_gbp": -665.51,
+        "qcv_share_pct": -0.01,
+        "active_sps": 15,
+        "correlations": {
+          "offer_mwh": {
+            "raw_r": -0.0627,
+            "within_sp_r": -0.0552
+          },
+          "offer_energy_mwh": {
+            "raw_r": -0.096,
+            "within_sp_r": -0.0864
+          },
+          "offer_so_mwh": {
+            "raw_r": 0.0291,
+            "within_sp_r": 0.028
+          },
+          "net_boa_mwh": {
+            "raw_r": -0.0062,
+            "within_sp_r": -0.0056
+          },
+          "sbp": {
+            "raw_r": -0.0248,
+            "within_sp_r": 0.0075
+          },
+          "mpj": {
+            "raw_r": -0.0683,
+            "within_sp_r": -0.0315
+          },
+          "offer_vwap": {
+            "raw_r": -0.0541,
+            "within_sp_r": -0.0215
+          },
+          "max_offer_price": {
+            "raw_r": -0.048,
+            "within_sp_r": -0.0241
+          }
+        }
+      }
+    ]
+  },
+  "part2_emn_and_regional": {
+    "emn_dates_present": [
+      "2026-10-06",
+      "2026-11-09",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
+    ],
+    "nov_emn_dates_present": [
+      "2026-11-09",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
+    ],
+    "normal_dates_present": [
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-30"
+    ],
+    "emn_summary": {
+      "days": 6,
+      "qcv_mwh_per_day": 3327.74,
+      "qdei_mwh_per_day": 3524.79,
+      "comp_gbp_per_day": 354304.75,
+      "offer_mwh_per_day": 102877.24,
+      "offer_so_mwh_per_day": 34695.2,
+      "offer_energy_mwh_per_day": 68182.04,
+      "bid_mwh_per_day": -98862.73,
+      "bid_so_mwh_per_day": -83248.97,
+      "net_boa_mwh_per_day": 4014.52,
+      "offer_vwap": 440.6,
+      "vtp_mid_vwap": 232.18,
+      "vtp_da_vwap": 228.01,
+      "avg_ssc": 106.47,
+      "max_offer_price_peak": 1699.0,
+      "avg_sbp": 224.32,
+      "avg_mpj": 217.85
+    },
+    "nov_emn_summary": {
+      "days": 5,
+      "qcv_mwh_per_day": 3478.04,
+      "qdei_mwh_per_day": 3332.7,
+      "comp_gbp_per_day": 370306.81,
+      "offer_mwh_per_day": 111674.1,
+      "offer_so_mwh_per_day": 41081.43,
+      "offer_energy_mwh_per_day": 70592.67,
+      "bid_mwh_per_day": -108597.36,
+      "bid_so_mwh_per_day": -94541.85,
+      "net_boa_mwh_per_day": 3076.74,
+      "offer_vwap": 453.49,
+      "vtp_mid_vwap": 233.98,
+      "vtp_da_vwap": 228.01,
+      "avg_ssc": 106.47,
+      "max_offer_price_peak": 1699.0,
+      "avg_sbp": 228.33,
+      "avg_mpj": 223.32
+    },
+    "normal_summary": {
+      "days": 16,
+      "qcv_mwh_per_day": 3616.86,
+      "qdei_mwh_per_day": 4108.0,
+      "comp_gbp_per_day": 385086.83,
+      "offer_mwh_per_day": 52502.96,
+      "offer_so_mwh_per_day": 12820.79,
+      "offer_energy_mwh_per_day": 39682.17,
+      "bid_mwh_per_day": -51636.19,
+      "bid_so_mwh_per_day": -35309.81,
+      "net_boa_mwh_per_day": 866.78,
+      "offer_vwap": 293.3,
+      "vtp_mid_vwap": 207.58,
+      "vtp_da_vwap": 211.21,
+      "avg_ssc": 106.47,
+      "max_offer_price_peak": 2541.84,
+      "avg_sbp": 203.45,
+      "avg_mpj": 197.43
+    },
+    "constraint_emn_summary": {
+      "days": 4,
+      "qcv_mwh_per_day": 3387.55,
+      "qdei_mwh_per_day": 3099.39,
+      "comp_gbp_per_day": 360672.68,
+      "offer_mwh_per_day": 128873.18,
+      "offer_so_mwh_per_day": 48390.32,
+      "offer_energy_mwh_per_day": 80482.86,
+      "bid_mwh_per_day": -126533.58,
+      "bid_so_mwh_per_day": -118177.31,
+      "net_boa_mwh_per_day": 2339.6,
+      "offer_vwap": 439.58,
+      "vtp_mid_vwap": 216.89,
+      "vtp_da_vwap": 214.39,
+      "avg_ssc": 106.47,
+      "max_offer_price_peak": 1699.0,
+      "avg_sbp": 213.22,
+      "avg_mpj": 211.11
+    },
+    "emn_day_details": [
+      {
+        "date": "2026-10-06",
+        "label": "Oct 6 (15:00-23:00)",
+        "category": "tight_margin",
+        "window_sp_start": 31,
+        "window_sp_end": 46,
+        "day_qcv_mwh": 2576.26,
+        "day_qcv_vs_normal_pct": -28.77,
+        "day_offer_mwh": 58892.95,
+        "day_offer_so_mwh": 2764.06,
+        "day_bid_so_mwh": -26784.56,
+        "day_offer_vwap": 318.34,
+        "day_max_offer_price": 1078.12,
+        "day_avg_sbp": 204.27,
+        "window_qcv_mwh": 1559.68,
+        "normal_window_qcv_mwh": 2461.7,
+        "window_qcv_vs_normal_pct": -36.64,
+        "window_offer_mwh": 26671.69,
+        "normal_window_offer_mwh": 19906.37,
+        "window_offer_vs_normal_pct": 33.99,
+        "window_boa_offer_vwap": 445.5,
+        "window_vtp_mid_vwap": 258.42,
+        "window_vtp_da_vwap": null,
+        "window_max_offer_price": 1078.12
+      },
+      {
+        "date": "2026-11-09",
+        "label": "Nov 9 (08:00-11:00)",
+        "category": "tight_margin",
+        "window_sp_start": 17,
+        "window_sp_end": 22,
+        "day_qcv_mwh": 3839.99,
+        "day_qcv_vs_normal_pct": 6.17,
+        "day_offer_mwh": 42877.79,
+        "day_offer_so_mwh": 11845.85,
+        "day_bid_so_mwh": 0.0,
+        "day_offer_vwap": 620.78,
+        "day_max_offer_price": 1672.06,
+        "day_avg_sbp": 288.8,
+        "window_qcv_mwh": 289.42,
+        "normal_window_qcv_mwh": 295.81,
+        "window_qcv_vs_normal_pct": -2.16,
+        "window_offer_mwh": 5487.61,
+        "normal_window_offer_mwh": 6265.32,
+        "window_offer_vs_normal_pct": -12.41,
+        "window_boa_offer_vwap": 319.45,
+        "window_vtp_mid_vwap": 291.08,
+        "window_vtp_da_vwap": 266.92,
+        "window_max_offer_price": 994.0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "Nov 24 (grid constraint)",
+        "category": "constraint",
+        "window_sp_start": 33,
+        "window_sp_end": 40,
+        "day_qcv_mwh": 3385.51,
+        "day_qcv_vs_normal_pct": -6.4,
+        "day_offer_mwh": 139294.41,
+        "day_offer_so_mwh": 63039.68,
+        "day_bid_so_mwh": -136962.53,
+        "day_offer_vwap": 325.53,
+        "day_max_offer_price": 999.9,
+        "day_avg_sbp": 204.36,
+        "window_qcv_mwh": 1070.17,
+        "normal_window_qcv_mwh": 1105.41,
+        "window_qcv_vs_normal_pct": -3.19,
+        "window_offer_mwh": 30597.1,
+        "normal_window_offer_mwh": 10534.07,
+        "window_offer_vs_normal_pct": 190.46,
+        "window_boa_offer_vwap": 461.18,
+        "window_vtp_mid_vwap": 221.15,
+        "window_vtp_da_vwap": 216.35,
+        "window_max_offer_price": 999.9
+      },
+      {
+        "date": "2026-11-25",
+        "label": "Nov 25 (grid constraint)",
+        "category": "constraint",
+        "window_sp_start": 33,
+        "window_sp_end": 40,
+        "day_qcv_mwh": 3391.63,
+        "day_qcv_vs_normal_pct": -6.23,
+        "day_offer_mwh": 124147.55,
+        "day_offer_so_mwh": 8990.05,
+        "day_bid_so_mwh": -115304.13,
+        "day_offer_vwap": 337.49,
+        "day_max_offer_price": 685.67,
+        "day_avg_sbp": 200.05,
+        "window_qcv_mwh": 1040.37,
+        "normal_window_qcv_mwh": 1105.41,
+        "window_qcv_vs_normal_pct": -5.88,
+        "window_offer_mwh": 23440.09,
+        "normal_window_offer_mwh": 10534.07,
+        "window_offer_vs_normal_pct": 122.52,
+        "window_boa_offer_vwap": 464.72,
+        "window_vtp_mid_vwap": 219.86,
+        "window_vtp_da_vwap": 228.08,
+        "window_max_offer_price": 674.0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "Nov 26 (grid constraint)",
+        "category": "constraint",
+        "window_sp_start": 33,
+        "window_sp_end": 40,
+        "day_qcv_mwh": 3377.05,
+        "day_qcv_vs_normal_pct": -6.63,
+        "day_offer_mwh": 147950.71,
+        "day_offer_so_mwh": 80677.29,
+        "day_bid_so_mwh": -130631.91,
+        "day_offer_vwap": 559.62,
+        "day_max_offer_price": 1699.0,
+        "day_avg_sbp": 220.29,
+        "window_qcv_mwh": 996.28,
+        "normal_window_qcv_mwh": 1105.41,
+        "window_qcv_vs_normal_pct": -9.87,
+        "window_offer_mwh": 31174.12,
+        "normal_window_offer_mwh": 10534.07,
+        "window_offer_vs_normal_pct": 195.94,
+        "window_boa_offer_vwap": 923.82,
+        "window_vtp_mid_vwap": 250.51,
+        "window_vtp_da_vwap": 226.63,
+        "window_max_offer_price": 1699.0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "Nov 27 (grid constraint)",
+        "category": "constraint",
+        "window_sp_start": 33,
+        "window_sp_end": 40,
+        "day_qcv_mwh": 3396.02,
+        "day_qcv_vs_normal_pct": -6.11,
+        "day_offer_mwh": 104100.07,
+        "day_offer_so_mwh": 40854.27,
+        "day_bid_so_mwh": -89810.66,
+        "day_offer_vwap": 543.33,
+        "day_max_offer_price": 1690.0,
+        "day_avg_sbp": 228.17,
+        "window_qcv_mwh": 1078.9,
+        "normal_window_qcv_mwh": 1105.41,
+        "window_qcv_vs_normal_pct": -2.4,
+        "window_offer_mwh": 15970.58,
+        "normal_window_offer_mwh": 10534.07,
+        "window_offer_vs_normal_pct": 51.61,
+        "window_boa_offer_vwap": 851.63,
+        "window_vtp_mid_vwap": 265.16,
+        "window_vtp_da_vwap": 284.44,
+        "window_max_offer_price": 1690.0
+      }
+    ],
+    "sp_profiles": [
+      {
+        "sp": 1,
+        "clock": "00:00",
+        "emn_qcv_mwh": 8.117,
+        "normal_qcv_mwh": 7.173,
+        "emn_offer_mwh": 1568.3,
+        "normal_offer_mwh": 915.6,
+        "emn_sbp": 150.21,
+        "normal_sbp": 175.05
+      },
+      {
+        "sp": 2,
+        "clock": "00:30",
+        "emn_qcv_mwh": 2.265,
+        "normal_qcv_mwh": 2.344,
+        "emn_offer_mwh": 1553.35,
+        "normal_offer_mwh": 950.19,
+        "emn_sbp": 165.98,
+        "normal_sbp": 175.54
+      },
+      {
+        "sp": 3,
+        "clock": "01:00",
+        "emn_qcv_mwh": 2.234,
+        "normal_qcv_mwh": 3.546,
+        "emn_offer_mwh": 1595.94,
+        "normal_offer_mwh": 956.14,
+        "emn_sbp": 167.66,
+        "normal_sbp": 173.42
+      },
+      {
+        "sp": 4,
+        "clock": "01:30",
+        "emn_qcv_mwh": 1.898,
+        "normal_qcv_mwh": 2.266,
+        "emn_offer_mwh": 1633.19,
+        "normal_offer_mwh": 928.55,
+        "emn_sbp": 150.34,
+        "normal_sbp": 169.73
+      },
+      {
+        "sp": 5,
+        "clock": "02:00",
+        "emn_qcv_mwh": 1.14,
+        "normal_qcv_mwh": 1.035,
+        "emn_offer_mwh": 1587.05,
+        "normal_offer_mwh": 920.72,
+        "emn_sbp": 150.31,
+        "normal_sbp": 173.26
+      },
+      {
+        "sp": 6,
+        "clock": "02:30",
+        "emn_qcv_mwh": 0.567,
+        "normal_qcv_mwh": 0.265,
+        "emn_offer_mwh": 1606.33,
+        "normal_offer_mwh": 915.8,
+        "emn_sbp": 151.64,
+        "normal_sbp": 167.07
+      },
+      {
+        "sp": 7,
+        "clock": "03:00",
+        "emn_qcv_mwh": 0.449,
+        "normal_qcv_mwh": 0.276,
+        "emn_offer_mwh": 1616.0,
+        "normal_offer_mwh": 934.29,
+        "emn_sbp": 157.39,
+        "normal_sbp": 168.81
+      },
+      {
+        "sp": 8,
+        "clock": "03:30",
+        "emn_qcv_mwh": 0.476,
+        "normal_qcv_mwh": -0.059,
+        "emn_offer_mwh": 1467.62,
+        "normal_offer_mwh": 913.49,
+        "emn_sbp": 148.94,
+        "normal_sbp": 171.82
+      },
+      {
+        "sp": 9,
+        "clock": "04:00",
+        "emn_qcv_mwh": 0.452,
+        "normal_qcv_mwh": 0.005,
+        "emn_offer_mwh": 1518.12,
+        "normal_offer_mwh": 916.85,
+        "emn_sbp": 149.16,
+        "normal_sbp": 165.09
+      },
+      {
+        "sp": 10,
+        "clock": "04:30",
+        "emn_qcv_mwh": 0.388,
+        "normal_qcv_mwh": -0.035,
+        "emn_offer_mwh": 1514.02,
+        "normal_offer_mwh": 958.01,
+        "emn_sbp": 152.41,
+        "normal_sbp": 163.06
+      },
+      {
+        "sp": 11,
+        "clock": "05:00",
+        "emn_qcv_mwh": 12.057,
+        "normal_qcv_mwh": 11.059,
+        "emn_offer_mwh": 1728.78,
+        "normal_offer_mwh": 1021.44,
+        "emn_sbp": 163.12,
+        "normal_sbp": 170.13
+      },
+      {
+        "sp": 12,
+        "clock": "05:30",
+        "emn_qcv_mwh": 17.764,
+        "normal_qcv_mwh": 17.932,
+        "emn_offer_mwh": 1740.84,
+        "normal_offer_mwh": 1019.95,
+        "emn_sbp": 153.47,
+        "normal_sbp": 177.87
+      },
+      {
+        "sp": 13,
+        "clock": "06:00",
+        "emn_qcv_mwh": 23.513,
+        "normal_qcv_mwh": 24.139,
+        "emn_offer_mwh": 1991.63,
+        "normal_offer_mwh": 1145.98,
+        "emn_sbp": 181.04,
+        "normal_sbp": 174.03
+      },
+      {
+        "sp": 14,
+        "clock": "06:30",
+        "emn_qcv_mwh": 25.824,
+        "normal_qcv_mwh": 26.584,
+        "emn_offer_mwh": 2062.03,
+        "normal_offer_mwh": 1151.3,
+        "emn_sbp": 214.53,
+        "normal_sbp": 214.87
+      },
+      {
+        "sp": 15,
+        "clock": "07:00",
+        "emn_qcv_mwh": 27.474,
+        "normal_qcv_mwh": 28.176,
+        "emn_offer_mwh": 2190.08,
+        "normal_offer_mwh": 1214.81,
+        "emn_sbp": 242.63,
+        "normal_sbp": 209.76
+      },
+      {
+        "sp": 16,
+        "clock": "07:30",
+        "emn_qcv_mwh": 29.909,
+        "normal_qcv_mwh": 30.441,
+        "emn_offer_mwh": 2323.49,
+        "normal_offer_mwh": 1299.51,
+        "emn_sbp": 250.92,
+        "normal_sbp": 232.85
+      },
+      {
+        "sp": 17,
+        "clock": "08:00",
+        "emn_qcv_mwh": 36.72,
+        "normal_qcv_mwh": 37.925,
+        "emn_offer_mwh": 2231.16,
+        "normal_offer_mwh": 1187.01,
+        "emn_sbp": 258.21,
+        "normal_sbp": 209.15
+      },
+      {
+        "sp": 18,
+        "clock": "08:30",
+        "emn_qcv_mwh": 43.209,
+        "normal_qcv_mwh": 44.841,
+        "emn_offer_mwh": 2232.0,
+        "normal_offer_mwh": 1115.18,
+        "emn_sbp": 261.71,
+        "normal_sbp": 209.55
+      },
+      {
+        "sp": 19,
+        "clock": "09:00",
+        "emn_qcv_mwh": 45.809,
+        "normal_qcv_mwh": 47.885,
+        "emn_offer_mwh": 2292.32,
+        "normal_offer_mwh": 1055.42,
+        "emn_sbp": 248.41,
+        "normal_sbp": 214.49
+      },
+      {
+        "sp": 20,
+        "clock": "09:30",
+        "emn_qcv_mwh": 49.547,
+        "normal_qcv_mwh": 52.19,
+        "emn_offer_mwh": 2337.76,
+        "normal_offer_mwh": 1014.98,
+        "emn_sbp": 252.89,
+        "normal_sbp": 223.79
+      },
+      {
+        "sp": 21,
+        "clock": "10:00",
+        "emn_qcv_mwh": 52.89,
+        "normal_qcv_mwh": 56.048,
+        "emn_offer_mwh": 2349.85,
+        "normal_offer_mwh": 963.87,
+        "emn_sbp": 231.28,
+        "normal_sbp": 191.67
+      },
+      {
+        "sp": 22,
+        "clock": "10:30",
+        "emn_qcv_mwh": 53.209,
+        "normal_qcv_mwh": 56.919,
+        "emn_offer_mwh": 2379.17,
+        "normal_offer_mwh": 928.86,
+        "emn_sbp": 246.21,
+        "normal_sbp": 187.59
+      },
+      {
+        "sp": 23,
+        "clock": "11:00",
+        "emn_qcv_mwh": 54.738,
+        "normal_qcv_mwh": 58.516,
+        "emn_offer_mwh": 2354.72,
+        "normal_offer_mwh": 850.5,
+        "emn_sbp": 230.75,
+        "normal_sbp": 182.34
+      },
+      {
+        "sp": 24,
+        "clock": "11:30",
+        "emn_qcv_mwh": 54.225,
+        "normal_qcv_mwh": 58.607,
+        "emn_offer_mwh": 2443.46,
+        "normal_offer_mwh": 886.35,
+        "emn_sbp": 244.62,
+        "normal_sbp": 186.35
+      },
+      {
+        "sp": 25,
+        "clock": "12:00",
+        "emn_qcv_mwh": 54.443,
+        "normal_qcv_mwh": 58.635,
+        "emn_offer_mwh": 2402.95,
+        "normal_offer_mwh": 905.99,
+        "emn_sbp": 232.41,
+        "normal_sbp": 200.66
+      },
+      {
+        "sp": 26,
+        "clock": "12:30",
+        "emn_qcv_mwh": 56.923,
+        "normal_qcv_mwh": 61.014,
+        "emn_offer_mwh": 2482.9,
+        "normal_offer_mwh": 939.21,
+        "emn_sbp": 223.92,
+        "normal_sbp": 210.33
+      },
+      {
+        "sp": 27,
+        "clock": "13:00",
+        "emn_qcv_mwh": 54.5,
+        "normal_qcv_mwh": 57.93,
+        "emn_offer_mwh": 2532.13,
+        "normal_offer_mwh": 1007.54,
+        "emn_sbp": 229.14,
+        "normal_sbp": 209.77
+      },
+      {
+        "sp": 28,
+        "clock": "13:30",
+        "emn_qcv_mwh": 52.959,
+        "normal_qcv_mwh": 56.563,
+        "emn_offer_mwh": 2587.62,
+        "normal_offer_mwh": 1024.82,
+        "emn_sbp": 243.37,
+        "normal_sbp": 212.11
+      },
+      {
+        "sp": 29,
+        "clock": "14:00",
+        "emn_qcv_mwh": 51.011,
+        "normal_qcv_mwh": 54.699,
+        "emn_offer_mwh": 2624.07,
+        "normal_offer_mwh": 1164.22,
+        "emn_sbp": 267.02,
+        "normal_sbp": 241.65
+      },
+      {
+        "sp": 30,
+        "clock": "14:30",
+        "emn_qcv_mwh": 52.65,
+        "normal_qcv_mwh": 55.654,
+        "emn_offer_mwh": 2559.82,
+        "normal_offer_mwh": 1158.99,
+        "emn_sbp": 272.8,
+        "normal_sbp": 237.73
+      },
+      {
+        "sp": 31,
+        "clock": "15:00",
+        "emn_qcv_mwh": 56.747,
+        "normal_qcv_mwh": 57.058,
+        "emn_offer_mwh": 2668.86,
+        "normal_offer_mwh": 1164.98,
+        "emn_sbp": 271.53,
+        "normal_sbp": 233.34
+      },
+      {
+        "sp": 32,
+        "clock": "15:30",
+        "emn_qcv_mwh": 57.717,
+        "normal_qcv_mwh": 58.029,
+        "emn_offer_mwh": 2723.04,
+        "normal_offer_mwh": 1202.98,
+        "emn_sbp": 271.99,
+        "normal_sbp": 243.25
+      },
+      {
+        "sp": 33,
+        "clock": "16:00",
+        "emn_qcv_mwh": 64.025,
+        "normal_qcv_mwh": 66.228,
+        "emn_offer_mwh": 2901.06,
+        "normal_offer_mwh": 1274.04,
+        "emn_sbp": 279.86,
+        "normal_sbp": 242.71
+      },
+      {
+        "sp": 34,
+        "clock": "16:30",
+        "emn_qcv_mwh": 76.28,
+        "normal_qcv_mwh": 75.117,
+        "emn_offer_mwh": 2815.04,
+        "normal_offer_mwh": 1326.13,
+        "emn_sbp": 331.64,
+        "normal_sbp": 235.23
+      },
+      {
+        "sp": 35,
+        "clock": "17:00",
+        "emn_qcv_mwh": 93.128,
+        "normal_qcv_mwh": 89.932,
+        "emn_offer_mwh": 2758.93,
+        "normal_offer_mwh": 1387.67,
+        "emn_sbp": 342.58,
+        "normal_sbp": 248.81
+      },
+      {
+        "sp": 36,
+        "clock": "17:30",
+        "emn_qcv_mwh": 112.613,
+        "normal_qcv_mwh": 108.174,
+        "emn_offer_mwh": 2696.43,
+        "normal_offer_mwh": 1392.59,
+        "emn_sbp": 343.05,
+        "normal_sbp": 234.33
+      },
+      {
+        "sp": 37,
+        "clock": "18:00",
+        "emn_qcv_mwh": 142.886,
+        "normal_qcv_mwh": 165.93,
+        "emn_offer_mwh": 2682.12,
+        "normal_offer_mwh": 1299.12,
+        "emn_sbp": 258.62,
+        "normal_sbp": 232.85
+      },
+      {
+        "sp": 38,
+        "clock": "18:30",
+        "emn_qcv_mwh": 163.433,
+        "normal_qcv_mwh": 187.367,
+        "emn_offer_mwh": 2699.48,
+        "normal_offer_mwh": 1273.36,
+        "emn_sbp": 278.56,
+        "normal_sbp": 218.0
+      },
+      {
+        "sp": 39,
+        "clock": "19:00",
+        "emn_qcv_mwh": 175.355,
+        "normal_qcv_mwh": 201.063,
+        "emn_offer_mwh": 2576.38,
+        "normal_offer_mwh": 1282.81,
+        "emn_sbp": 277.33,
+        "normal_sbp": 232.15
+      },
+      {
+        "sp": 40,
+        "clock": "19:30",
+        "emn_qcv_mwh": 187.649,
+        "normal_qcv_mwh": 211.602,
+        "emn_offer_mwh": 2481.96,
+        "normal_offer_mwh": 1298.35,
+        "emn_sbp": 288.98,
+        "normal_sbp": 246.03
+      },
+      {
+        "sp": 41,
+        "clock": "20:00",
+        "emn_qcv_mwh": 192.543,
+        "normal_qcv_mwh": 216.283,
+        "emn_offer_mwh": 2365.0,
+        "normal_offer_mwh": 1312.44,
+        "emn_sbp": 254.03,
+        "normal_sbp": 220.14
+      },
+      {
+        "sp": 42,
+        "clock": "20:30",
+        "emn_qcv_mwh": 195.991,
+        "normal_qcv_mwh": 219.327,
+        "emn_offer_mwh": 2320.51,
+        "normal_offer_mwh": 1246.77,
+        "emn_sbp": 246.85,
+        "normal_sbp": 226.53
+      },
+      {
+        "sp": 43,
+        "clock": "21:00",
+        "emn_qcv_mwh": 192.749,
+        "normal_qcv_mwh": 217.001,
+        "emn_offer_mwh": 1897.01,
+        "normal_offer_mwh": 1176.87,
+        "emn_sbp": 205.29,
+        "normal_sbp": 217.9
+      },
+      {
+        "sp": 44,
+        "clock": "21:30",
+        "emn_qcv_mwh": 185.529,
+        "normal_qcv_mwh": 207.836,
+        "emn_offer_mwh": 1748.44,
+        "normal_offer_mwh": 1135.51,
+        "emn_sbp": 209.85,
+        "normal_sbp": 208.15
+      },
+      {
+        "sp": 45,
+        "clock": "22:00",
+        "emn_qcv_mwh": 172.699,
+        "normal_qcv_mwh": 194.297,
+        "emn_offer_mwh": 1668.24,
+        "normal_offer_mwh": 1078.12,
+        "emn_sbp": 178.98,
+        "normal_sbp": 182.1
+      },
+      {
+        "sp": 46,
+        "clock": "22:30",
+        "emn_qcv_mwh": 164.371,
+        "normal_qcv_mwh": 186.452,
+        "emn_offer_mwh": 1572.43,
+        "normal_offer_mwh": 1054.63,
+        "emn_sbp": 173.47,
+        "normal_sbp": 171.37
+      },
+      {
+        "sp": 47,
+        "clock": "23:00",
+        "emn_qcv_mwh": 129.528,
+        "normal_qcv_mwh": 139.349,
+        "emn_offer_mwh": 1407.97,
+        "normal_offer_mwh": 1077.93,
+        "emn_sbp": 180.54,
+        "normal_sbp": 185.21
+      },
+      {
+        "sp": 48,
+        "clock": "23:30",
+        "emn_qcv_mwh": 97.138,
+        "normal_qcv_mwh": 103.244,
+        "emn_offer_mwh": 1387.65,
+        "normal_offer_mwh": 1153.09,
+        "emn_sbp": 181.94,
+        "normal_sbp": 188.11
+      }
+    ],
+    "nov_sp_profiles": [
+      {
+        "sp": 1,
+        "clock": "00:00",
+        "emn_qcv_mwh": 6.672,
+        "normal_qcv_mwh": 7.173
+      },
+      {
+        "sp": 2,
+        "clock": "00:30",
+        "emn_qcv_mwh": 2.274,
+        "normal_qcv_mwh": 2.344
+      },
+      {
+        "sp": 3,
+        "clock": "01:00",
+        "emn_qcv_mwh": 2.402,
+        "normal_qcv_mwh": 3.546
+      },
+      {
+        "sp": 4,
+        "clock": "01:30",
+        "emn_qcv_mwh": 1.997,
+        "normal_qcv_mwh": 2.266
+      },
+      {
+        "sp": 5,
+        "clock": "02:00",
+        "emn_qcv_mwh": 1.167,
+        "normal_qcv_mwh": 1.035
+      },
+      {
+        "sp": 6,
+        "clock": "02:30",
+        "emn_qcv_mwh": 0.64,
+        "normal_qcv_mwh": 0.265
+      },
+      {
+        "sp": 7,
+        "clock": "03:00",
+        "emn_qcv_mwh": 0.512,
+        "normal_qcv_mwh": 0.276
+      },
+      {
+        "sp": 8,
+        "clock": "03:30",
+        "emn_qcv_mwh": 0.511,
+        "normal_qcv_mwh": -0.059
+      },
+      {
+        "sp": 9,
+        "clock": "04:00",
+        "emn_qcv_mwh": 0.5,
+        "normal_qcv_mwh": 0.005
+      },
+      {
+        "sp": 10,
+        "clock": "04:30",
+        "emn_qcv_mwh": 0.476,
+        "normal_qcv_mwh": -0.035
+      },
+      {
+        "sp": 11,
+        "clock": "05:00",
+        "emn_qcv_mwh": 10.843,
+        "normal_qcv_mwh": 11.059
+      },
+      {
+        "sp": 12,
+        "clock": "05:30",
+        "emn_qcv_mwh": 16.639,
+        "normal_qcv_mwh": 17.932
+      },
+      {
+        "sp": 13,
+        "clock": "06:00",
+        "emn_qcv_mwh": 23.073,
+        "normal_qcv_mwh": 24.139
+      },
+      {
+        "sp": 14,
+        "clock": "06:30",
+        "emn_qcv_mwh": 25.426,
+        "normal_qcv_mwh": 26.584
+      },
+      {
+        "sp": 15,
+        "clock": "07:00",
+        "emn_qcv_mwh": 27.391,
+        "normal_qcv_mwh": 28.176
+      },
+      {
+        "sp": 16,
+        "clock": "07:30",
+        "emn_qcv_mwh": 29.566,
+        "normal_qcv_mwh": 30.441
+      },
+      {
+        "sp": 17,
+        "clock": "08:00",
+        "emn_qcv_mwh": 36.758,
+        "normal_qcv_mwh": 37.925
+      },
+      {
+        "sp": 18,
+        "clock": "08:30",
+        "emn_qcv_mwh": 43.771,
+        "normal_qcv_mwh": 44.841
+      },
+      {
+        "sp": 19,
+        "clock": "09:00",
+        "emn_qcv_mwh": 46.51,
+        "normal_qcv_mwh": 47.885
+      },
+      {
+        "sp": 20,
+        "clock": "09:30",
+        "emn_qcv_mwh": 50.3,
+        "normal_qcv_mwh": 52.19
+      },
+      {
+        "sp": 21,
+        "clock": "10:00",
+        "emn_qcv_mwh": 53.738,
+        "normal_qcv_mwh": 56.048
+      },
+      {
+        "sp": 22,
+        "clock": "10:30",
+        "emn_qcv_mwh": 53.997,
+        "normal_qcv_mwh": 56.919
+      },
+      {
+        "sp": 23,
+        "clock": "11:00",
+        "emn_qcv_mwh": 55.345,
+        "normal_qcv_mwh": 58.516
+      },
+      {
+        "sp": 24,
+        "clock": "11:30",
+        "emn_qcv_mwh": 54.621,
+        "normal_qcv_mwh": 58.607
+      },
+      {
+        "sp": 25,
+        "clock": "12:00",
+        "emn_qcv_mwh": 54.835,
+        "normal_qcv_mwh": 58.635
+      },
+      {
+        "sp": 26,
+        "clock": "12:30",
+        "emn_qcv_mwh": 57.328,
+        "normal_qcv_mwh": 61.014
+      },
+      {
+        "sp": 27,
+        "clock": "13:00",
+        "emn_qcv_mwh": 54.394,
+        "normal_qcv_mwh": 57.93
+      },
+      {
+        "sp": 28,
+        "clock": "13:30",
+        "emn_qcv_mwh": 52.715,
+        "normal_qcv_mwh": 56.563
+      },
+      {
+        "sp": 29,
+        "clock": "14:00",
+        "emn_qcv_mwh": 50.471,
+        "normal_qcv_mwh": 54.699
+      },
+      {
+        "sp": 30,
+        "clock": "14:30",
+        "emn_qcv_mwh": 52.243,
+        "normal_qcv_mwh": 55.654
+      },
+      {
+        "sp": 31,
+        "clock": "15:00",
+        "emn_qcv_mwh": 56.614,
+        "normal_qcv_mwh": 57.058
+      },
+      {
+        "sp": 32,
+        "clock": "15:30",
+        "emn_qcv_mwh": 57.541,
+        "normal_qcv_mwh": 58.029
+      },
+      {
+        "sp": 33,
+        "clock": "16:00",
+        "emn_qcv_mwh": 64.463,
+        "normal_qcv_mwh": 66.228
+      },
+      {
+        "sp": 34,
+        "clock": "16:30",
+        "emn_qcv_mwh": 77.419,
+        "normal_qcv_mwh": 75.117
+      },
+      {
+        "sp": 35,
+        "clock": "17:00",
+        "emn_qcv_mwh": 96.051,
+        "normal_qcv_mwh": 89.932
+      },
+      {
+        "sp": 36,
+        "clock": "17:30",
+        "emn_qcv_mwh": 117.584,
+        "normal_qcv_mwh": 108.174
+      },
+      {
+        "sp": 37,
+        "clock": "18:00",
+        "emn_qcv_mwh": 152.105,
+        "normal_qcv_mwh": 165.93
+      },
+      {
+        "sp": 38,
+        "clock": "18:30",
+        "emn_qcv_mwh": 174.509,
+        "normal_qcv_mwh": 187.367
+      },
+      {
+        "sp": 39,
+        "clock": "19:00",
+        "emn_qcv_mwh": 188.157,
+        "normal_qcv_mwh": 201.063
+      },
+      {
+        "sp": 40,
+        "clock": "19:30",
+        "emn_qcv_mwh": 200.566,
+        "normal_qcv_mwh": 211.602
+      },
+      {
+        "sp": 41,
+        "clock": "20:00",
+        "emn_qcv_mwh": 205.429,
+        "normal_qcv_mwh": 216.283
+      },
+      {
+        "sp": 42,
+        "clock": "20:30",
+        "emn_qcv_mwh": 209.999,
+        "normal_qcv_mwh": 219.327
+      },
+      {
+        "sp": 43,
+        "clock": "21:00",
+        "emn_qcv_mwh": 206.512,
+        "normal_qcv_mwh": 217.001
+      },
+      {
+        "sp": 44,
+        "clock": "21:30",
+        "emn_qcv_mwh": 199.152,
+        "normal_qcv_mwh": 207.836
+      },
+      {
+        "sp": 45,
+        "clock": "22:00",
+        "emn_qcv_mwh": 185.693,
+        "normal_qcv_mwh": 194.297
+      },
+      {
+        "sp": 46,
+        "clock": "22:30",
+        "emn_qcv_mwh": 176.727,
+        "normal_qcv_mwh": 186.452
+      },
+      {
+        "sp": 47,
+        "clock": "23:00",
+        "emn_qcv_mwh": 138.458,
+        "normal_qcv_mwh": 139.349
+      },
+      {
+        "sp": 48,
+        "clock": "23:30",
+        "emn_qcv_mwh": 103.947,
+        "normal_qcv_mwh": 103.244
+      }
+    ],
+    "regional_alignment": {
+      "full_window": [
+        {
+          "gsp_group": "A",
+          "region_name": "Eastern England",
+          "is_scotland": false,
+          "offer_mwh": 10785.22,
+          "bid_mwh": -14714.93,
+          "net_boa_mwh": -3929.72,
+          "offer_so_mwh": 1991.94,
+          "bid_so_mwh": -1664.22,
+          "vtp_qcv_mwh": 14503.54,
+          "vtp_qcv_share_pct": 13.24,
+          "vtp_comp_gbp": 1544192.31,
+          "action_count": 25318
+        },
+        {
+          "gsp_group": "B",
+          "region_name": "East Midlands",
+          "is_scotland": false,
+          "offer_mwh": 3258.36,
+          "bid_mwh": -2858.52,
+          "net_boa_mwh": 399.85,
+          "offer_so_mwh": 245.1,
+          "bid_so_mwh": -6.27,
+          "vtp_qcv_mwh": 13881.86,
+          "vtp_qcv_share_pct": 12.68,
+          "vtp_comp_gbp": 1478001.6,
+          "action_count": 8188
+        },
+        {
+          "gsp_group": "C",
+          "region_name": "London",
+          "is_scotland": false,
+          "offer_mwh": 543.0,
+          "bid_mwh": 0.0,
+          "net_boa_mwh": 543.0,
+          "offer_so_mwh": 543.0,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 1935.11,
+          "vtp_qcv_share_pct": 1.77,
+          "vtp_comp_gbp": 206031.1,
+          "action_count": 38
+        },
+        {
+          "gsp_group": "D",
+          "region_name": "Merseyside & N Wales",
+          "is_scotland": false,
+          "offer_mwh": 1932.39,
+          "bid_mwh": -1794.97,
+          "net_boa_mwh": 137.42,
+          "offer_so_mwh": 97.08,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 7036.52,
+          "vtp_qcv_share_pct": 6.43,
+          "vtp_comp_gbp": 749178.06,
+          "action_count": 4576
+        },
+        {
+          "gsp_group": "E",
+          "region_name": "West Midlands",
+          "is_scotland": false,
+          "offer_mwh": 5359.75,
+          "bid_mwh": -3096.09,
+          "net_boa_mwh": 2263.66,
+          "offer_so_mwh": 105.43,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 10439.26,
+          "vtp_qcv_share_pct": 9.53,
+          "vtp_comp_gbp": 1111468.46,
+          "action_count": 7090
+        },
+        {
+          "gsp_group": "F",
+          "region_name": "North East England",
+          "is_scotland": false,
+          "offer_mwh": 3120.16,
+          "bid_mwh": -9886.48,
+          "net_boa_mwh": -6766.32,
+          "offer_so_mwh": 4.0,
+          "bid_so_mwh": -115.2,
+          "vtp_qcv_mwh": 6503.43,
+          "vtp_qcv_share_pct": 5.94,
+          "vtp_comp_gbp": 692419.75,
+          "action_count": 11865
+        },
+        {
+          "gsp_group": "G",
+          "region_name": "North West England",
+          "is_scotland": false,
+          "offer_mwh": 8347.75,
+          "bid_mwh": -16145.05,
+          "net_boa_mwh": -7797.3,
+          "offer_so_mwh": 2.2,
+          "bid_so_mwh": -46.87,
+          "vtp_qcv_mwh": 8452.93,
+          "vtp_qcv_share_pct": 7.72,
+          "vtp_comp_gbp": 899983.2,
+          "action_count": 38552
+        },
+        {
+          "gsp_group": "H",
+          "region_name": "Southern England",
+          "is_scotland": false,
+          "offer_mwh": 13512.25,
+          "bid_mwh": -7727.96,
+          "net_boa_mwh": 5784.29,
+          "offer_so_mwh": 3832.08,
+          "bid_so_mwh": -23.73,
+          "vtp_qcv_mwh": 10512.94,
+          "vtp_qcv_share_pct": 9.6,
+          "vtp_comp_gbp": 1119312.93,
+          "action_count": 31493
+        },
+        {
+          "gsp_group": "J",
+          "region_name": "South East England",
+          "is_scotland": false,
+          "offer_mwh": 79128.46,
+          "bid_mwh": -4666.67,
+          "net_boa_mwh": 74461.79,
+          "offer_so_mwh": 21387.45,
+          "bid_so_mwh": -3.92,
+          "vtp_qcv_mwh": 8599.3,
+          "vtp_qcv_share_pct": 7.85,
+          "vtp_comp_gbp": 915567.81,
+          "action_count": 8247
+        },
+        {
+          "gsp_group": "K",
+          "region_name": "South Wales",
+          "is_scotland": false,
+          "offer_mwh": 3681.97,
+          "bid_mwh": -1093.37,
+          "net_boa_mwh": 2588.6,
+          "offer_so_mwh": 1369.21,
+          "bid_so_mwh": -0.08,
+          "vtp_qcv_mwh": 3664.17,
+          "vtp_qcv_share_pct": 3.35,
+          "vtp_comp_gbp": 390124.02,
+          "action_count": 3640
+        },
+        {
+          "gsp_group": "L",
+          "region_name": "South West England",
+          "is_scotland": false,
+          "offer_mwh": 4789.77,
+          "bid_mwh": -1693.2,
+          "net_boa_mwh": 3096.57,
+          "offer_so_mwh": 768.37,
+          "bid_so_mwh": -2.58,
+          "vtp_qcv_mwh": 4759.58,
+          "vtp_qcv_share_pct": 4.35,
+          "vtp_comp_gbp": 506752.89,
+          "action_count": 7229
+        },
+        {
+          "gsp_group": "M",
+          "region_name": "Yorkshire",
+          "is_scotland": false,
+          "offer_mwh": 4076.03,
+          "bid_mwh": -17472.83,
+          "net_boa_mwh": -13396.8,
+          "offer_so_mwh": 3.62,
+          "bid_so_mwh": -1974.08,
+          "vtp_qcv_mwh": 8838.82,
+          "vtp_qcv_share_pct": 8.07,
+          "vtp_comp_gbp": 941069.39,
+          "action_count": 22019
+        },
+        {
+          "gsp_group": "N",
+          "region_name": "Southern Scotland",
+          "is_scotland": true,
+          "offer_mwh": 3049.32,
+          "bid_mwh": -17610.89,
+          "net_boa_mwh": -14561.57,
+          "offer_so_mwh": 524.93,
+          "bid_so_mwh": -6793.57,
+          "vtp_qcv_mwh": 8067.93,
+          "vtp_qcv_share_pct": 7.37,
+          "vtp_comp_gbp": 858992.85,
+          "action_count": 13147
+        },
+        {
+          "gsp_group": "P",
+          "region_name": "Northern Scotland",
+          "is_scotland": true,
+          "offer_mwh": 923.01,
+          "bid_mwh": -36547.95,
+          "net_boa_mwh": -35624.94,
+          "offer_so_mwh": 394.67,
+          "bid_so_mwh": -25570.42,
+          "vtp_qcv_mwh": 2311.54,
+          "vtp_qcv_share_pct": 2.11,
+          "vtp_comp_gbp": 246109.48,
+          "action_count": 11713
+        },
+        {
+          "gsp_group": "UNMAPPED",
+          "region_name": "Unmapped / Transmission",
+          "is_scotland": false,
+          "offer_mwh": 1701905.13,
+          "bid_mwh": -1653957.6,
+          "net_boa_mwh": 47947.53,
+          "offer_so_mwh": 456303.06,
+          "bid_so_mwh": -1313662.36,
+          "vtp_qcv_mwh": 0.0,
+          "vtp_qcv_share_pct": 0.0,
+          "vtp_comp_gbp": 0.0,
+          "action_count": 233257
+        }
+      ],
+      "constraint_emn_days": [
+        {
+          "gsp_group": "A",
+          "region_name": "Eastern England",
+          "is_scotland": false,
+          "offer_mwh": 2945.37,
+          "bid_mwh": -2195.87,
+          "net_boa_mwh": 749.5,
+          "offer_so_mwh": 897.85,
+          "bid_so_mwh": -1433.55,
+          "vtp_qcv_mwh": 1701.46,
+          "vtp_qcv_share_pct": 12.56,
+          "vtp_comp_gbp": 181153.99,
+          "action_count": 3361
+        },
+        {
+          "gsp_group": "B",
+          "region_name": "East Midlands",
+          "is_scotland": false,
+          "offer_mwh": 1075.78,
+          "bid_mwh": -158.12,
+          "net_boa_mwh": 917.66,
+          "offer_so_mwh": 146.68,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 1722.83,
+          "vtp_qcv_share_pct": 12.71,
+          "vtp_comp_gbp": 183430.18,
+          "action_count": 1159
+        },
+        {
+          "gsp_group": "C",
+          "region_name": "London",
+          "is_scotland": false,
+          "offer_mwh": 304.5,
+          "bid_mwh": 0.0,
+          "net_boa_mwh": 304.5,
+          "offer_so_mwh": 304.5,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 212.16,
+          "vtp_qcv_share_pct": 1.57,
+          "vtp_comp_gbp": 22588.21,
+          "action_count": 20
+        },
+        {
+          "gsp_group": "D",
+          "region_name": "Merseyside & N Wales",
+          "is_scotland": false,
+          "offer_mwh": 1249.57,
+          "bid_mwh": -123.17,
+          "net_boa_mwh": 1126.4,
+          "offer_so_mwh": 0.0,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 891.91,
+          "vtp_qcv_share_pct": 6.58,
+          "vtp_comp_gbp": 94961.2,
+          "action_count": 1070
+        },
+        {
+          "gsp_group": "E",
+          "region_name": "West Midlands",
+          "is_scotland": false,
+          "offer_mwh": 1691.35,
+          "bid_mwh": -363.25,
+          "net_boa_mwh": 1328.11,
+          "offer_so_mwh": 3.57,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 1278.32,
+          "vtp_qcv_share_pct": 9.43,
+          "vtp_comp_gbp": 136103.09,
+          "action_count": 1174
+        },
+        {
+          "gsp_group": "F",
+          "region_name": "North East England",
+          "is_scotland": false,
+          "offer_mwh": 854.7,
+          "bid_mwh": -792.81,
+          "net_boa_mwh": 61.88,
+          "offer_so_mwh": 0.0,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 919.47,
+          "vtp_qcv_share_pct": 6.79,
+          "vtp_comp_gbp": 97895.84,
+          "action_count": 1644
+        },
+        {
+          "gsp_group": "G",
+          "region_name": "North West England",
+          "is_scotland": false,
+          "offer_mwh": 3393.6,
+          "bid_mwh": -1455.01,
+          "net_boa_mwh": 1938.58,
+          "offer_so_mwh": 0.0,
+          "bid_so_mwh": 0.0,
+          "vtp_qcv_mwh": 1058.58,
+          "vtp_qcv_share_pct": 7.81,
+          "vtp_comp_gbp": 112707.07,
+          "action_count": 5241
+        },
+        {
+          "gsp_group": "H",
+          "region_name": "Southern England",
+          "is_scotland": false,
+          "offer_mwh": 5839.27,
+          "bid_mwh": -324.51,
+          "net_boa_mwh": 5514.76,
+          "offer_so_mwh": 2694.62,
+          "bid_so_mwh": -22.62,
+          "vtp_qcv_mwh": 1215.09,
+          "vtp_qcv_share_pct": 8.97,
+          "vtp_comp_gbp": 129370.86,
+          "action_count": 4623
+        },
+        {
+          "gsp_group": "J",
+          "region_name": "South East England",
+          "is_scotland": false,
+          "offer_mwh": 30371.27,
+          "bid_mwh": -74.14,
+          "net_boa_mwh": 30297.12,
+          "offer_so_mwh": 13653.55,
+          "bid_so_mwh": -2.26,
+          "vtp_qcv_mwh": 1011.9,
+          "vtp_qcv_share_pct": 7.47,
+          "vtp_comp_gbp": 107737.3,
+          "action_count": 1675
+        },
+        {
+          "gsp_group": "K",
+          "region_name": "South Wales",
+          "is_scotland": false,
+          "offer_mwh": 2054.33,
+          "bid_mwh": -51.09,
+          "net_boa_mwh": 2003.23,
+          "offer_so_mwh": 691.91,
+          "bid_so_mwh": -0.0,
+          "vtp_qcv_mwh": 470.67,
+          "vtp_qcv_share_pct": 3.47,
+          "vtp_comp_gbp": 50112.52,
+          "action_count": 916
+        },
+        {
+          "gsp_group": "L",
+          "region_name": "South West England",
+          "is_scotland": false,
+          "offer_mwh": 1818.37,
+          "bid_mwh": -94.45,
+          "net_boa_mwh": 1723.92,
+          "offer_so_mwh": 226.2,
+          "bid_so_mwh": -2.58,
+          "vtp_qcv_mwh": 558.09,
+          "vtp_qcv_share_pct": 4.12,
+          "vtp_comp_gbp": 59420.01,
+          "action_count": 1197
+        },
+        {
+          "gsp_group": "M",
+          "region_name": "Yorkshire",
+          "is_scotland": false,
+          "offer_mwh": 679.02,
+          "bid_mwh": -2023.38,
+          "net_boa_mwh": -1344.37,
+          "offer_so_mwh": 0.0,
+          "bid_so_mwh": -254.97,
+          "vtp_qcv_mwh": 1166.88,
+          "vtp_qcv_share_pct": 8.61,
+          "vtp_comp_gbp": 124238.23,
+          "action_count": 2275
+        },
+        {
+          "gsp_group": "N",
+          "region_name": "Southern Scotland",
+          "is_scotland": true,
+          "offer_mwh": 1382.19,
+          "bid_mwh": -2923.44,
+          "net_boa_mwh": -1541.25,
+          "offer_so_mwh": 36.2,
+          "bid_so_mwh": -1689.58,
+          "vtp_qcv_mwh": 1022.23,
+          "vtp_qcv_share_pct": 7.54,
+          "vtp_comp_gbp": 108836.86,
+          "action_count": 2559
+        },
+        {
+          "gsp_group": "P",
+          "region_name": "Northern Scotland",
+          "is_scotland": true,
+          "offer_mwh": 208.29,
+          "bid_mwh": -7828.98,
+          "net_boa_mwh": -7620.69,
+          "offer_so_mwh": 0.15,
+          "bid_so_mwh": -6017.0,
+          "vtp_qcv_mwh": 320.61,
+          "vtp_qcv_share_pct": 2.37,
+          "vtp_comp_gbp": 34135.38,
+          "action_count": 2180
+        },
+        {
+          "gsp_group": "UNMAPPED",
+          "region_name": "Unmapped / Transmission",
+          "is_scotland": false,
+          "offer_mwh": 461625.13,
+          "bid_mwh": -487726.09,
+          "net_boa_mwh": -26100.95,
+          "offer_so_mwh": 174906.06,
+          "bid_so_mwh": -463286.66,
+          "vtp_qcv_mwh": 0.0,
+          "vtp_qcv_share_pct": 0.0,
+          "vtp_comp_gbp": 0.0,
+          "action_count": 46390
+        }
+      ],
+      "scotland_summary": {
+        "full_window_vtp_qcv_mwh": 10379.47,
+        "full_window_vtp_share_pct": 9.48,
+        "full_window_vtp_comp_gbp": 1105102.33,
+        "full_window_bid_so_mwh": -32363.99,
+        "scotland_bid_so_sps": 788,
+        "scotland_and_ew_split_sps": 175,
+        "conflict_sps_with_vtp_qcv": 764,
+        "conflict_vtp_qcv_mwh": 5533.16,
+        "conflict_vtp_pct_of_scotland_qcv": 53.31,
+        "conflict_vtp_comp_gbp": 589115.33,
+        "constraint_emn_vtp_qcv_mwh": 1342.84,
+        "constraint_emn_vtp_share_pct": 9.91,
+        "constraint_emn_bid_so_mwh": -7706.58,
+        "constraint_emn_ew_offer_so_mwh": 18618.88,
+        "constraint_emn_conflict_qcv_mwh": 947.8,
+        "constraint_emn_conflict_comp_gbp": 100911.79
+      }
+    }
+  },
+  "part3_direct_vtp_boa": {
+    "total_rows": 16686,
+    "distinct_units": 49,
+    "distinct_parties": 9,
+    "offer_rows": 6000,
+    "offer_mwh": 4896.88,
+    "offer_so_mwh": 186.52,
+    "offer_energy_mwh": 4710.36,
+    "offer_so_share_pct": 3.81,
+    "offer_cost_gbp": 1204918.59,
+    "offer_vwap_gbp_mwh": 246.06,
+    "offer_min_price": 0.0,
+    "offer_max_price": 685.67,
+    "bid_rows": 10686,
+    "bid_mwh": -13546.88,
+    "bid_so_mwh": -2128.12,
+    "bid_energy_mwh": -11418.75,
+    "bid_so_share_pct": 15.71,
+    "bid_cost_gbp": -2349152.03,
+    "bid_vwap_gbp_mwh": 173.41,
+    "bid_min_price": -290.1,
+    "bid_max_price": 300.0,
+    "overlap_units_in_p415": 7,
+    "overlap_parties_in_p415": 2,
+    "same_sp_unit_overlap_rows": 52,
+    "same_sp_party_overlap_rows": 277,
+    "by_party": [
+      {
+        "party_id": "HABITAT",
+        "unit_count": 20,
+        "offer_mwh": 1810.35,
+        "offer_so_mwh": 155.8,
+        "offer_vwap": 232.39,
+        "offer_cost_gbp": 420709.89,
+        "offer_count": 2047,
+        "bid_mwh": -8997.32,
+        "bid_so_mwh": -1860.36,
+        "bid_vwap": 173.75,
+        "bid_cost_gbp": -1563243.62,
+        "bid_count": 5777,
+        "total_abs_mwh": 10807.67,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      },
+      {
+        "party_id": "CENDEPUK",
+        "unit_count": 3,
+        "offer_mwh": 1095.1,
+        "offer_so_mwh": 0.77,
+        "offer_vwap": 215.5,
+        "offer_cost_gbp": 235993.74,
+        "offer_count": 1674,
+        "bid_mwh": -2860.95,
+        "bid_so_mwh": -230.68,
+        "bid_vwap": 176.02,
+        "bid_cost_gbp": -503574.53,
+        "bid_count": 2341,
+        "total_abs_mwh": 3956.05,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      },
+      {
+        "party_id": "FORSA",
+        "unit_count": 8,
+        "offer_mwh": 1460.46,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 290.29,
+        "offer_cost_gbp": 423959.5,
+        "offer_count": 378,
+        "bid_mwh": -482.52,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 204.35,
+        "bid_cost_gbp": -98601.11,
+        "bid_count": 149,
+        "total_abs_mwh": 1942.98,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      },
+      {
+        "party_id": "ZENOBE1",
+        "unit_count": 3,
+        "offer_mwh": 230.62,
+        "offer_so_mwh": 10.77,
+        "offer_vwap": 229.23,
+        "offer_cost_gbp": 52864.56,
+        "offer_count": 978,
+        "bid_mwh": -437.7,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 165.4,
+        "bid_cost_gbp": -72397.2,
+        "bid_count": 914,
+        "total_abs_mwh": 668.32,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      },
+      {
+        "party_id": "LONDELEC",
+        "unit_count": 6,
+        "offer_mwh": 123.99,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 227.98,
+        "offer_cost_gbp": 28266.6,
+        "offer_count": 242,
+        "bid_mwh": -405.73,
+        "bid_so_mwh": -37.08,
+        "bid_vwap": 129.61,
+        "bid_cost_gbp": -52585.46,
+        "bid_count": 367,
+        "total_abs_mwh": 529.71,
+        "also_in_p415": true,
+        "same_sp_p415_unit_overlap_rows": 25,
+        "same_sp_p415_party_overlap_rows": 235
+      },
+      {
+        "party_id": "FLEXTRCY",
+        "unit_count": 3,
+        "offer_mwh": 89.43,
+        "offer_so_mwh": 12.15,
+        "offer_vwap": 230.93,
+        "offer_cost_gbp": 20651.0,
+        "offer_count": 460,
+        "bid_mwh": -182.78,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 165.51,
+        "bid_cost_gbp": -30251.35,
+        "bid_count": 922,
+        "total_abs_mwh": 272.2,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      },
+      {
+        "party_id": "DANSKE",
+        "unit_count": 2,
+        "offer_mwh": 32.34,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 199.97,
+        "offer_cost_gbp": 6467.48,
+        "offer_count": 58,
+        "bid_mwh": -179.88,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 158.43,
+        "bid_cost_gbp": -28498.76,
+        "bid_count": 216,
+        "total_abs_mwh": 212.22,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      },
+      {
+        "party_id": "ENDECO",
+        "unit_count": 3,
+        "offer_mwh": 50.02,
+        "offer_so_mwh": 7.03,
+        "offer_vwap": 266.49,
+        "offer_cost_gbp": 13329.17,
+        "offer_count": 161,
+        "bid_mwh": 0.0,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": null,
+        "bid_cost_gbp": 0.0,
+        "bid_count": 0,
+        "total_abs_mwh": 50.02,
+        "also_in_p415": true,
+        "same_sp_p415_unit_overlap_rows": 27,
+        "same_sp_p415_party_overlap_rows": 42
+      },
+      {
+        "party_id": "ENOC",
+        "unit_count": 1,
+        "offer_mwh": 4.58,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 584.0,
+        "offer_cost_gbp": 2676.67,
+        "offer_count": 2,
+        "bid_mwh": 0.0,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": null,
+        "bid_cost_gbp": 0.0,
+        "bid_count": 0,
+        "total_abs_mwh": 4.58,
+        "also_in_p415": false,
+        "same_sp_p415_unit_overlap_rows": 0,
+        "same_sp_p415_party_overlap_rows": 0
+      }
+    ],
+    "top_units": [
+      {
+        "bmu_id": "V__PHABI010",
+        "party_id": "HABITAT",
+        "gsp_group": "P",
+        "offer_mwh": 162.87,
+        "offer_so_mwh": 118.33,
+        "offer_vwap": 232.18,
+        "bid_mwh": -3790.07,
+        "bid_so_mwh": -1307.22,
+        "bid_vwap": 175.33,
+        "total_abs_mwh": 3952.93,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__MCEND001",
+        "party_id": "CENDEPUK",
+        "gsp_group": "M",
+        "offer_mwh": 449.51,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 209.46,
+        "bid_mwh": -2333.06,
+        "bid_so_mwh": -230.68,
+        "bid_vwap": 177.62,
+        "total_abs_mwh": 2782.57,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__PHABI006",
+        "party_id": "HABITAT",
+        "gsp_group": "P",
+        "offer_mwh": 11.28,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 236.7,
+        "bid_mwh": -2130.1,
+        "bid_so_mwh": -518.64,
+        "bid_vwap": 171.03,
+        "total_abs_mwh": 2141.38,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__GHABI016",
+        "party_id": "HABITAT",
+        "gsp_group": "G",
+        "offer_mwh": 214.4,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 229.63,
+        "bid_mwh": -650.85,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 181.31,
+        "total_abs_mwh": 865.26,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__GHABI020",
+        "party_id": "HABITAT",
+        "gsp_group": "G",
+        "offer_mwh": 21.03,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 244.39,
+        "bid_mwh": -839.67,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 168.86,
+        "total_abs_mwh": 860.7,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__LCEND005",
+        "party_id": "CENDEPUK",
+        "gsp_group": "L",
+        "offer_mwh": 403.64,
+        "offer_so_mwh": 0.77,
+        "offer_vwap": 216.08,
+        "bid_mwh": -221.77,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 172.06,
+        "total_abs_mwh": 625.41,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__BCEND004",
+        "party_id": "CENDEPUK",
+        "gsp_group": "B",
+        "offer_mwh": 241.95,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 225.76,
+        "bid_mwh": -306.13,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 166.66,
+        "total_abs_mwh": 548.07,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__JHABI009",
+        "party_id": "HABITAT",
+        "gsp_group": "J",
+        "offer_mwh": 344.99,
+        "offer_so_mwh": 37.47,
+        "offer_vwap": 235.68,
+        "bid_mwh": -185.03,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 176.58,
+        "total_abs_mwh": 530.02,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__HZENO004",
+        "party_id": "ZENOBE1",
+        "gsp_group": "H",
+        "offer_mwh": 167.02,
+        "offer_so_mwh": 1.95,
+        "offer_vwap": 220.8,
+        "bid_mwh": -288.61,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 164.38,
+        "total_abs_mwh": 455.63,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__HHABI019",
+        "party_id": "HABITAT",
+        "gsp_group": "H",
+        "offer_mwh": 238.55,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 228.86,
+        "bid_mwh": -187.56,
+        "bid_so_mwh": -5.58,
+        "bid_vwap": 179.25,
+        "total_abs_mwh": 426.11,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__BHABI012",
+        "party_id": "HABITAT",
+        "gsp_group": "B",
+        "offer_mwh": 210.22,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 239.02,
+        "bid_mwh": -208.25,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 184.37,
+        "total_abs_mwh": 418.47,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__GFORS002",
+        "party_id": "FORSA",
+        "gsp_group": "G",
+        "offer_mwh": 248.54,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 295.67,
+        "bid_mwh": -159.0,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 192.84,
+        "total_abs_mwh": 407.54,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__GFORS001",
+        "party_id": "FORSA",
+        "gsp_group": "G",
+        "offer_mwh": 320.02,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 290.27,
+        "bid_mwh": -70.67,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 189.18,
+        "total_abs_mwh": 390.68,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__GFORS003",
+        "party_id": "FORSA",
+        "gsp_group": "G",
+        "offer_mwh": 313.34,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 286.51,
+        "bid_mwh": -73.67,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 214.9,
+        "total_abs_mwh": 387.01,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__HHABI008",
+        "party_id": "HABITAT",
+        "gsp_group": "H",
+        "offer_mwh": 171.18,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 229.98,
+        "bid_mwh": -213.73,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 185.73,
+        "total_abs_mwh": 384.91,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__AHABI018",
+        "party_id": "HABITAT",
+        "gsp_group": "A",
+        "offer_mwh": 126.92,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 247.74,
+        "bid_mwh": -148.77,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 177.82,
+        "total_abs_mwh": 275.68,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__KHABI007",
+        "party_id": "HABITAT",
+        "gsp_group": "K",
+        "offer_mwh": 109.6,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 241.54,
+        "bid_mwh": -111.27,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 188.06,
+        "total_abs_mwh": 220.87,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__JZENO001",
+        "party_id": "ZENOBE1",
+        "gsp_group": "J",
+        "offer_mwh": 58.42,
+        "offer_so_mwh": 7.32,
+        "offer_vwap": 242.48,
+        "bid_mwh": -148.89,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 167.42,
+        "total_abs_mwh": 207.31,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__NFORS003",
+        "party_id": "FORSA",
+        "gsp_group": "N",
+        "offer_mwh": 145.0,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 286.12,
+        "bid_mwh": -29.0,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 215.13,
+        "total_abs_mwh": 174.0,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      },
+      {
+        "bmu_id": "V__FFORS001",
+        "party_id": "FORSA",
+        "gsp_group": "F",
+        "offer_mwh": 77.6,
+        "offer_so_mwh": 0.0,
+        "offer_vwap": 291.0,
+        "bid_mwh": -93.85,
+        "bid_so_mwh": 0.0,
+        "bid_vwap": 210.73,
+        "total_abs_mwh": 171.45,
+        "also_in_p415": false,
+        "same_sp_p415_overlap_rows": 0
+      }
+    ]
+  }
+}

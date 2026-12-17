@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700">
+<rect x="0.0" y="0.0" width="1240.0" height="700.0" fill="#FFFFFF"/>
+<rect x="0.6" y="0.6" width="1238.8" height="698.8" fill="none" stroke="#E2E8F0" stroke-width="1.20"/>
+<rect x="0.0" y="0.0" width="1240.0" height="4.0" fill="#0F172A"/>
+<rect x="0.0" y="0.0" width="120.0" height="4.0" fill="#2563EB"/>
+<text x="36.0" y="36.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="700" fill="#0F172A" text-anchor="start">Do VTPs Turn Down More When the Grid Needs Balancing?</text>
+<text x="36.0" y="56.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#475569" text-anchor="start">Raw link across all half-hours vs. comparing the same half-hour across different days (removing routine time-of-day schedules)</text>
+<line x1="36.0" y1="68.0" x2="1204.0" y2="68.0" stroke="#E2E8F0" stroke-width="1.00"/>
+<line x1="36.0" y1="664.0" x2="1204.0" y2="664.0" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="36.0" y="684.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748B" text-anchor="start">Window: 31 days (1,488 half-hours). Correlation ranges from -1.0 (opposite) to +1.0 (perfect match).</text>
+<text x="1204.0" y="684.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569" text-anchor="end">Source: Elexon BMRS (ISPSTACK) &amp; SAA-I014</text>
+<rect x="36.0" y="84.0" width="590.0" height="560.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="6.0"/>
+<text x="52.0" y="110.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">A. Total VTP Turn-Down vs. Balancing &amp; Price Measures</text>
+<text x="52.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">Dark blue = raw link; Teal = same half-hour across different days</text>
+<rect x="52.0" y="140.0" width="12.0" height="10.0" fill="#1E3A5F" rx="2.0"/>
+<text x="70.0" y="149.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#0F172A" text-anchor="start">Raw correlation (all half-hours)</text>
+<rect x="261.0" y="140.0" width="12.0" height="10.0" fill="#0D9488" rx="2.0"/>
+<text x="279.0" y="149.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#0F172A" text-anchor="start">Same half-hour across days (routine removed)</text>
+<line x1="409.1" y1="162.0" x2="409.1" y2="612.0" stroke="#475569" stroke-width="1.10"/>
+<line x1="337.6" y1="162.0" x2="337.6" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="337.6" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">-0.5</text>
+<line x1="409.1" y1="162.0" x2="409.1" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="409.1" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">0.0</text>
+<line x1="480.7" y1="162.0" x2="480.7" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="480.7" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">+0.5</text>
+<line x1="552.2" y1="162.0" x2="552.2" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="552.2" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">+1.0</text>
+<text x="256.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">NESO Turn-Up Volume (Offers)</text>
+<rect x="409.1" y="170.0" width="10.7" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="423.8" y="180.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.07</text>
+<rect x="409.1" y="185.0" width="4.7" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="417.8" y="195.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="start">+0.03</text>
+<text x="256.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">Energy-Shortage Offers</text>
+<rect x="409.1" y="216.0" width="8.1" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="421.2" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.06</text>
+<rect x="409.1" y="231.0" width="3.4" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="416.5" y="241.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="start">+0.02</text>
+<text x="256.0" y="278.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">Grid-Constraint Offers (SO)</text>
+<rect x="409.1" y="262.0" width="7.3" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="420.4" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.05</text>
+<rect x="409.1" y="277.0" width="3.5" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="416.6" y="287.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="start">+0.02</text>
+<text x="256.0" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">NESO Turn-Down Volume (|Bids|)</text>
+<rect x="409.1" y="308.0" width="7.1" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="420.2" y="318.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.05</text>
+<rect x="409.1" y="323.0" width="5.7" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="418.8" y="333.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="start">+0.04</text>
+<text x="256.0" y="370.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">Net Balancing (Offers + Bids)</text>
+<rect x="409.1" y="354.0" width="14.7" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="427.8" y="364.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.10</text>
+<rect x="405.7" y="369.0" width="3.4" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="401.7" y="379.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="end">-0.02</text>
+<text x="256.0" y="416.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">Average Offer Price (£/MWh)</text>
+<rect x="409.1" y="400.0" width="20.7" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="433.8" y="410.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.14</text>
+<rect x="407.0" y="415.0" width="2.1" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="403.0" y="425.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="end">-0.01</text>
+<text x="256.0" y="462.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">Highest Offer Price (£/MWh)</text>
+<rect x="409.1" y="446.0" width="24.4" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="437.5" y="456.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.17</text>
+<rect x="409.1" y="461.0" width="0.7" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="413.8" y="471.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="start">+0.01</text>
+<text x="256.0" y="508.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">System Buy Price (SBP)</text>
+<rect x="409.1" y="492.0" width="27.6" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="440.7" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.19</text>
+<rect x="404.7" y="507.0" width="4.4" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="400.7" y="517.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="end">-0.03</text>
+<text x="256.0" y="554.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#0F172A" text-anchor="end">Wholesale Market Price (MPJ)</text>
+<rect x="409.1" y="538.0" width="36.4" height="12.0" fill="#1E3A5F" rx="2.0"/>
+<text x="449.5" y="548.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#1E3A5F" text-anchor="start">+0.25</text>
+<rect x="409.1" y="553.0" width="0.8" height="12.0" fill="#0D9488" rx="2.0"/>
+<text x="413.9" y="563.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0D9488" text-anchor="start">+0.01</text>
+<rect x="642.0" y="84.0" width="562.0" height="560.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="6.0"/>
+<text x="658.0" y="110.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">B. By VTP Company: Same-Half-Hour Link to Grid Stress</text>
+<text x="658.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" font-weight="400" fill="#475569" text-anchor="start">Comparing the same half-hour across days for the largest P415 VTPs</text>
+<rect x="658.0" y="140.0" width="12.0" height="10.0" fill="#D97706" rx="2.0"/>
+<text x="676.0" y="149.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#0F172A" text-anchor="start">Link to NESO Offers (MWh)</text>
+<rect x="852.0" y="140.0" width="12.0" height="10.0" fill="#2563EB" rx="2.0"/>
+<text x="870.0" y="149.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#0F172A" text-anchor="start">Link to Wholesale Price (MPJ)</text>
+<line x1="956.6" y1="162.0" x2="956.6" y2="612.0" stroke="#475569" stroke-width="1.10"/>
+<line x1="871.8" y1="162.0" x2="871.8" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="871.8" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">-0.5</text>
+<line x1="956.6" y1="162.0" x2="956.6" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="956.6" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">0.0</text>
+<line x1="1041.5" y1="162.0" x2="1041.5" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="1041.5" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">+0.5</text>
+<line x1="1126.3" y1="162.0" x2="1126.3" y2="612.0" stroke="#E2E8F0" stroke-width="1.00" stroke-dasharray="3,3"/>
+<text x="1126.3" y="630.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#64748B" text-anchor="middle">+1.0</text>
+<text x="777.0" y="184.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">AXLEENER (51%)</text>
+<rect x="956.6" y="170.0" width="18.9" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="979.5" y="180.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="start">+0.11</text>
+<rect x="940.4" y="185.0" width="16.3" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="936.4" y="195.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="end">-0.10</text>
+<text x="777.0" y="230.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">REFLEXI (26%)</text>
+<rect x="956.6" y="216.0" width="14.1" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="974.8" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="start">+0.08</text>
+<rect x="923.2" y="231.0" width="33.5" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="919.2" y="241.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="end">-0.20</text>
+<text x="777.0" y="276.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">LONDELEC (12%)</text>
+<rect x="949.1" y="262.0" width="7.5" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="945.1" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="end">-0.04</text>
+<rect x="956.6" y="277.0" width="22.3" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="983.0" y="287.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="start">+0.13</text>
+<text x="777.0" y="322.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">POWONTEC (5%)</text>
+<rect x="955.0" y="308.0" width="1.7" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="951.0" y="318.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="end">-0.01</text>
+<rect x="956.6" y="323.0" width="7.9" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="968.5" y="333.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="start">+0.05</text>
+<text x="777.0" y="368.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">PWRVERSE (3%)</text>
+<rect x="956.6" y="354.0" width="38.7" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="999.4" y="364.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="start">+0.23</text>
+<rect x="930.0" y="369.0" width="26.6" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="926.0" y="379.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="end">-0.16</text>
+<text x="777.0" y="414.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">ZENOBER1 (1%)</text>
+<rect x="956.6" y="400.0" width="4.5" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="965.1" y="410.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="start">+0.03</text>
+<rect x="954.8" y="415.0" width="1.8" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="950.8" y="425.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="end">-0.01</text>
+<text x="777.0" y="460.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">FLXVL824 (1%)</text>
+<rect x="956.6" y="446.0" width="20.4" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="981.0" y="456.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="start">+0.12</text>
+<rect x="877.2" y="461.0" width="79.4" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="873.2" y="471.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="end">-0.47</text>
+<text x="777.0" y="506.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">OPTIMO (0%)</text>
+<rect x="949.6" y="492.0" width="7.1" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="945.6" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="end">-0.04</text>
+<rect x="952.4" y="507.0" width="4.2" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="948.4" y="517.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="end">-0.02</text>
+<text x="777.0" y="552.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="600" fill="#0F172A" text-anchor="end">CAPTURE (0%)</text>
+<rect x="956.6" y="538.0" width="12.5" height="12.0" fill="#D97706" rx="2.0"/>
+<text x="973.1" y="548.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#D97706" text-anchor="start">+0.07</text>
+<rect x="956.6" y="553.0" width="3.9" height="12.0" fill="#2563EB" rx="2.0"/>
+<text x="964.5" y="563.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#2563EB" text-anchor="start">+0.02</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 700" width="1240" height="700">
+<rect x="0.0" y="0.0" width="1240.0" height="700.0" fill="#FFFFFF"/>
+<rect x="0.6" y="0.6" width="1238.8" height="698.8" fill="none" stroke="#E2E8F0" stroke-width="1.20"/>
+<rect x="0.0" y="0.0" width="1240.0" height="4.0" fill="#0F172A"/>
+<rect x="0.0" y="0.0" width="120.0" height="4.0" fill="#2563EB"/>
+<text x="36.0" y="36.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.0" font-weight="700" fill="#0F172A" text-anchor="start">Where Were VTPs Turning Down? Regional Alignment (Constraint EMN Days (Nov 24-27))</text>
+<text x="36.0" y="56.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#475569" text-anchor="start">Comparing NESO grid-constraint balancing actions by region against where VTP P415 turn-downs occurred</text>
+<line x1="36.0" y1="68.0" x2="1204.0" y2="68.0" stroke="#E2E8F0" stroke-width="1.00"/>
+<line x1="36.0" y1="664.0" x2="1204.0" y2="664.0" stroke="#E2E8F0" stroke-width="1.00"/>
+<text x="36.0" y="684.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#64748B" text-anchor="start">Across full window, 5,533 MWh (£589,115) of Scottish VTP turn-down happened while NESO was paying Scottish plants to turn down.</text>
+<text x="1204.0" y="684.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#475569" text-anchor="end">Source: Elexon BMRS (ISPSTACK) &amp; SAA-I014</text>
+<rect x="36.0" y="84.0" width="595.0" height="560.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="6.0"/>
+<text x="52.0" y="110.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A" text-anchor="start">A. NESO Grid-Constraint Actions by Region (SO-Flagged MWh)</text>
+<text x="52.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">Right (Blue) = paid to turn UP; Left (Crimson) = paid to turn DOWN</text>
+<line x1="405.0" y1="150.0" x2="405.0" y2="618.0" stroke="#475569" stroke-width="1.10"/>
+<text x="214.0" y="175.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">A - Eastern England</text>
+<rect x="405.0" y="165.0" width="10.1" height="13.0" fill="#2563EB" rx="2.0"/>
+<rect x="388.9" y="165.0" width="16.1" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="214.0" y="207.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">B - East Midlands</text>
+<rect x="405.0" y="197.0" width="1.7" height="13.0" fill="#2563EB" rx="2.0"/>
+<text x="214.0" y="239.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">C - London</text>
+<rect x="405.0" y="229.0" width="3.4" height="13.0" fill="#2563EB" rx="2.0"/>
+<text x="214.0" y="271.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">D - Merseyside &amp; N Wales</text>
+<text x="214.0" y="303.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">E - West Midlands</text>
+<rect x="405.0" y="293.0" width="0.0" height="13.0" fill="#2563EB" rx="2.0"/>
+<text x="214.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">F - North East England</text>
+<text x="214.0" y="367.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">G - North West England</text>
+<text x="214.0" y="399.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">H - Southern England</text>
+<rect x="405.0" y="389.0" width="30.3" height="13.0" fill="#2563EB" rx="2.0"/>
+<rect x="404.7" y="389.0" width="0.3" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="214.0" y="431.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">J - South East England</text>
+<rect x="405.0" y="421.0" width="153.6" height="13.0" fill="#2563EB" rx="2.0"/>
+<rect x="405.0" y="421.0" width="0.0" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="214.0" y="463.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">K - South Wales</text>
+<rect x="405.0" y="453.0" width="7.8" height="13.0" fill="#2563EB" rx="2.0"/>
+<text x="214.0" y="495.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">L - South West England</text>
+<rect x="405.0" y="485.0" width="2.5" height="13.0" fill="#2563EB" rx="2.0"/>
+<rect x="405.0" y="485.0" width="0.0" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="214.0" y="527.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">M - Yorkshire</text>
+<rect x="402.1" y="517.0" width="2.9" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="214.0" y="559.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#C81E1E" text-anchor="end">N - Southern Scotland</text>
+<rect x="405.0" y="549.0" width="0.4" height="13.0" fill="#2563EB" rx="2.0"/>
+<rect x="386.0" y="549.0" width="19.0" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="214.0" y="591.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#C81E1E" text-anchor="end">P - Northern Scotland</text>
+<rect x="405.0" y="581.0" width="0.0" height="13.0" fill="#2563EB" rx="2.0"/>
+<rect x="337.3" y="581.0" width="67.7" height="13.0" fill="#C81E1E" rx="2.0"/>
+<rect x="647.0" y="84.0" width="557.0" height="560.0" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="6.0"/>
+<text x="663.0" y="110.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="700" fill="#0F172A" text-anchor="start">B. VTP P415 Turn-Down Volume by Region (MWh)</text>
+<text x="663.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.6" font-weight="400" fill="#475569" text-anchor="start">Crimson = Scotland (N &amp; P, export-constrained); Teal = England &amp; Wales</text>
+<text x="825.0" y="175.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">A - Eastern England</text>
+<rect x="832.0" y="165.0" width="254.4" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="1091.4" y="175.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,701 (12.6%)</text>
+<text x="825.0" y="207.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">B - East Midlands</text>
+<rect x="832.0" y="197.0" width="257.6" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="1094.6" y="207.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,723 (12.7%)</text>
+<text x="825.0" y="239.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">C - London</text>
+<rect x="832.0" y="229.0" width="31.7" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="868.7" y="239.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">212 (1.6%)</text>
+<text x="825.0" y="271.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">D - Merseyside &amp; N Wales</text>
+<rect x="832.0" y="261.0" width="133.4" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="970.4" y="271.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">892 (6.6%)</text>
+<text x="825.0" y="303.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">E - West Midlands</text>
+<rect x="832.0" y="293.0" width="191.2" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="1028.2" y="303.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,278 (9.4%)</text>
+<text x="825.0" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">F - North East England</text>
+<rect x="832.0" y="325.0" width="137.5" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="974.5" y="335.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">919 (6.8%)</text>
+<text x="825.0" y="367.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">G - North West England</text>
+<rect x="832.0" y="357.0" width="158.3" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="995.3" y="367.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,059 (7.8%)</text>
+<text x="825.0" y="399.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">H - Southern England</text>
+<rect x="832.0" y="389.0" width="181.7" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="1018.7" y="399.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,215 (9.0%)</text>
+<text x="825.0" y="431.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">J - South East England</text>
+<rect x="832.0" y="421.0" width="151.3" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="988.3" y="431.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,012 (7.5%)</text>
+<text x="825.0" y="463.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">K - South Wales</text>
+<rect x="832.0" y="453.0" width="70.4" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="907.4" y="463.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">471 (3.5%)</text>
+<text x="825.0" y="495.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">L - South West England</text>
+<rect x="832.0" y="485.0" width="83.5" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="920.5" y="495.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">558 (4.1%)</text>
+<text x="825.0" y="527.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#0F172A" text-anchor="end">M - Yorkshire</text>
+<rect x="832.0" y="517.0" width="174.5" height="13.0" fill="#0D9488" rx="2.0"/>
+<text x="1011.5" y="527.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#0D9488" text-anchor="start">1,167 (8.6%)</text>
+<text x="825.0" y="559.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#C81E1E" text-anchor="end">N - Southern Scotland</text>
+<rect x="832.0" y="549.0" width="152.9" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="989.9" y="559.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#C81E1E" text-anchor="start">1,022 (7.5%)</text>
+<text x="825.0" y="591.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#C81E1E" text-anchor="end">P - Northern Scotland</text>
+<rect x="832.0" y="581.0" width="47.9" height="13.0" fill="#C81E1E" rx="2.0"/>
+<text x="884.9" y="591.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="600" fill="#C81E1E" text-anchor="start">321 (2.4%)</text>
+</svg>
