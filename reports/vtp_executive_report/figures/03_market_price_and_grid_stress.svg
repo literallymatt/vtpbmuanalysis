@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 490" width="1120" height="490">
+
+<rect x="0.00" y="0.00" width="1120.00" height="490.00" fill="#FFFFFF" />
+<rect x="0.00" y="0.00" width="1120.00" height="4.00" fill="#1B365D" />
+<text x="28.00" y="32.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17.5px;font-weight:700">Figure 3: Unmoved by Prices Above £50/MWh, Tight-Margin Warnings, or Scottish Wind Constraints</text>
+<text x="28.00" y="52.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:400">Panel A: Daytime VTP MW across wholesale price bands (56d settled). Panels B &amp; C: System stress &amp; Scottish wind curtailment (31d BOA window, Oct 6 &amp; Nov 1–30).</text>
+<line x1="28.00" y1="63.00" x2="1092.00" y2="63.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="28.00" y="86.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">A. Daytime Turn-Down vs Wholesale Price</text>
+<text x="452.00" y="86.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">B. Tight-Margin Days (6 EMNs vs Normal)</text>
+<text x="786.00" y="86.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">C. Scottish Turn-Down vs Wind Curtailment</text>
+<line x1="432.00" y1="74.00" x2="432.00" y2="468.00" stroke="#E2E8F0" stroke-width="1.00" />
+<line x1="766.00" y1="74.00" x2="766.00" y2="468.00" stroke="#E2E8F0" stroke-width="1.00" />
+<line x1="66.00" y1="376.00" x2="412.00" y2="376.00" stroke="#64748B" stroke-width="1.00" />
+<text x="59.00" y="380.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">0</text>
+<line x1="66.00" y1="313.50" x2="412.00" y2="313.50" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="59.00" y="317.50" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">30</text>
+<line x1="66.00" y1="251.00" x2="412.00" y2="251.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="59.00" y="255.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">60</text>
+<line x1="66.00" y1="188.50" x2="412.00" y2="188.50" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="59.00" y="192.50" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">90</text>
+<line x1="66.00" y1="126.00" x2="412.00" y2="126.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="59.00" y="130.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">120</text>
+<text x="20.00" y="251.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600" transform="rotate(-90.0 20.00 251.00)">Avg Daytime MW (05:30–16:00)</text>
+<line x1="123.67" y1="191.83" x2="354.33" y2="191.83" stroke="#1B365D" stroke-width="1.30" stroke-dasharray="4,3" opacity="0.70" />
+<text x="276.48" y="157.83" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:700">Flat ~88 MW plateau (&gt;£50)</text>
+<rect x="76.96" y="253.15" width="35.75" height="122.85" fill="#D97706" rx="3.0" />
+<text x="94.83" y="247.15" fill="#D97706" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">59</text>
+<text x="94.83" y="392.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">&lt;£50</text>
+<text x="94.83" y="405.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:8.8px;font-weight:400">n=71</text>
+<rect x="134.62" y="194.71" width="35.75" height="181.29" fill="#D97706" rx="3.0" />
+<text x="152.50" y="188.71" fill="#D97706" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">87</text>
+<text x="152.50" y="392.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">£50–106</text>
+<text x="152.50" y="405.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:8.8px;font-weight:400">n=76</text>
+<rect x="192.29" y="189.04" width="35.75" height="186.96" fill="#1B365D" rx="3.0" />
+<text x="210.17" y="183.04" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">90</text>
+<text x="210.17" y="392.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">£106–150</text>
+<text x="210.17" y="405.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:8.8px;font-weight:400">n=171</text>
+<rect x="249.96" y="192.27" width="35.75" height="183.73" fill="#1B365D" rx="3.0" />
+<text x="267.83" y="186.27" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">88</text>
+<text x="267.83" y="392.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">£150–200</text>
+<text x="267.83" y="405.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:8.8px;font-weight:400">n=501</text>
+<rect x="307.62" y="191.52" width="35.75" height="184.48" fill="#1B365D" rx="3.0" />
+<text x="325.50" y="185.52" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">89</text>
+<text x="325.50" y="392.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">£200–250</text>
+<text x="325.50" y="405.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:8.8px;font-weight:400">n=307</text>
+<rect x="365.29" y="166.42" width="35.75" height="209.58" fill="#1B365D" rx="3.0" />
+<text x="383.17" y="160.42" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">101</text>
+<text x="383.17" y="392.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">&gt;£250</text>
+<text x="383.17" y="405.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:8.8px;font-weight:400">n=50</text>
+<line x1="181.33" y1="122.00" x2="181.33" y2="376.00" stroke="#DC2626" stroke-width="1.70" stroke-dasharray="4,3" />
+<text x="177.33" y="134.00" fill="#DC2626" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">SSC £106.47</text>
+<rect x="28.00" y="420.00" width="388.00" height="44.00" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="4.0" />
+<text x="222.00" y="445.46" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.9px;font-weight:600">44.0% (£8.31M) on surplus grid (NIV &lt; 0)  |  ~5.2% at MPJ &lt; SSC</text>
+<line x1="486.00" y1="359.33" x2="742.00" y2="359.33" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="479.00" y="363.33" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">-20%</text>
+<line x1="486.00" y1="326.00" x2="742.00" y2="326.00" stroke="#0F172A" stroke-width="1.30" />
+<text x="479.00" y="330.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">0%</text>
+<line x1="486.00" y1="292.67" x2="742.00" y2="292.67" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="479.00" y="296.67" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">+20%</text>
+<line x1="486.00" y1="259.33" x2="742.00" y2="259.33" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="479.00" y="263.33" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">+40%</text>
+<line x1="486.00" y1="226.00" x2="742.00" y2="226.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="479.00" y="230.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">+60%</text>
+<line x1="486.00" y1="192.67" x2="742.00" y2="192.67" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="479.00" y="196.67" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">+80%</text>
+<line x1="486.00" y1="159.33" x2="742.00" y2="159.33" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="479.00" y="163.33" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">+100%</text>
+<rect x="521.00" y="166.17" width="74.00" height="159.83" fill="#0D9488" rx="4.0" />
+<text x="558.00" y="158.17" fill="#0D9488" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">+95.9%</text>
+<text x="558.00" y="344.00" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.8px;font-weight:700">NESO Offers</text>
+<text x="558.00" y="358.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.4px;font-weight:400">52.5→102.9 GWh/d</text>
+<rect x="637.00" y="326.00" width="74.00" height="13.33" fill="#DC2626" rx="4.0" />
+<text x="674.00" y="355.33" fill="#DC2626" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">-8.0%</text>
+<text x="674.00" y="302.00" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.8px;font-weight:700">VTP P415</text>
+<text x="674.00" y="316.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.4px;font-weight:400">3.62→3.33 GWh/d</text>
+<text x="674.00" y="140.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.5px;font-weight:600">Constraint EMNs (4d):</text>
+<text x="674.00" y="154.00" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.5px;font-weight:700">Offers +146% | VTP −6%</text>
+<rect x="452.00" y="420.00" width="296.00" height="44.00" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="4.0" />
+<text x="600.00" y="445.50" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:600">Within-SP correlation with NESO offers: r = +0.033</text>
+<text x="860.00" y="138.00" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">Total: 10.4 GWh</text>
+<rect x="816.00" y="148.00" width="88.00" height="102.74" fill="#CBD5E1" stroke="#94A3B8" stroke-width="0.80" />
+<text x="860.00" y="203.37" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.5px;font-weight:700">46.7%</text>
+<rect x="816.00" y="250.74" width="88.00" height="117.26" fill="#DC2626" />
+<text x="860.00" y="314.37" fill="#FFFFFF" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:14.0px;font-weight:700">53.3%</text>
+<rect x="922.00" y="152.00" width="168.00" height="72.00" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="5.0" />
+<text x="932.00" y="172.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:700">No Active Curtailment</text>
+<text x="932.00" y="190.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.5px;font-weight:700">4.8 GWh (46.7%)</text>
+<text x="932.00" y="208.00" fill="#64748B" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">Scottish GSPs N &amp; P</text>
+<rect x="922.00" y="240.00" width="168.00" height="126.00" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.20" rx="5.0" />
+<text x="932.00" y="260.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:700">Opposing Wind Curtailment</text>
+<text x="932.00" y="281.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:700">5.5 GWh / £589k</text>
+<text x="932.00" y="300.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Across 764 half-hours</text>
+<text x="932.00" y="319.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">VTPs cut Scottish demand</text>
+<text x="932.00" y="334.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">while NESO paid wind</text>
+<text x="932.00" y="349.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400">farms to switch off.</text>
+<rect x="786.00" y="420.00" width="306.00" height="44.00" fill="#F8FAFC" stroke="#FEE2E2" stroke-width="1.00" rx="4.0" />
+<text x="939.00" y="445.50" fill="#DC2626" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">Nov 24–27 constraint crisis: 71% (948 MWh) clashed</text>
+</svg>

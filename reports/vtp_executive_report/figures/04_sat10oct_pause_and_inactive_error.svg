@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 485" width="1120" height="485">
+
+<rect x="0.00" y="0.00" width="1120.00" height="485.00" fill="#FFFFFF" />
+<rect x="0.00" y="0.00" width="1120.00" height="4.00" fill="#1B365D" />
+<text x="28.00" y="32.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17.5px;font-weight:700">Figure 4: The Smoking Gun — Demand Stays Flat When VTPs Pause; Inactive Baselines Miss by 169%–189%</text>
+<text x="28.00" y="52.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:400">Left: Sat 10 Oct 2026 zero-PV AXLE001 (SEV baseline vs actual load QM) during 10:00–16:00 pause. Right: 56-day truly inactive baseline error (WAPE %).</text>
+<line x1="28.00" y1="63.00" x2="1092.00" y2="63.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="30.00" y="86.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.5px;font-weight:700">A. Sat 10 Oct Pause (Zero-PV AXLE001, 14 SBMUs)</text>
+<text x="612.00" y="86.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.5px;font-weight:700">B. Truly Inactive Baseline Error (56d WAPE %)</text>
+<line x1="30.00" y1="102.00" x2="48.00" y2="102.00" stroke="#DC2626" stroke-width="2.40" stroke-dasharray="6,3" />
+<text x="53.00" y="106.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">SEV Baseline (MW)</text>
+<line x1="186.00" y1="102.00" x2="204.00" y2="102.00" stroke="#1B365D" stroke-width="2.60" />
+<text x="209.00" y="106.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">Actual Load QM (MW)</text>
+<line x1="348.00" y1="102.00" x2="366.00" y2="102.00" stroke="#64748B" stroke-width="1.60" stroke-dasharray="2,3" />
+<text x="371.00" y="106.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">Active Sats Oct 3 &amp; 17 QM</text>
+<rect x="274.21" y="128.00" width="115.62" height="284.00" fill="#FEF3C7" opacity="0.75" />
+<line x1="274.21" y1="128.00" x2="274.21" y2="412.00" stroke="#D97706" stroke-width="1.20" stroke-dasharray="3,3" />
+<line x1="389.83" y1="128.00" x2="389.83" y2="412.00" stroke="#D97706" stroke-width="1.20" stroke-dasharray="3,3" />
+<text x="332.02" y="150.00" fill="#D97706" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">10:00–16:00 Pause</text>
+<text x="332.02" y="163.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.4px;font-weight:400">(wmi=0, MPJ £5–£44)</text>
+<line x1="64.00" y1="412.00" x2="558.00" y2="412.00" stroke="#64748B" stroke-width="1.00" />
+<text x="57.00" y="416.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">0</text>
+<line x1="64.00" y1="365.95" x2="558.00" y2="365.95" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="369.95" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">30</text>
+<line x1="64.00" y1="319.89" x2="558.00" y2="319.89" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="323.89" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">60</text>
+<line x1="64.00" y1="273.84" x2="558.00" y2="273.84" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="277.84" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">90</text>
+<line x1="64.00" y1="227.78" x2="558.00" y2="227.78" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="231.78" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">120</text>
+<line x1="64.00" y1="181.73" x2="558.00" y2="181.73" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="185.73" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">150</text>
+<line x1="64.00" y1="135.68" x2="558.00" y2="135.68" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="139.68" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">180</text>
+<text x="20.00" y="270.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.8px;font-weight:600" transform="rotate(-90.0 20.00 270.00)">Power (MW)</text>
+<polygon points="274.21,248.51 284.72,248.29 295.23,246.37 305.74,246.90 316.26,245.56 326.77,240.68 337.28,241.60 347.79,243.35 358.30,244.69 368.81,242.51 379.32,237.10 389.83,226.54 389.83,359.88 379.32,360.67 368.81,360.73 358.30,360.47 347.79,358.73 337.28,357.99 326.77,359.15 316.26,358.44 305.74,359.47 295.23,360.88 284.72,361.60 274.21,361.17" fill="#FEE2E2" opacity="0.80" />
+<polyline points="64.00,276.32 74.51,255.00 85.02,249.12 95.53,250.72 106.04,253.76 116.55,267.80 127.06,279.40 137.57,292.58 148.09,303.01 158.60,316.16 169.11,340.97 179.62,359.50 190.13,372.84 200.64,373.48 211.15,374.48 221.66,368.23 232.17,365.61 242.68,364.67 253.19,364.35 263.70,365.06 274.21,365.95 284.72,366.54 295.23,367.13 305.74,366.99 316.26,365.84 326.77,365.76 337.28,365.55 347.79,366.90 358.30,366.90 368.81,367.07 379.32,366.61 389.83,364.72 400.34,362.57 410.85,357.89 421.36,351.59 431.87,345.91 442.38,341.78 452.89,342.03 463.40,341.92 473.91,343.76 484.43,347.00 494.94,348.05 505.45,349.78 515.96,351.61 526.47,350.18 536.98,359.91 547.49,346.51 558.00,327.41" fill="none" stroke="#64748B" stroke-width="1.60" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2,3" />
+<polyline points="64.00,231.25 74.51,233.45 85.02,241.74 95.53,247.86 106.04,262.48 116.55,268.63 127.06,274.10 137.57,279.69 148.09,284.88 158.60,288.93 169.11,292.93 179.62,294.76 190.13,296.77 200.64,290.09 211.15,289.04 221.66,283.94 232.17,273.35 242.68,265.72 253.19,261.76 263.70,253.33 274.21,248.51 284.72,248.29 295.23,246.37 305.74,246.90 316.26,245.56 326.77,240.68 337.28,241.60 347.79,243.35 358.30,244.69 368.81,242.51 379.32,237.10 389.83,226.54 400.34,214.27 410.85,191.45 421.36,177.23 431.87,161.79 442.38,153.28 452.89,144.23 463.40,148.51 473.91,148.03 484.43,155.82 494.94,159.64 505.45,165.20 515.96,177.49 526.47,192.68 536.98,200.43 547.49,213.02 558.00,223.70" fill="none" stroke="#DC2626" stroke-width="2.50" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3" />
+<polyline points="64.00,271.58 74.51,246.47 85.02,239.87 95.53,247.83 106.04,251.82 116.55,262.14 127.06,273.96 137.57,286.30 148.09,299.83 158.60,312.63 169.11,340.00 179.62,358.68 190.13,370.90 200.64,370.89 211.15,372.70 221.66,366.22 232.17,363.40 242.68,362.46 253.19,362.14 263.70,361.66 274.21,361.17 284.72,361.60 295.23,360.88 305.74,359.47 316.26,358.44 326.77,359.15 337.28,357.99 347.79,358.73 358.30,360.47 368.81,360.73 379.32,360.67 389.83,359.88 400.34,358.21 410.85,353.74 421.36,346.74 431.87,341.08 442.38,337.12 452.89,335.63 463.40,336.23 473.91,339.17 484.43,340.92 494.94,344.10 505.45,346.57 515.96,348.41 526.47,348.22 536.98,356.89 547.49,341.71 558.00,323.68" fill="none" stroke="#1B365D" stroke-width="2.70" stroke-linejoin="round" stroke-linecap="round" />
+<text x="332.02" y="298.40" fill="#DC2626" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.5px;font-weight:700">3.25× actual load</text>
+<text x="332.02" y="319.89" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:600">661.8 vs 203.5 MWh</text>
+<text x="332.02" y="341.38" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.6px;font-weight:400;font-style:italic">Zero demand recovery</text>
+<line x1="64.00" y1="412.00" x2="64.00" y2="416.00" stroke="#64748B" stroke-width="1.00" />
+<text x="64.00" y="429.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">00:00</text>
+<line x1="190.13" y1="412.00" x2="190.13" y2="416.00" stroke="#64748B" stroke-width="1.00" />
+<text x="190.13" y="429.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">06:00</text>
+<line x1="274.21" y1="412.00" x2="274.21" y2="416.00" stroke="#64748B" stroke-width="1.00" />
+<text x="274.21" y="429.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">10:00</text>
+<line x1="400.34" y1="412.00" x2="400.34" y2="416.00" stroke="#64748B" stroke-width="1.00" />
+<text x="400.34" y="429.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">16:00</text>
+<line x1="484.43" y1="412.00" x2="484.43" y2="416.00" stroke="#64748B" stroke-width="1.00" />
+<text x="484.43" y="429.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">20:00</text>
+<line x1="558.00" y1="412.00" x2="558.00" y2="416.00" stroke="#64748B" stroke-width="1.00" />
+<text x="558.00" y="429.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">23:30</text>
+<text x="64.00" y="451.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400;font-style:italic">All 29 AXLEENER SBMUs paused (3.92× gap). AXLE001 has zero solar export rows across all 56 days.</text>
+<rect x="612.00" y="96.00" width="11.00" height="11.00" fill="#0D9488" rx="2.0" />
+<text x="628.00" y="105.50" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:600">Credible Controls (9–14%)</text>
+<rect x="795.00" y="96.00" width="11.00" height="11.00" fill="#DC2626" rx="2.0" />
+<text x="811.00" y="105.50" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:600">Active VTP Daytime (06:00–22:00)</text>
+<line x1="768.00" y1="120.00" x2="768.00" y2="414.00" stroke="#64748B" stroke-width="1.00" />
+<text x="768.00" y="428.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">0%</text>
+<line x1="828.48" y1="120.00" x2="828.48" y2="414.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="828.48" y="428.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">50%</text>
+<line x1="888.95" y1="120.00" x2="888.95" y2="414.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="888.95" y="428.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">100%</text>
+<line x1="949.43" y1="120.00" x2="949.43" y2="414.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="949.43" y="428.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">150%</text>
+<line x1="1009.90" y1="120.00" x2="1009.90" y2="414.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="1009.90" y="428.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">200%</text>
+<line x1="612.00" y1="232.00" x2="1088.00" y2="232.00" stroke="#64748B" stroke-width="1.00" stroke-dasharray="3,3" />
+<text x="760.00" y="146.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">VOLTALIS (Pilot)</text>
+<rect x="768.00" y="132.00" width="11.47" height="20.00" fill="#0D9488" rx="3.0" />
+<text x="785.47" y="146.00" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">9.5% (R²=0.94)</text>
+<text x="760.00" y="182.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">AXLE001 (Overnight)</text>
+<rect x="768.00" y="168.00" width="15.09" height="20.00" fill="#0D9488" rx="3.0" />
+<text x="789.09" y="182.00" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">12.5% (R²=0.91)</text>
+<text x="760.00" y="218.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">ENOC (BL01 Control)</text>
+<rect x="768.00" y="204.00" width="16.86" height="20.00" fill="#0D9488" rx="3.0" />
+<text x="790.86" y="218.00" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">13.9% (R²=0.80)</text>
+<text x="760.00" y="254.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:500">POWONTEC (Day)</text>
+<rect x="768.00" y="240.00" width="40.65" height="20.00" fill="#D97706" rx="3.0" />
+<text x="814.65" y="254.00" fill="#D97706" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">33.6%</text>
+<text x="760.00" y="290.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">AXLE001 (Day)</text>
+<rect x="768.00" y="276.00" width="204.16" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="978.16" y="290.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">168.8%</text>
+<text x="760.00" y="326.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">AXLEENER (Day)</text>
+<rect x="768.00" y="312.00" width="211.52" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="985.52" y="326.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">174.9%</text>
+<text x="760.00" y="362.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">PWRVERSE (Day)</text>
+<rect x="768.00" y="348.00" width="228.21" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="1002.21" y="362.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">188.7%</text>
+<text x="760.00" y="398.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">ZENOBER1 (Sparse)</text>
+<rect x="768.00" y="384.00" width="235.86" height="20.00" fill="#6D28D9" rx="3.0" opacity="0.85" />
+<polygon points="933.82,383.00 940.82,383.00 936.82,405.00 929.82,405.00" fill="#FFFFFF" opacity="1.00" />
+<line x1="933.82" y1="384.00" x2="929.82" y2="404.00" stroke="#6D28D9" stroke-width="1.20" />
+<line x1="940.82" y1="384.00" x2="936.82" y2="404.00" stroke="#6D28D9" stroke-width="1.20" />
+<text x="1009.86" y="398.00" fill="#6D28D9" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:700">7,790%*</text>
+<text x="612.00" y="451.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.5px;font-weight:400;font-style:italic">*ZENOBER1 off-scale (sparse near-zero load). Matched test: 84.5%–85.8% gap when wmi=0.</text>
+</svg>

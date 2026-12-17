@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" width="1120" height="470">
+<defs><pattern id="hatchII6" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="6" stroke="#FFFFFF" stroke-width="2.0" opacity="0.45" /></pattern></defs>
+<rect x="0.00" y="0.00" width="1120.00" height="470.00" fill="#FFFFFF" />
+<rect x="0.00" y="0.00" width="1120.00" height="4.00" fill="#1B365D" />
+<text x="28.00" y="32.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17.5px;font-weight:700">Figure 6: No Remediation After Elexon Issue 127 — Daily Compensation Accelerated +36% in November</text>
+<text x="28.00" y="52.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:400">Daily P415 compensation (£k/day), Oct 1–Nov 30, 2026. Settled R1/SF through Nov 25 (56d); provisional II Nov 26–30 (5d, shaded).</text>
+<line x1="28.00" y1="63.00" x2="1092.00" y2="63.00" stroke="#E2E8F0" stroke-width="1.00" />
+<rect x="30.00" y="78.00" width="12.00" height="11.00" fill="#1B365D" rx="2.0" />
+<text x="47.00" y="87.50" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">AXLEENER (+5.6%/d Nov SF)</text>
+<rect x="258.00" y="78.00" width="12.00" height="11.00" fill="#D97706" rx="2.0" />
+<text x="275.00" y="87.50" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">REFLEXI (+57.2%/d)</text>
+<rect x="428.00" y="78.00" width="12.00" height="11.00" fill="#0D9488" rx="2.0" />
+<text x="445.00" y="87.50" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">LONDELEC (ON Oct 30)</text>
+<rect x="602.00" y="78.00" width="12.00" height="11.00" fill="#CBD5E1" stroke="#64748B" stroke-width="0.60" rx="2.0" />
+<text x="619.00" y="87.50" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600">Other VTPs (POWONTEC, PWRVERSE, etc.)</text>
+<rect x="998.89" y="114.00" width="83.11" height="282.00" fill="#F1F5F9" opacity="0.95" />
+<line x1="68.00" y1="396.00" x2="1082.00" y2="396.00" stroke="#64748B" stroke-width="1.00" />
+<text x="60.00" y="400.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:400">£0k</text>
+<line x1="68.00" y1="344.73" x2="1082.00" y2="344.73" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="60.00" y="348.73" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:400">£100k</text>
+<line x1="68.00" y1="293.45" x2="1082.00" y2="293.45" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="60.00" y="297.45" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:400">£200k</text>
+<line x1="68.00" y1="242.18" x2="1082.00" y2="242.18" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="60.00" y="246.18" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:400">£300k</text>
+<line x1="68.00" y1="190.91" x2="1082.00" y2="190.91" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="60.00" y="194.91" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:400">£400k</text>
+<line x1="68.00" y1="139.64" x2="1082.00" y2="139.64" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="60.00" y="143.64" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:400">£500k</text>
+<text x="20.00" y="255.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.8px;font-weight:600" transform="rotate(-90.0 20.00 255.00)">Daily P415 Spend (£k/day)</text>
+<rect x="69.99" y="294.22" width="12.63" height="101.78" fill="#1B365D" />
+<rect x="69.99" y="268.56" width="12.63" height="25.66" fill="#D97706" />
+<rect x="69.99" y="250.70" width="12.63" height="17.85" fill="#CBD5E1" />
+<line x1="76.31" y1="396.00" x2="76.31" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="76.31" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Oct 01</text>
+<rect x="86.62" y="294.79" width="12.63" height="101.21" fill="#1B365D" />
+<rect x="86.62" y="270.61" width="12.63" height="24.18" fill="#D97706" />
+<rect x="86.62" y="253.10" width="12.63" height="17.50" fill="#CBD5E1" />
+<rect x="103.24" y="296.69" width="12.63" height="99.31" fill="#1B365D" />
+<rect x="103.24" y="282.40" width="12.63" height="14.29" fill="#D97706" />
+<rect x="103.24" y="265.46" width="12.63" height="16.94" fill="#CBD5E1" />
+<rect x="119.86" y="303.15" width="12.63" height="92.85" fill="#1B365D" />
+<rect x="119.86" y="280.48" width="12.63" height="22.67" fill="#D97706" />
+<rect x="119.86" y="265.08" width="12.63" height="15.40" fill="#CBD5E1" />
+<rect x="136.49" y="296.85" width="12.63" height="99.15" fill="#1B365D" />
+<rect x="136.49" y="274.65" width="12.63" height="22.21" fill="#D97706" />
+<rect x="136.49" y="259.03" width="12.63" height="15.62" fill="#CBD5E1" />
+<rect x="153.11" y="299.18" width="12.63" height="96.82" fill="#1B365D" />
+<rect x="153.11" y="272.10" width="12.63" height="27.07" fill="#D97706" />
+<rect x="153.11" y="255.37" width="12.63" height="16.74" fill="#CBD5E1" />
+<rect x="169.73" y="302.16" width="12.63" height="93.84" fill="#1B365D" />
+<rect x="169.73" y="284.16" width="12.63" height="18.00" fill="#D97706" />
+<rect x="169.73" y="267.87" width="12.63" height="16.28" fill="#CBD5E1" />
+<rect x="186.36" y="295.78" width="12.63" height="100.22" fill="#1B365D" />
+<rect x="186.36" y="273.74" width="12.63" height="22.05" fill="#D97706" />
+<rect x="186.36" y="266.57" width="12.63" height="7.17" fill="#CBD5E1" />
+<rect x="202.98" y="299.75" width="12.63" height="96.25" fill="#1B365D" />
+<rect x="202.98" y="277.63" width="12.63" height="22.12" fill="#D97706" />
+<rect x="202.98" y="261.36" width="12.63" height="16.26" fill="#CBD5E1" />
+<rect x="219.60" y="329.41" width="12.63" height="66.59" fill="#1B365D" />
+<rect x="219.60" y="314.15" width="12.63" height="15.25" fill="#D97706" />
+<rect x="219.60" y="297.88" width="12.63" height="16.27" fill="#CBD5E1" />
+<line x1="225.92" y1="396.00" x2="225.92" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="225.92" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Oct 10</text>
+<rect x="236.22" y="305.73" width="12.63" height="90.27" fill="#1B365D" />
+<rect x="236.22" y="282.05" width="12.63" height="23.68" fill="#D97706" />
+<rect x="236.22" y="267.41" width="12.63" height="14.64" fill="#CBD5E1" />
+<rect x="252.85" y="305.92" width="12.63" height="90.08" fill="#1B365D" />
+<rect x="252.85" y="283.16" width="12.63" height="22.76" fill="#D97706" />
+<rect x="252.85" y="267.73" width="12.63" height="15.44" fill="#CBD5E1" />
+<rect x="269.47" y="295.89" width="12.63" height="100.11" fill="#1B365D" />
+<rect x="269.47" y="265.87" width="12.63" height="30.02" fill="#D97706" />
+<rect x="269.47" y="246.88" width="12.63" height="18.99" fill="#CBD5E1" />
+<rect x="286.09" y="297.41" width="12.63" height="98.59" fill="#1B365D" />
+<rect x="286.09" y="272.25" width="12.63" height="25.15" fill="#D97706" />
+<rect x="286.09" y="252.68" width="12.63" height="19.58" fill="#CBD5E1" />
+<rect x="302.72" y="299.75" width="12.63" height="96.25" fill="#1B365D" />
+<rect x="302.72" y="268.86" width="12.63" height="30.89" fill="#D97706" />
+<rect x="302.72" y="249.35" width="12.63" height="19.51" fill="#CBD5E1" />
+<rect x="319.34" y="298.43" width="12.63" height="97.57" fill="#1B365D" />
+<rect x="319.34" y="270.99" width="12.63" height="27.44" fill="#D97706" />
+<rect x="319.34" y="251.01" width="12.63" height="19.99" fill="#CBD5E1" />
+<rect x="335.96" y="302.26" width="12.63" height="93.74" fill="#1B365D" />
+<rect x="335.96" y="281.87" width="12.63" height="20.40" fill="#D97706" />
+<rect x="335.96" y="262.14" width="12.63" height="19.72" fill="#CBD5E1" />
+<rect x="352.58" y="312.74" width="12.63" height="83.26" fill="#1B365D" />
+<rect x="352.58" y="285.48" width="12.63" height="27.26" fill="#D97706" />
+<rect x="352.58" y="268.14" width="12.63" height="17.34" fill="#CBD5E1" />
+<rect x="369.21" y="304.82" width="12.63" height="91.18" fill="#1B365D" />
+<rect x="369.21" y="277.85" width="12.63" height="26.97" fill="#D97706" />
+<rect x="369.21" y="201.35" width="12.63" height="76.50" fill="#0D9488" />
+<rect x="369.21" y="183.84" width="12.63" height="17.51" fill="#CBD5E1" />
+<rect x="385.83" y="310.71" width="12.63" height="85.29" fill="#1B365D" />
+<rect x="385.83" y="279.61" width="12.63" height="31.10" fill="#D97706" />
+<rect x="385.83" y="261.15" width="12.63" height="18.46" fill="#CBD5E1" />
+<line x1="392.15" y1="396.00" x2="392.15" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="392.15" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Oct 20</text>
+<rect x="402.45" y="305.55" width="12.63" height="90.45" fill="#1B365D" />
+<rect x="402.45" y="274.27" width="12.63" height="31.28" fill="#D97706" />
+<rect x="402.45" y="254.89" width="12.63" height="19.38" fill="#CBD5E1" />
+<rect x="419.08" y="298.56" width="12.63" height="97.44" fill="#1B365D" />
+<rect x="419.08" y="262.27" width="12.63" height="36.29" fill="#D97706" />
+<rect x="419.08" y="242.08" width="12.63" height="20.19" fill="#CBD5E1" />
+<rect x="435.70" y="305.93" width="12.63" height="90.07" fill="#1B365D" />
+<rect x="435.70" y="271.84" width="12.63" height="34.09" fill="#D97706" />
+<rect x="435.70" y="252.89" width="12.63" height="18.95" fill="#CBD5E1" />
+<rect x="452.32" y="315.25" width="12.63" height="80.75" fill="#1B365D" />
+<rect x="452.32" y="288.60" width="12.63" height="26.64" fill="#D97706" />
+<rect x="452.32" y="270.49" width="12.63" height="18.11" fill="#CBD5E1" />
+<rect x="468.95" y="340.84" width="12.63" height="55.16" fill="#1B365D" />
+<rect x="468.95" y="302.04" width="12.63" height="38.79" fill="#D97706" />
+<rect x="468.95" y="284.98" width="12.63" height="17.06" fill="#CBD5E1" />
+<rect x="485.57" y="305.99" width="12.63" height="90.01" fill="#1B365D" />
+<rect x="485.57" y="268.76" width="12.63" height="37.22" fill="#D97706" />
+<rect x="485.57" y="248.75" width="12.63" height="20.01" fill="#CBD5E1" />
+<rect x="502.19" y="291.95" width="12.63" height="104.05" fill="#1B365D" />
+<rect x="502.19" y="246.08" width="12.63" height="45.86" fill="#D97706" />
+<rect x="502.19" y="222.83" width="12.63" height="23.25" fill="#CBD5E1" />
+<rect x="518.81" y="294.26" width="12.63" height="101.74" fill="#1B365D" />
+<rect x="518.81" y="247.31" width="12.63" height="46.95" fill="#D97706" />
+<rect x="518.81" y="223.13" width="12.63" height="24.19" fill="#CBD5E1" />
+<rect x="535.44" y="294.45" width="12.63" height="101.55" fill="#1B365D" />
+<rect x="535.44" y="249.12" width="12.63" height="45.33" fill="#D97706" />
+<rect x="535.44" y="224.59" width="12.63" height="24.53" fill="#CBD5E1" />
+<rect x="552.06" y="292.52" width="12.63" height="103.48" fill="#1B365D" />
+<rect x="552.06" y="245.30" width="12.63" height="47.21" fill="#D97706" />
+<rect x="552.06" y="187.47" width="12.63" height="57.83" fill="#0D9488" />
+<rect x="552.06" y="164.39" width="12.63" height="23.09" fill="#CBD5E1" />
+<line x1="558.38" y1="396.00" x2="558.38" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="558.38" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Oct 30</text>
+<rect x="568.68" y="296.54" width="12.63" height="99.46" fill="#1B365D" />
+<rect x="568.68" y="260.40" width="12.63" height="36.14" fill="#D97706" />
+<rect x="568.68" y="201.98" width="12.63" height="58.42" fill="#0D9488" />
+<rect x="568.68" y="177.51" width="12.63" height="24.48" fill="#CBD5E1" />
+<rect x="585.31" y="313.51" width="12.63" height="82.49" fill="#1B365D" />
+<rect x="585.31" y="273.75" width="12.63" height="39.76" fill="#D97706" />
+<rect x="585.31" y="220.78" width="12.63" height="52.97" fill="#0D9488" />
+<rect x="585.31" y="200.93" width="12.63" height="19.85" fill="#CBD5E1" />
+<rect x="601.93" y="297.79" width="12.63" height="98.21" fill="#1B365D" />
+<rect x="601.93" y="261.71" width="12.63" height="36.09" fill="#D97706" />
+<rect x="601.93" y="208.39" width="12.63" height="53.32" fill="#0D9488" />
+<rect x="601.93" y="186.50" width="12.63" height="21.88" fill="#CBD5E1" />
+<rect x="618.55" y="294.54" width="12.63" height="101.46" fill="#1B365D" />
+<rect x="618.55" y="250.39" width="12.63" height="44.15" fill="#D97706" />
+<rect x="618.55" y="197.79" width="12.63" height="52.60" fill="#0D9488" />
+<rect x="618.55" y="176.37" width="12.63" height="21.42" fill="#CBD5E1" />
+<rect x="635.18" y="296.75" width="12.63" height="99.25" fill="#1B365D" />
+<rect x="635.18" y="255.64" width="12.63" height="41.12" fill="#D97706" />
+<rect x="635.18" y="203.92" width="12.63" height="51.72" fill="#0D9488" />
+<rect x="635.18" y="183.41" width="12.63" height="20.50" fill="#CBD5E1" />
+<rect x="651.80" y="296.61" width="12.63" height="99.39" fill="#1B365D" />
+<rect x="651.80" y="256.59" width="12.63" height="40.01" fill="#D97706" />
+<rect x="651.80" y="205.00" width="12.63" height="51.59" fill="#0D9488" />
+<rect x="651.80" y="185.06" width="12.63" height="19.94" fill="#CBD5E1" />
+<rect x="668.42" y="294.78" width="12.63" height="101.22" fill="#1B365D" />
+<rect x="668.42" y="252.93" width="12.63" height="41.85" fill="#D97706" />
+<rect x="668.42" y="197.60" width="12.63" height="55.33" fill="#0D9488" />
+<rect x="668.42" y="175.21" width="12.63" height="22.38" fill="#CBD5E1" />
+<rect x="685.04" y="297.05" width="12.63" height="98.95" fill="#1B365D" />
+<rect x="685.04" y="266.49" width="12.63" height="30.56" fill="#D97706" />
+<rect x="685.04" y="208.82" width="12.63" height="57.67" fill="#0D9488" />
+<rect x="685.04" y="188.05" width="12.63" height="20.77" fill="#CBD5E1" />
+<rect x="701.67" y="306.58" width="12.63" height="89.42" fill="#1B365D" />
+<rect x="701.67" y="267.98" width="12.63" height="38.60" fill="#D97706" />
+<rect x="701.67" y="214.56" width="12.63" height="53.42" fill="#0D9488" />
+<rect x="701.67" y="195.44" width="12.63" height="19.11" fill="#CBD5E1" />
+<line x1="707.98" y1="396.00" x2="707.98" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="707.98" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Nov 08</text>
+<rect x="718.29" y="297.03" width="12.63" height="98.97" fill="#1B365D" />
+<rect x="718.29" y="258.11" width="12.63" height="38.92" fill="#D97706" />
+<rect x="718.29" y="205.35" width="12.63" height="52.76" fill="#0D9488" />
+<rect x="718.29" y="186.38" width="12.63" height="18.97" fill="#CBD5E1" />
+<rect x="734.91" y="296.21" width="12.63" height="99.79" fill="#1B365D" />
+<rect x="734.91" y="252.73" width="12.63" height="43.48" fill="#D97706" />
+<rect x="734.91" y="201.46" width="12.63" height="51.28" fill="#0D9488" />
+<rect x="734.91" y="182.64" width="12.63" height="18.81" fill="#CBD5E1" />
+<rect x="751.54" y="293.97" width="12.63" height="102.03" fill="#1B365D" />
+<rect x="751.54" y="251.16" width="12.63" height="42.81" fill="#D97706" />
+<rect x="751.54" y="200.01" width="12.63" height="51.15" fill="#0D9488" />
+<rect x="751.54" y="179.99" width="12.63" height="20.02" fill="#CBD5E1" />
+<rect x="768.16" y="293.30" width="12.63" height="102.70" fill="#1B365D" />
+<rect x="768.16" y="254.75" width="12.63" height="38.55" fill="#D97706" />
+<rect x="768.16" y="205.29" width="12.63" height="49.46" fill="#0D9488" />
+<rect x="768.16" y="185.81" width="12.63" height="19.47" fill="#CBD5E1" />
+<rect x="784.78" y="296.36" width="12.63" height="99.64" fill="#1B365D" />
+<rect x="784.78" y="260.51" width="12.63" height="35.85" fill="#D97706" />
+<rect x="784.78" y="210.98" width="12.63" height="49.53" fill="#0D9488" />
+<rect x="784.78" y="191.83" width="12.63" height="19.16" fill="#CBD5E1" />
+<rect x="801.40" y="300.17" width="12.63" height="95.83" fill="#1B365D" />
+<rect x="801.40" y="271.28" width="12.63" height="28.89" fill="#D97706" />
+<rect x="801.40" y="218.20" width="12.63" height="53.08" fill="#0D9488" />
+<rect x="801.40" y="198.04" width="12.63" height="20.17" fill="#CBD5E1" />
+<rect x="818.03" y="311.98" width="12.63" height="84.02" fill="#1B365D" />
+<rect x="818.03" y="266.29" width="12.63" height="45.70" fill="#D97706" />
+<rect x="818.03" y="215.79" width="12.63" height="50.50" fill="#0D9488" />
+<rect x="818.03" y="196.74" width="12.63" height="19.05" fill="#CBD5E1" />
+<rect x="834.65" y="296.17" width="12.63" height="99.83" fill="#1B365D" />
+<rect x="834.65" y="249.10" width="12.63" height="47.07" fill="#D97706" />
+<rect x="834.65" y="229.22" width="12.63" height="19.88" fill="#CBD5E1" />
+<line x1="840.97" y1="396.00" x2="840.97" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="840.97" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Nov 16</text>
+<rect x="851.27" y="295.35" width="12.63" height="100.65" fill="#1B365D" />
+<rect x="851.27" y="236.01" width="12.63" height="59.34" fill="#D97706" />
+<rect x="851.27" y="216.33" width="12.63" height="19.68" fill="#CBD5E1" />
+<rect x="867.90" y="291.64" width="12.63" height="104.36" fill="#1B365D" />
+<rect x="867.90" y="237.03" width="12.63" height="54.62" fill="#D97706" />
+<rect x="867.90" y="217.28" width="12.63" height="19.75" fill="#CBD5E1" />
+<rect x="884.52" y="295.04" width="12.63" height="100.96" fill="#1B365D" />
+<rect x="884.52" y="234.70" width="12.63" height="60.34" fill="#D97706" />
+<rect x="884.52" y="214.14" width="12.63" height="20.56" fill="#CBD5E1" />
+<rect x="901.14" y="290.11" width="12.63" height="105.89" fill="#1B365D" />
+<rect x="901.14" y="233.58" width="12.63" height="56.53" fill="#D97706" />
+<rect x="901.14" y="212.02" width="12.63" height="21.56" fill="#CBD5E1" />
+<rect x="917.77" y="294.74" width="12.63" height="101.26" fill="#1B365D" />
+<rect x="917.77" y="249.77" width="12.63" height="44.97" fill="#D97706" />
+<rect x="917.77" y="228.25" width="12.63" height="21.52" fill="#CBD5E1" />
+<rect x="934.39" y="307.30" width="12.63" height="88.70" fill="#1B365D" />
+<rect x="934.39" y="247.06" width="12.63" height="60.25" fill="#D97706" />
+<rect x="934.39" y="226.55" width="12.63" height="20.51" fill="#CBD5E1" />
+<rect x="951.01" y="293.86" width="12.63" height="102.14" fill="#1B365D" />
+<rect x="951.01" y="239.67" width="12.63" height="54.19" fill="#D97706" />
+<rect x="951.01" y="218.45" width="12.63" height="21.23" fill="#CBD5E1" />
+<rect x="967.63" y="295.91" width="12.63" height="100.09" fill="#1B365D" />
+<rect x="967.63" y="233.79" width="12.63" height="62.12" fill="#D97706" />
+<rect x="967.63" y="183.57" width="12.63" height="50.22" fill="#0D9488" />
+<rect x="967.63" y="161.97" width="12.63" height="21.60" fill="#CBD5E1" />
+<rect x="984.26" y="293.87" width="12.63" height="102.13" fill="#1B365D" />
+<rect x="984.26" y="232.45" width="12.63" height="61.42" fill="#D97706" />
+<rect x="984.26" y="182.51" width="12.63" height="49.94" fill="#0D9488" />
+<rect x="984.26" y="161.55" width="12.63" height="20.96" fill="#CBD5E1" />
+<line x1="990.57" y1="396.00" x2="990.57" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="990.57" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Nov 25</text>
+<rect x="1000.88" y="295.26" width="12.63" height="100.74" fill="#1B365D" />
+<rect x="1000.88" y="233.01" width="12.63" height="62.26" fill="#D97706" />
+<rect x="1000.88" y="211.64" width="12.63" height="21.37" fill="#CBD5E1" />
+<rect x="1000.88" y="211.64" width="12.63" height="184.36" fill="url(#hatchII6)" />
+<rect x="1017.50" y="298.41" width="12.63" height="97.59" fill="#1B365D" />
+<rect x="1017.50" y="232.78" width="12.63" height="65.63" fill="#D97706" />
+<rect x="1017.50" y="210.61" width="12.63" height="22.17" fill="#CBD5E1" />
+<rect x="1017.50" y="210.61" width="12.63" height="185.39" fill="url(#hatchII6)" />
+<rect x="1034.13" y="295.94" width="12.63" height="100.06" fill="#1B365D" />
+<rect x="1034.13" y="238.59" width="12.63" height="57.34" fill="#D97706" />
+<rect x="1034.13" y="215.14" width="12.63" height="23.46" fill="#CBD5E1" />
+<rect x="1034.13" y="215.14" width="12.63" height="180.86" fill="url(#hatchII6)" />
+<rect x="1050.75" y="291.85" width="12.63" height="104.15" fill="#1B365D" />
+<rect x="1050.75" y="211.22" width="12.63" height="80.63" fill="#D97706" />
+<rect x="1050.75" y="185.96" width="12.63" height="25.26" fill="#CBD5E1" />
+<rect x="1050.75" y="185.96" width="12.63" height="210.04" fill="url(#hatchII6)" />
+<rect x="1067.37" y="284.17" width="12.63" height="111.83" fill="#1B365D" />
+<rect x="1067.37" y="207.84" width="12.63" height="76.32" fill="#D97706" />
+<rect x="1067.37" y="182.33" width="12.63" height="25.51" fill="#CBD5E1" />
+<rect x="1067.37" y="182.33" width="12.63" height="213.67" fill="url(#hatchII6)" />
+<line x1="1073.69" y1="396.00" x2="1073.69" y2="400.00" stroke="#64748B" stroke-width="1.00" />
+<text x="1073.69" y="413.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Nov 30</text>
+<line x1="68.00" y1="249.01" x2="583.31" y2="249.01" stroke="#0F172A" stroke-width="1.80" stroke-dasharray="5,3" />
+<rect x="78.00" y="220.01" width="152.00" height="22.00" fill="#FFFFFF" stroke="#64748B" stroke-width="1.00" rx="4.0" />
+<text x="154.00" y="234.51" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">Oct avg: £287k/d</text>
+<line x1="583.31" y1="195.93" x2="998.89" y2="195.93" stroke="#DC2626" stroke-width="1.80" stroke-dasharray="5,3" />
+<rect x="733.31" y="153.93" width="212.00" height="24.00" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.00" rx="4.0" />
+<text x="839.31" y="169.53" fill="#DC2626" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">Nov SF avg: £390k/d (+36.1%)</text>
+<line x1="550.56" y1="110.00" x2="550.56" y2="396.00" stroke="#DC2626" stroke-width="2.00" stroke-dasharray="5,3" />
+<text x="542.56" y="126.00" fill="#DC2626" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">30 Oct: Elexon Issue 127 Raised</text>
+<text x="558.56" y="126.00" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">LONDELEC switches ON daily (17d run)</text>
+<rect x="1001.89" y="143.00" width="77.11" height="22.00" fill="#FFFFFF" stroke="#64748B" stroke-width="1.00" rx="4.0" />
+<text x="1040.44" y="157.15" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.0px;font-weight:700">Prov. II (5d)</text>
+<rect x="28.00" y="425.00" width="1064.00" height="30.00" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.00" rx="4.0" />
+<text x="560.00" y="443.61" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:600">Post-Issue-127 trend continued into December (provisional II): Dec 1–10 avg £373k/d (£136M/yr); Dec 7–10 peak £454k/d (£166M/yr).</text>
+</svg>

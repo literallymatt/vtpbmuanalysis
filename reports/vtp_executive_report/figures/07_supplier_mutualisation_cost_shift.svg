@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 545" width="1120" height="545">
+
+<rect x="0.00" y="0.00" width="1120.00" height="545.00" fill="#FFFFFF" />
+<rect x="0.00" y="0.00" width="1120.00" height="4.00" fill="#1B365D" />
+<text x="28.00" y="32.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17.5px;font-weight:700">Figure 7: Who Pays? £18.64M (56d) Redistributed From Industrial &amp; Non-EV Suppliers to Top 3 EV Suppliers</text>
+<text x="28.00" y="52.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:400">56 settled days (Oct 1–Nov 25; £121.5M/yr; £0.00 variance). Top: Spend by baseline failure mode. Bottom: Net P415 transfer (received − levy paid).</text>
+<line x1="28.00" y1="63.00" x2="1092.00" y2="63.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="30.00" y="84.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:700">P415 Compensation Pot by Baseline Failure Mode (56d Settled: £18.64M)</text>
+<rect x="30.00" y="94.00" width="624.45" height="30.00" fill="#DC2626" />
+<rect x="654.45" y="94.00" width="352.34" height="30.00" fill="#D97706" />
+<rect x="1006.79" y="94.00" width="83.21" height="30.00" fill="#6D28D9" />
+<text x="342.22" y="113.00" fill="#FFFFFF" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">Mode A: Static / Inflated — 58.9% (£10.98M)</text>
+<text x="830.62" y="113.00" fill="#FFFFFF" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">Mode B: Rebound — 33.2% (£6.20M)</text>
+<text x="1048.39" y="113.00" fill="#FFFFFF" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:700">7.9%</text>
+<text x="1090.00" y="137.00" fill="#6D28D9" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:600">Mode C: Sparse Blind Spot (7.9% / £1.46M)</text>
+<text x="30.00" y="152.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">Net P415 Mutualisation Transfer by Supplier (56d Settled, £M)</text>
+<line x1="272.40" y1="162.00" x2="272.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="272.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">−£1M</text>
+<line x1="378.40" y1="162.00" x2="378.40" y2="480.00" stroke="#0F172A" stroke-width="1.40" />
+<text x="378.40" y="495.00" fill="#0F172A" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">£0</text>
+<line x1="484.40" y1="162.00" x2="484.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="484.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">+£1M</text>
+<line x1="590.40" y1="162.00" x2="590.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="590.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">+£2M</text>
+<line x1="696.40" y1="162.00" x2="696.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="696.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">+£3M</text>
+<line x1="802.40" y1="162.00" x2="802.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="802.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">+£4M</text>
+<line x1="908.40" y1="162.00" x2="908.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="908.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">+£5M</text>
+<line x1="1014.40" y1="162.00" x2="1014.40" y2="480.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="1014.40" y="495.00" fill="#64748B" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">+£6M</text>
+<line x1="30.00" y1="261.00" x2="1082.00" y2="261.00" stroke="#64748B" stroke-width="1.00" stroke-dasharray="3,3" />
+<rect x="696.00" y="222.00" width="384.00" height="26.00" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.00" rx="4.0" />
+<text x="888.00" y="238.50" fill="#1B365D" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">Top 3 EV suppliers receive 81.4% (£15.18M) of all P415 payouts</text>
+<text x="218.00" y="184.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">Octopus Energy</text>
+<rect x="378.40" y="170.00" width="615.19" height="20.00" fill="#0D9488" rx="3.0" />
+<text x="983.59" y="184.00" fill="#FFFFFF" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:700">+£5.80M  (+£37.8M/yr | 3.22×)</text>
+<text x="218.00" y="212.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">E.ON Next</text>
+<rect x="378.40" y="198.00" width="231.34" height="20.00" fill="#0D9488" rx="3.0" />
+<text x="617.74" y="212.00" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">+£2.18M  (+£14.2M/yr | 2.59×)</text>
+<text x="218.00" y="240.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">British Gas</text>
+<rect x="378.40" y="226.00" width="104.00" height="20.00" fill="#0D9488" rx="3.0" />
+<text x="490.40" y="240.00" fill="#0D9488" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">+£0.98M  (+£6.4M/yr | 1.44×)</text>
+<text x="218.00" y="290.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:700">EDF Energy</text>
+<rect x="256.38" y="276.00" width="122.02" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="290.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£1.15M  (−£7.5M/yr | 0.63× share)</text>
+<text x="218.00" y="318.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:500">TotalEnergies</text>
+<rect x="275.86" y="304.00" width="102.54" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="318.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£0.97M  (−£6.3M/yr | 0.01× share)</text>
+<text x="218.00" y="346.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:500">Npower Commercial</text>
+<rect x="283.35" y="332.00" width="95.05" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="346.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£0.90M  (−£5.8M/yr | 0.06× share)</text>
+<text x="218.00" y="374.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:500">Drax Energy</text>
+<rect x="301.08" y="360.00" width="77.32" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="374.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£0.73M  (−£4.8M/yr | 0.05× share)</text>
+<text x="218.00" y="402.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:500">SmartestEnergy</text>
+<rect x="301.58" y="388.00" width="76.82" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="402.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£0.72M  (−£4.7M/yr | 0.10× share)</text>
+<text x="218.00" y="430.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:500">ENGIE Power</text>
+<rect x="329.48" y="416.00" width="48.92" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="430.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£0.46M  (−£3.0M/yr | 0.00× share)</text>
+<text x="218.00" y="458.00" fill="#0F172A" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:11.0px;font-weight:500">OVO Energy</text>
+<rect x="329.51" y="444.00" width="48.89" height="20.00" fill="#DC2626" rx="3.0" />
+<text x="388.40" y="458.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:600">−£0.46M  (−£3.0M/yr | 0.42× share)</text>
+<text x="30.00" y="516.00" fill="#64748B" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.5px;font-weight:400;font-style:italic">Note: Pure P415 transfers (bmu_sp_compensation minus scvp levy) sum to £0.00 variance across all 41 suppliers. Excludes non-P415 Balancing Mechanism (qsd)</text>
+<text x="30.00" y="531.00" fill="#64748B" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.5px;font-weight:400;font-style:italic">supplier adjustments — chiefly Coulomb Energy&#x27;s −£1.06M clawback from Habitat BM battery charging (and +£80k on British Gas). Over-index = P415 share ÷ GB demand share.</text>
+</svg>

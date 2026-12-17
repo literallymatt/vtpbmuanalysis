@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 505" width="1120" height="505">
+
+<rect x="0.00" y="0.00" width="1120.00" height="505.00" fill="#FFFFFF" />
+<rect x="0.00" y="0.00" width="1120.00" height="4.00" fill="#1B365D" />
+<text x="28.00" y="32.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:17.5px;font-weight:700">Figure 5: Two Broken Baseline Shapes — Phantom Daytime Energy vs. Hidden Overnight Rebound</text>
+<text x="28.00" y="52.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:12.0px;font-weight:400">56 settled days (Oct 1–Nov 25) 24-hour averages: SEV baseline (dashed) vs actual load QM (solid). Blue = compensated turn-down; Red = un-notified rebound.</text>
+<line x1="28.00" y1="63.00" x2="1092.00" y2="63.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="30.00" y="86.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">A. AXLEENER — Mode A: Static/Inflated Template (58.9% of market)</text>
+<text x="580.00" y="86.00" fill="#D97706" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:13.0px;font-weight:700">B. REFLEXI — Mode B: Hidden Overnight Rebound (33.2% of market)</text>
+<line x1="30.00" y1="105.00" x2="50.00" y2="105.00" stroke="#DC2626" stroke-width="2.40" stroke-dasharray="6,3" />
+<text x="55.00" y="109.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">SEV Baseline (MW)</text>
+<line x1="190.00" y1="105.00" x2="210.00" y2="105.00" stroke="#1B365D" stroke-width="2.60" />
+<text x="215.00" y="109.00" fill="#1B365D" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:700">Actual Load QM (MW)</text>
+<rect x="368.00" y="99.00" width="13.00" height="11.00" fill="#DBEAFE" stroke="#2563EB" stroke-width="0.70" rx="2.0" />
+<text x="386.00" y="109.00" fill="#2563EB" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:400">Compensated Turn-Down (SEV &gt; QM)</text>
+<rect x="612.00" y="99.00" width="13.00" height="11.00" fill="#FEE2E2" stroke="#DC2626" stroke-width="0.70" rx="2.0" />
+<text x="630.00" y="109.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.3px;font-weight:400">Un-Notified Rebound (QM &gt; SEV, unsettled)</text>
+<line x1="64.00" y1="404.00" x2="534.00" y2="404.00" stroke="#64748B" stroke-width="1.00" />
+<text x="57.00" y="408.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">0</text>
+<line x1="64.00" y1="350.00" x2="534.00" y2="350.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="354.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">50</text>
+<line x1="64.00" y1="296.00" x2="534.00" y2="296.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="300.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">100</text>
+<line x1="64.00" y1="242.00" x2="534.00" y2="242.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="246.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">150</text>
+<line x1="64.00" y1="188.00" x2="534.00" y2="188.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="192.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">200</text>
+<line x1="64.00" y1="134.00" x2="534.00" y2="134.00" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="57.00" y="138.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">250</text>
+<text x="20.00" y="269.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.5px;font-weight:600" transform="rotate(-90.0 20.00 269.00)">Average Power (MW)</text>
+<polygon points="64.00,248.44 74.00,251.23 74.00,201.99 64.00,231.48" fill="#FEE2E2" opacity="0.82" />
+<polygon points="74.00,251.23 84.00,259.13 84.00,201.29 74.00,201.99" fill="#FEE2E2" opacity="0.82" />
+<polygon points="84.00,259.13 94.00,264.19 94.00,206.05 84.00,201.29" fill="#FEE2E2" opacity="0.82" />
+<polygon points="94.00,264.19 104.00,275.65 104.00,207.21 94.00,206.05" fill="#FEE2E2" opacity="0.82" />
+<polygon points="104.00,275.65 114.00,280.73 114.00,220.31 104.00,207.21" fill="#FEE2E2" opacity="0.82" />
+<polygon points="114.00,280.73 124.00,285.34 124.00,235.64 114.00,220.31" fill="#FEE2E2" opacity="0.82" />
+<polygon points="124.00,285.34 134.00,290.00 134.00,250.36 124.00,235.64" fill="#FEE2E2" opacity="0.82" />
+<polygon points="134.00,290.00 144.00,294.12 144.00,264.13 134.00,250.36" fill="#FEE2E2" opacity="0.82" />
+<polygon points="144.00,294.12 154.00,297.27 154.00,281.68 144.00,264.13" fill="#FEE2E2" opacity="0.82" />
+<polygon points="154.00,297.27 159.17,298.84 154.00,281.68" fill="#FEE2E2" opacity="0.82" />
+<polygon points="159.17,298.84 164.00,300.30 164.00,314.87" fill="#DBEAFE" opacity="0.82" />
+<polygon points="164.00,300.30 174.00,302.18 174.00,345.60 164.00,314.87" fill="#DBEAFE" opacity="0.82" />
+<polygon points="174.00,302.18 184.00,303.33 184.00,358.80 174.00,345.60" fill="#DBEAFE" opacity="0.82" />
+<polygon points="184.00,303.33 194.00,297.41 194.00,358.06 184.00,358.80" fill="#DBEAFE" opacity="0.82" />
+<polygon points="194.00,297.41 204.00,295.77 204.00,360.07 194.00,358.06" fill="#DBEAFE" opacity="0.82" />
+<polygon points="204.00,295.77 214.00,289.85 214.00,357.51 204.00,360.07" fill="#DBEAFE" opacity="0.82" />
+<polygon points="214.00,289.85 224.00,280.79 224.00,358.77 214.00,357.51" fill="#DBEAFE" opacity="0.82" />
+<polygon points="224.00,280.79 234.00,273.30 234.00,360.71 224.00,358.77" fill="#DBEAFE" opacity="0.82" />
+<polygon points="234.00,273.30 244.00,269.42 244.00,361.06 234.00,360.71" fill="#DBEAFE" opacity="0.82" />
+<polygon points="244.00,269.42 254.00,262.68 254.00,362.44 244.00,361.06" fill="#DBEAFE" opacity="0.82" />
+<polygon points="254.00,262.68 264.00,258.14 264.00,363.73 254.00,362.44" fill="#DBEAFE" opacity="0.82" />
+<polygon points="264.00,258.14 274.00,257.84 274.00,365.25 264.00,363.73" fill="#DBEAFE" opacity="0.82" />
+<polygon points="274.00,257.84 284.00,255.71 284.00,364.59 274.00,365.25" fill="#DBEAFE" opacity="0.82" />
+<polygon points="284.00,255.71 294.00,256.40 294.00,364.90 284.00,364.59" fill="#DBEAFE" opacity="0.82" />
+<polygon points="294.00,256.40 304.00,255.19 304.00,364.06 294.00,364.90" fill="#DBEAFE" opacity="0.82" />
+<polygon points="304.00,255.19 314.00,250.51 314.00,364.01 304.00,364.06" fill="#DBEAFE" opacity="0.82" />
+<polygon points="314.00,250.51 324.00,251.36 324.00,360.47 314.00,364.01" fill="#DBEAFE" opacity="0.82" />
+<polygon points="324.00,251.36 334.00,253.39 334.00,360.47 324.00,360.47" fill="#DBEAFE" opacity="0.82" />
+<polygon points="334.00,253.39 344.00,255.62 344.00,359.69 334.00,360.47" fill="#DBEAFE" opacity="0.82" />
+<polygon points="344.00,255.62 354.00,253.57 354.00,358.75 344.00,359.69" fill="#DBEAFE" opacity="0.82" />
+<polygon points="354.00,253.57 364.00,248.59 364.00,356.93 354.00,358.75" fill="#DBEAFE" opacity="0.82" />
+<polygon points="364.00,248.59 374.00,240.55 374.00,352.67 364.00,356.93" fill="#DBEAFE" opacity="0.82" />
+<polygon points="374.00,240.55 384.00,228.44 384.00,351.76 374.00,352.67" fill="#DBEAFE" opacity="0.82" />
+<polygon points="384.00,228.44 394.00,208.44 394.00,344.92 384.00,351.76" fill="#DBEAFE" opacity="0.82" />
+<polygon points="394.00,208.44 404.00,195.05 404.00,338.14 394.00,344.92" fill="#DBEAFE" opacity="0.82" />
+<polygon points="404.00,195.05 414.00,181.27 414.00,333.12 404.00,338.14" fill="#DBEAFE" opacity="0.82" />
+<polygon points="414.00,181.27 424.00,174.61 424.00,330.65 414.00,333.12" fill="#DBEAFE" opacity="0.82" />
+<polygon points="424.00,174.61 434.00,167.42 434.00,329.92 424.00,330.65" fill="#DBEAFE" opacity="0.82" />
+<polygon points="434.00,167.42 444.00,171.39 444.00,327.83 434.00,329.92" fill="#DBEAFE" opacity="0.82" />
+<polygon points="444.00,171.39 454.00,171.71 454.00,329.15 444.00,327.83" fill="#DBEAFE" opacity="0.82" />
+<polygon points="454.00,171.71 464.00,179.15 464.00,331.20 454.00,329.15" fill="#DBEAFE" opacity="0.82" />
+<polygon points="464.00,179.15 474.00,182.98 474.00,332.40 464.00,331.20" fill="#DBEAFE" opacity="0.82" />
+<polygon points="474.00,182.98 484.00,187.77 484.00,333.62 474.00,332.40" fill="#DBEAFE" opacity="0.82" />
+<polygon points="484.00,187.77 494.00,198.51 494.00,335.83 484.00,333.62" fill="#DBEAFE" opacity="0.82" />
+<polygon points="494.00,198.51 504.00,211.14 504.00,330.78 494.00,335.83" fill="#DBEAFE" opacity="0.82" />
+<polygon points="504.00,211.14 514.00,218.99 514.00,340.11 504.00,330.78" fill="#DBEAFE" opacity="0.82" />
+<polygon points="514.00,218.99 524.00,230.53 524.00,316.27 514.00,340.11" fill="#DBEAFE" opacity="0.82" />
+<polygon points="524.00,230.53 534.00,241.18 534.00,274.51 524.00,316.27" fill="#DBEAFE" opacity="0.82" />
+<polyline points="64.00,248.44 74.00,251.23 84.00,259.13 94.00,264.19 104.00,275.65 114.00,280.73 124.00,285.34 134.00,290.00 144.00,294.12 154.00,297.27 164.00,300.30 174.00,302.18 184.00,303.33 194.00,297.41 204.00,295.77 214.00,289.85 224.00,280.79 234.00,273.30 244.00,269.42 254.00,262.68 264.00,258.14 274.00,257.84 284.00,255.71 294.00,256.40 304.00,255.19 314.00,250.51 324.00,251.36 334.00,253.39 344.00,255.62 354.00,253.57 364.00,248.59 374.00,240.55 384.00,228.44 394.00,208.44 404.00,195.05 414.00,181.27 424.00,174.61 434.00,167.42 444.00,171.39 454.00,171.71 464.00,179.15 474.00,182.98 484.00,187.77 494.00,198.51 504.00,211.14 514.00,218.99 524.00,230.53 534.00,241.18" fill="none" stroke="#DC2626" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3" />
+<polyline points="64.00,231.48 74.00,201.99 84.00,201.29 94.00,206.05 104.00,207.21 114.00,220.31 124.00,235.64 134.00,250.36 144.00,264.13 154.00,281.68 164.00,314.87 174.00,345.60 184.00,358.80 194.00,358.06 204.00,360.07 214.00,357.51 224.00,358.77 234.00,360.71 244.00,361.06 254.00,362.44 264.00,363.73 274.00,365.25 284.00,364.59 294.00,364.90 304.00,364.06 314.00,364.01 324.00,360.47 334.00,360.47 344.00,359.69 354.00,358.75 364.00,356.93 374.00,352.67 384.00,351.76 394.00,344.92 404.00,338.14 414.00,333.12 424.00,330.65 434.00,329.92 444.00,327.83 454.00,329.15 464.00,331.20 474.00,332.40 484.00,333.62 494.00,335.83 504.00,330.78 514.00,340.11 524.00,316.27 534.00,274.51" fill="none" stroke="#1B365D" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="64.00" y1="404.00" x2="64.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="64.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">00:00</text>
+<line x1="174.00" y1="404.00" x2="174.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="174.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">05:30</text>
+<line x1="304.00" y1="404.00" x2="304.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="304.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">12:00</text>
+<line x1="424.00" y1="404.00" x2="424.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="424.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">18:00</text>
+<line x1="534.00" y1="404.00" x2="534.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="534.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">23:30</text>
+<rect x="205.00" y="142.00" width="318.00" height="24.00" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.00" rx="4.0" />
+<text x="364.00" y="157.57" fill="#DC2626" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">24h |SEV|/|QM| = 1.89×  |  +94.6 GWh phantom</text>
+<text x="340.00" y="304.00" fill="#2563EB" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">Static Sat=Sun 4dp template</text>
+<text x="340.00" y="319.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">Active turn-down: +106.6 GWh</text>
+<line x1="614.00" y1="404.00" x2="1086.00" y2="404.00" stroke="#64748B" stroke-width="1.00" />
+<text x="607.00" y="408.00" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">0</text>
+<line x1="614.00" y1="340.47" x2="1086.00" y2="340.47" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="607.00" y="344.47" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">80</text>
+<line x1="614.00" y1="276.94" x2="1086.00" y2="276.94" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="607.00" y="280.94" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">160</text>
+<line x1="614.00" y1="213.41" x2="1086.00" y2="213.41" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="607.00" y="217.41" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">240</text>
+<line x1="614.00" y1="149.88" x2="1086.00" y2="149.88" stroke="#E2E8F0" stroke-width="1.00" />
+<text x="607.00" y="153.88" fill="#64748B" text-anchor="end" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">320</text>
+<polygon points="614.00,222.80 624.04,239.36 624.04,170.01 614.00,186.32" fill="#FEE2E2" opacity="0.82" />
+<polygon points="624.04,239.36 634.09,256.68 634.09,169.93 624.04,170.01" fill="#FEE2E2" opacity="0.82" />
+<polygon points="634.09,256.68 644.13,274.22 644.13,174.55 634.09,169.93" fill="#FEE2E2" opacity="0.82" />
+<polygon points="644.13,274.22 654.17,290.13 654.17,180.83 644.13,174.55" fill="#FEE2E2" opacity="0.82" />
+<polygon points="654.17,290.13 664.21,304.44 664.21,190.61 654.17,180.83" fill="#FEE2E2" opacity="0.82" />
+<polygon points="664.21,304.44 674.26,315.20 674.26,200.98 664.21,190.61" fill="#FEE2E2" opacity="0.82" />
+<polygon points="674.26,315.20 684.30,325.46 684.30,212.41 674.26,200.98" fill="#FEE2E2" opacity="0.82" />
+<polygon points="684.30,325.46 694.34,332.00 694.34,224.28 684.30,212.41" fill="#FEE2E2" opacity="0.82" />
+<polygon points="694.34,332.00 704.38,338.71 704.38,242.23 694.34,224.28" fill="#FEE2E2" opacity="0.82" />
+<polygon points="704.38,338.71 714.43,342.22 714.43,271.78 704.38,242.23" fill="#FEE2E2" opacity="0.82" />
+<polygon points="714.43,342.22 724.47,345.05 724.47,299.42 714.43,271.78" fill="#FEE2E2" opacity="0.82" />
+<polygon points="724.47,345.05 734.51,343.35 734.51,313.18 724.47,299.42" fill="#FEE2E2" opacity="0.82" />
+<polygon points="734.51,343.35 744.55,341.30 744.55,315.19 734.51,313.18" fill="#FEE2E2" opacity="0.82" />
+<polygon points="744.55,341.30 754.60,337.63 754.60,315.54 744.55,315.19" fill="#FEE2E2" opacity="0.82" />
+<polygon points="754.60,337.63 764.64,337.56 764.64,315.25 754.60,315.54" fill="#FEE2E2" opacity="0.82" />
+<polygon points="764.64,337.56 774.68,340.40 774.68,318.83 764.64,315.25" fill="#FEE2E2" opacity="0.82" />
+<polygon points="774.68,340.40 784.72,342.14 784.72,320.40 774.68,318.83" fill="#FEE2E2" opacity="0.82" />
+<polygon points="784.72,342.14 794.77,340.79 794.77,319.28 784.72,320.40" fill="#FEE2E2" opacity="0.82" />
+<polygon points="794.77,340.79 804.81,340.39 804.81,319.29 794.77,319.28" fill="#FEE2E2" opacity="0.82" />
+<polygon points="804.81,340.39 814.85,341.07 814.85,319.59 804.81,319.29" fill="#FEE2E2" opacity="0.82" />
+<polygon points="814.85,341.07 824.89,340.61 824.89,319.81 814.85,319.59" fill="#FEE2E2" opacity="0.82" />
+<polygon points="824.89,340.61 834.94,339.03 834.94,318.29 824.89,319.81" fill="#FEE2E2" opacity="0.82" />
+<polygon points="834.94,339.03 844.98,336.48 844.98,317.29 834.94,318.29" fill="#FEE2E2" opacity="0.82" />
+<polygon points="844.98,336.48 855.02,333.12 855.02,314.75 844.98,317.29" fill="#FEE2E2" opacity="0.82" />
+<polygon points="855.02,333.12 865.06,330.25 865.06,313.90 855.02,314.75" fill="#FEE2E2" opacity="0.82" />
+<polygon points="865.06,330.25 875.11,328.11 875.11,312.67 865.06,313.90" fill="#FEE2E2" opacity="0.82" />
+<polygon points="875.11,328.11 885.15,326.41 885.15,312.94 875.11,312.67" fill="#FEE2E2" opacity="0.82" />
+<polygon points="885.15,326.41 895.19,324.41 895.19,312.95 885.15,312.94" fill="#FEE2E2" opacity="0.82" />
+<polygon points="895.19,324.41 905.23,322.60 905.23,312.63 895.19,312.95" fill="#FEE2E2" opacity="0.82" />
+<polygon points="905.23,322.60 915.28,319.28 915.28,311.17 905.23,312.63" fill="#FEE2E2" opacity="0.82" />
+<polygon points="915.28,319.28 925.32,310.17 925.32,305.13 915.28,311.17" fill="#FEE2E2" opacity="0.82" />
+<polygon points="925.32,310.17 932.49,299.25 925.32,305.13" fill="#FEE2E2" opacity="0.82" />
+<polygon points="932.49,299.25 935.36,294.87 935.36,296.89" fill="#DBEAFE" opacity="0.82" />
+<polygon points="935.36,294.87 945.40,276.43 945.40,286.53 935.36,296.89" fill="#DBEAFE" opacity="0.82" />
+<polygon points="945.40,276.43 955.45,254.77 955.45,277.02 945.40,286.53" fill="#DBEAFE" opacity="0.82" />
+<polygon points="955.45,254.77 965.49,233.19 965.49,270.72 955.45,277.02" fill="#DBEAFE" opacity="0.82" />
+<polygon points="965.49,233.19 975.53,212.88 975.53,268.15 965.49,270.72" fill="#DBEAFE" opacity="0.82" />
+<polygon points="975.53,212.88 985.57,195.47 985.57,268.39 975.53,268.15" fill="#DBEAFE" opacity="0.82" />
+<polygon points="985.57,195.47 995.62,180.72 995.62,275.46 985.57,268.39" fill="#DBEAFE" opacity="0.82" />
+<polygon points="995.62,180.72 1005.66,170.08 1005.66,278.86 995.62,275.46" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1005.66,170.08 1015.70,162.75 1015.70,281.34 1005.66,278.86" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1015.70,162.75 1025.74,159.82 1025.74,284.65 1015.70,281.34" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1025.74,159.82 1035.79,160.56 1035.79,286.68 1025.74,284.65" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1035.79,160.56 1045.83,163.59 1045.83,290.58 1035.79,286.68" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1045.83,163.59 1055.87,169.33 1055.87,290.99 1045.83,290.58" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1055.87,169.33 1065.91,178.49 1065.91,295.58 1055.87,290.99" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1065.91,178.49 1075.96,190.76 1075.96,292.36 1065.91,295.58" fill="#DBEAFE" opacity="0.82" />
+<polygon points="1075.96,190.76 1086.00,204.20 1086.00,285.08 1075.96,292.36" fill="#DBEAFE" opacity="0.82" />
+<polyline points="614.00,222.80 624.04,239.36 634.09,256.68 644.13,274.22 654.17,290.13 664.21,304.44 674.26,315.20 684.30,325.46 694.34,332.00 704.38,338.71 714.43,342.22 724.47,345.05 734.51,343.35 744.55,341.30 754.60,337.63 764.64,337.56 774.68,340.40 784.72,342.14 794.77,340.79 804.81,340.39 814.85,341.07 824.89,340.61 834.94,339.03 844.98,336.48 855.02,333.12 865.06,330.25 875.11,328.11 885.15,326.41 895.19,324.41 905.23,322.60 915.28,319.28 925.32,310.17 935.36,294.87 945.40,276.43 955.45,254.77 965.49,233.19 975.53,212.88 985.57,195.47 995.62,180.72 1005.66,170.08 1015.70,162.75 1025.74,159.82 1035.79,160.56 1045.83,163.59 1055.87,169.33 1065.91,178.49 1075.96,190.76 1086.00,204.20" fill="none" stroke="#DC2626" stroke-width="2.40" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6,3" />
+<polyline points="614.00,186.32 624.04,170.01 634.09,169.93 644.13,174.55 654.17,180.83 664.21,190.61 674.26,200.98 684.30,212.41 694.34,224.28 704.38,242.23 714.43,271.78 724.47,299.42 734.51,313.18 744.55,315.19 754.60,315.54 764.64,315.25 774.68,318.83 784.72,320.40 794.77,319.28 804.81,319.29 814.85,319.59 824.89,319.81 834.94,318.29 844.98,317.29 855.02,314.75 865.06,313.90 875.11,312.67 885.15,312.94 895.19,312.95 905.23,312.63 915.28,311.17 925.32,305.13 935.36,296.89 945.40,286.53 955.45,277.02 965.49,270.72 975.53,268.15 985.57,268.39 995.62,275.46 1005.66,278.86 1015.70,281.34 1025.74,284.65 1035.79,286.68 1045.83,290.58 1055.87,290.99 1065.91,295.58 1075.96,292.36 1086.00,285.08" fill="none" stroke="#1B365D" stroke-width="2.60" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="614.00" y1="404.00" x2="614.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="614.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">00:00</text>
+<line x1="724.47" y1="404.00" x2="724.47" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="724.47" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">05:30</text>
+<line x1="855.02" y1="404.00" x2="855.02" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="855.02" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">12:00</text>
+<line x1="975.53" y1="404.00" x2="975.53" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="975.53" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">18:00</text>
+<line x1="1086.00" y1="404.00" x2="1086.00" y2="408.00" stroke="#64748B" stroke-width="1.00" />
+<text x="1086.00" y="421.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:400">23:30</text>
+<rect x="762.00" y="142.00" width="314.00" height="24.00" fill="#FEF3C7" stroke="#D97706" stroke-width="1.00" rx="4.0" />
+<text x="919.00" y="157.57" fill="#92400E" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.2px;font-weight:700">24h |SEV|/|QM| = 0.98× (conserved)  |  56/56 nights</text>
+<line x1="702.00" y1="224.00" x2="738.00" y2="224.00" stroke="#DC2626" stroke-width="1.20" />
+<circle cx="702.00" cy="224.00" r="2.80" fill="#DC2626" stroke="#FFFFFF" stroke-width="0.60" />
+<text x="744.00" y="214.00" fill="#DC2626" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">Un-notified overnight surge</text>
+<text x="744.00" y="229.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:700">-35.9 GWh (£3.83M SSC)</text>
+<text x="744.00" y="243.00" fill="#475569" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.4px;font-weight:400">Rebounds on 56/56 nights</text>
+<text x="986.00" y="330.00" fill="#2563EB" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.0px;font-weight:700">Evening claim</text>
+<text x="986.00" y="344.00" fill="#475569" text-anchor="middle" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:9.8px;font-weight:400">+46.5 GWh</text>
+<rect x="28.00" y="444.00" width="1064.00" height="44.00" fill="#EDE9FE" stroke="#6D28D9" stroke-width="1.00" rx="5.0" />
+<text x="44.00" y="463.00" fill="#6D28D9" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.8px;font-weight:700">Mode C — Sparse Self-Nominated Blind Spot (7.9% / £1.46M of 56d spend):</text>
+<text x="44.00" y="479.00" fill="#0F172A" text-anchor="start" style="font-family:system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;font-size:10.1px;font-weight:400">POWONTEC (73.8% missing inactive SEV; 98.3% 2dp-quantised), ZENOBER1 (95.2% missing), and CAPTURE (78.5% missing) omit baselines when not claiming.</text>
+</svg>
